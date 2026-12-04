@@ -8,83 +8,36 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Arena Sintaxe" />
-  <title>Arena da Sintaxe — Edição Completa</title>
+  <title>Arena da Sintaxe — Campanha 5 Níveis</title>
 
-  <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Fontes Inter e Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 
   <style>
-    body {
-      font-family: 'Inter', sans-serif;
-      background-color: #f8fafc;
-      color: #0f172a;
-      -webkit-tap-highlight-color: transparent;
-    }
-    h1, h2, h3, .font-display {
-      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
-    }
-    .btn-3d {
-      transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease, border-color 0.15s ease;
-    }
-    .btn-3d:active:not(:disabled) {
-      transform: translateY(2px);
-    }
-    @keyframes shake {
-      0%, 100% { transform: translateX(0); }
-      20% { transform: translateX(-6px); }
-      40% { transform: translateX(6px); }
-      60% { transform: translateX(-4px); }
-      80% { transform: translateX(4px); }
-    }
-    .animate-shake {
-      animation: shake 0.35s cubic-bezier(.36,.07,.19,.97) both;
-    }
-    @keyframes pop {
-      0% { transform: scale(0.95); }
-      50% { transform: scale(1.04); }
-      100% { transform: scale(1); }
-    }
-    .animate-pop {
-      animation: pop 0.24s ease-out both;
-    }
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    .animate-fade {
-      animation: fadeIn 0.22s ease-out both;
-    }
-    @keyframes pulseRing {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.45); }
-      50% { box-shadow: 0 0 0 6px rgba(79, 70, 229, 0); }
-    }
-    .xray-active-token {
-      animation: pulseRing 1.6s infinite;
-    }
-    .custom-scroll::-webkit-scrollbar {
-      width: 6px;
-    }
-    .custom-scroll::-webkit-scrollbar-track {
-      background: #f1f5f9;
-      border-radius: 9999px;
-    }
-    .custom-scroll::-webkit-scrollbar-thumb {
-      background: #cbd5e1;
-      border-radius: 9999px;
-    }
+    body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #0f172a; -webkit-tap-highlight-color: transparent; }
+    h1, h2, h3, .font-display { font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; }
+    .btn-3d { transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease, border-color 0.15s ease; }
+    .btn-3d:active:not(:disabled) { transform: translateY(2px); }
+    @keyframes shake { 0%,100%{transform:translateX(0)} 20%{transform:translateX(-6px)} 40%{transform:translateX(6px)} 60%{transform:translateX(-4px)} 80%{transform:translateX(4px)} }
+    .animate-shake { animation: shake 0.35s cubic-bezier(.36,.07,.19,.97) both; }
+    @keyframes pop { 0%{transform:scale(.95)} 50%{transform:scale(1.04)} 100%{transform:scale(1)} }
+    .animate-pop { animation: pop 0.24s ease-out both; }
+    @keyframes fadeIn { from{opacity:0;transform:translateY(6px)} to{opacity:1;transform:translateY(0)} }
+    .animate-fade { animation: fadeIn 0.22s ease-out both; }
+    @keyframes pulseRing { 0%,100%{box-shadow:0 0 0 0 rgba(79,70,229,.45)} 50%{box-shadow:0 0 0 6px rgba(79,70,229,0)} }
+    .xray-active-token { animation: pulseRing 1.6s infinite; }
+    .custom-scroll::-webkit-scrollbar { width: 6px; }
+    .custom-scroll::-webkit-scrollbar-track { background: #f1f5f9; border-radius: 9999px; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
   </style>
 </head>
 <body class="min-h-screen flex flex-col selection:bg-indigo-100 selection:text-indigo-900">
 
-  <!-- ==================== CABEÇALHO FIXO ==================== -->
+  <!-- CABEÇALHO FIXO -->
   <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200">
     <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
-      <!-- Logo / Home -->
       <button onclick="goHome()" class="flex items-center gap-2.5 text-left group focus:outline-none">
         <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
@@ -93,16 +46,14 @@
         </div>
         <div>
           <span class="block font-display font-extrabold text-base sm:text-lg leading-tight text-slate-900">Arena da Sintaxe</span>
-          <span class="block text-xs font-semibold text-indigo-600">Edição Completa • Concursos</span>
+          <span class="block text-xs font-semibold text-indigo-600">Campanha 5 Níveis • 330 Desafios</span>
         </div>
       </button>
 
-      <!-- Ações do Topo -->
       <div class="flex items-center gap-2">
         <button id="btn-sound" onclick="toggleSound()" class="p-2.5 rounded-xl border-2 border-slate-200 bg-white hover:bg-slate-50 text-slate-600 transition-colors" title="Alternar som" aria-label="Alternar som">
           <span id="sound-icon">🔊</span>
         </button>
-
         <button onclick="openCheatSheet()" class="btn-3d flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border-2 border-indigo-200 border-b-4 font-bold text-sm">
           <span>📌</span>
           <span class="hidden sm:inline">Cola Rápida</span>
@@ -111,12 +62,12 @@
       </div>
     </div>
 
-    <!-- Barra de Progresso Global -->
     <div class="bg-slate-50 border-t border-slate-200/80">
       <div class="max-w-5xl mx-auto px-4 py-1.5 flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-slate-600">
         <div class="flex items-center gap-3 sm:gap-5">
-          <span>🔬 Raio-X: <strong id="hdr-xray" class="text-indigo-700">0/20</strong></span>
-          <span>📚 Dominados: <strong id="hdr-mastered" class="text-emerald-700">0/64</strong></span>
+          <span>🎮 Campanha: <strong id="hdr-camp" class="text-indigo-700">0/130</strong></span>
+          <span>👑 Chefões: <strong id="hdr-bosses" class="text-amber-600">0/5</strong></span>
+          <span class="hidden sm:inline">📚 Treino Rápido: <strong id="hdr-mastered" class="text-emerald-700">0/200</strong></span>
         </div>
         <div class="flex items-center gap-3">
           <span class="text-amber-600 font-bold">⚡ <span id="hdr-xp">0</span> XP</span>
@@ -126,77 +77,84 @@
     </div>
   </header>
 
-  <!-- ==================== CONTEÚDO PRINCIPAL ==================== -->
+  <!-- CONTEÚDO PRINCIPAL -->
   <main class="flex-1 max-w-5xl w-full mx-auto px-4 py-6 sm:py-8">
 
-    <!-- ==================== TELA INICIAL (HOME) ==================== -->
-    <section id="view-home" class="space-y-7 animate-fade">
+    <!-- CARREGANDO -->
+    <div id="view-loading" class="bg-white rounded-3xl border-2 border-slate-200 p-8 text-center space-y-3 shadow-sm">
+      <div class="text-3xl">⏳</div>
+      <h2 id="loading-title" class="text-lg font-extrabold text-slate-900">Carregando Arena da Sintaxe...</h2>
+      <p id="loading-desc" class="text-sm text-slate-500 max-w-lg mx-auto">Lendo os bancos JSON em <code>./data/</code>.</p>
+    </div>
 
-      <!-- NOVO MODO EM DESTAQUE: RAIO-X DA FRASE -->
-      <div class="bg-gradient-to-br from-indigo-600 via-violet-700 to-slate-900 rounded-3xl p-6 sm:p-8 text-white shadow-lg relative overflow-hidden">
-        <div class="relative z-10 space-y-4">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-400/20 border border-emerald-300/30 text-emerald-200 text-xs font-extrabold uppercase tracking-wider">
-              ✨ Novo Modo em Destaque
-            </span>
-            <span id="record-xray" class="text-xs font-bold px-3 py-1 rounded-full bg-white/15 text-white">
-              Frases dissecadas: 0/20
-            </span>
-          </div>
+    <!-- ==================== TELA INICIAL ==================== -->
+    <section id="view-home" class="hidden space-y-6 animate-fade">
 
-          <div>
-            <h1 class="text-2xl sm:text-3xl font-extrabold leading-tight">
-              🔬 Raio-X da Frase
-            </h1>
-            <p class="text-indigo-100 text-sm sm:text-base mt-1.5 max-w-2xl">
-              Análise completa e interativa! Clique nos trechos e nas <strong>vírgulas</strong> de frases reais de concurso para identificar função sintática, classificação de orações, classes de palavras e erros de pontuação.
-            </p>
-          </div>
-
-          <!-- Seletor de Pacote do Raio-X -->
-          <div class="space-y-2 pt-1">
-            <div class="text-xs font-bold uppercase tracking-wider text-indigo-200">Escolha o pacote de frases:</div>
-            <div class="flex flex-wrap gap-2" id="xray-pack-chips">
-              <button onclick="selectXrayPack('all')" data-pack="all" class="xpack-chip px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border-2 transition-all">Todas (20)</button>
-              <button onclick="selectXrayPack('termos')" data-pack="termos" class="xpack-chip px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border-2 transition-all">Termos da Oração</button>
-              <button onclick="selectXrayPack('composto')" data-pack="composto" class="xpack-chip px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border-2 transition-all">Período Composto &amp; Orações</button>
-              <button onclick="selectXrayPack('virgula')" data-pack="virgula" class="xpack-chip px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border-2 transition-all">🚨 Caça à Vírgula</button>
-              <button onclick="selectXrayPack('morfo')" data-pack="morfo" class="xpack-chip px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border-2 transition-all">Morfologia + Sintaxe</button>
-            </div>
-          </div>
-
-          <div class="pt-1">
-            <button onclick="startXray()" class="btn-3d w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-extrabold text-sm sm:text-base border-b-4 border-emerald-600 shadow-md">
-              🔬 Iniciar Raio-X da Frase →
-            </button>
-          </div>
-        </div>
-        <div class="absolute -right-12 -bottom-16 w-60 h-60 rounded-full bg-indigo-400/20 blur-3xl pointer-events-none"></div>
+      <!-- ABAS PRINCIPAIS -->
+      <div class="flex p-1.5 rounded-2xl bg-slate-200/80 max-w-lg mx-auto gap-1.5">
+        <button onclick="selectHomeTab('campaign')" data-tab="campaign" class="home-tab flex-1 py-2.5 px-4 rounded-xl text-xs sm:text-sm font-extrabold transition-all">
+          🎮 Trilha Campanha (5 Níveis)
+        </button>
+        <button onclick="selectHomeTab('quick')" data-tab="quick" class="home-tab flex-1 py-2.5 px-4 rounded-xl text-xs sm:text-sm font-extrabold transition-all">
+          ⚡ Treino Rápido (200 q.)
+        </button>
       </div>
 
-      <!-- SEÇÃO DOS 3 MODOS DE CONJUNÇÕES & PRONOMES -->
-      <div class="bg-white rounded-3xl border-2 border-slate-200 p-5 sm:p-7 space-y-6 shadow-sm">
-        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
-          <div>
-            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">Treino de Conjunções &amp; Pronomes</h2>
-            <p class="text-xs sm:text-sm text-slate-500">Filtre o tema, defina o tamanho da rodada e escolha seu modo abaixo.</p>
+      <!-- ===== ABA 1: TRILHA DE CAMPANHA (5 NÍVEIS) ===== -->
+      <div id="tab-campaign" class="space-y-5">
+        <!-- Banner da Campanha + Controles -->
+        <div class="bg-gradient-to-br from-indigo-600 via-violet-700 to-slate-900 rounded-3xl p-5 sm:p-7 text-white shadow-lg relative overflow-hidden">
+          <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="space-y-1.5">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-400/20 border border-emerald-300/30 text-emerald-200 text-xs font-extrabold uppercase tracking-wider">
+                🕹️ Progressão em 5 Fases
+              </span>
+              <h1 class="text-2xl sm:text-3xl font-extrabold leading-tight">Trilha da Sintaxe</h1>
+              <p class="text-indigo-100 text-xs sm:text-sm max-w-xl">
+                Cada nível muda a mecânica de jogo — do toque direto nos termos até a auditoria de banca. Vença o <strong>👑 Chefão</strong> (5 desafios com 3 vidas) para desbloquear o próximo nível ou ative o <strong>Modo Livre</strong>.
+              </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row md:flex-col items-stretch sm:items-center md:items-end gap-2.5 shrink-0">
+              <button id="btn-free-mode" onclick="toggleFreeMode()" class="btn-3d px-4 py-2.5 rounded-xl text-xs font-extrabold border-2 transition-all">
+                🔓 Modo Livre: OFF
+              </button>
+              <div class="inline-flex p-1 rounded-xl bg-white/10 border border-white/15 gap-1">
+                <button onclick="selectCampSize(5)" data-csize="5" class="csize-btn px-3 py-1.5 rounded-lg text-xs font-extrabold transition-all">5 / rodada</button>
+                <button onclick="selectCampSize(10)" data-csize="10" class="csize-btn px-3 py-1.5 rounded-lg text-xs font-extrabold transition-all">10 / rodada</button>
+                <button onclick="selectCampSize(15)" data-csize="15" class="csize-btn px-3 py-1.5 rounded-lg text-xs font-extrabold transition-all">15 / rodada</button>
+              </div>
+            </div>
           </div>
-          <span id="pool-count-badge" class="text-xs font-bold px-3 py-1 rounded-full bg-indigo-100 text-indigo-800">64 itens</span>
+          <div class="absolute -right-12 -bottom-16 w-60 h-60 rounded-full bg-indigo-400/20 blur-3xl pointer-events-none"></div>
         </div>
 
-        <!-- Filtros de Tema -->
+        <!-- Cards dos 5 Níveis (renderizados dinamicamente via JS) -->
+        <div id="campaign-levels-list" class="space-y-4"></div>
+      </div>
+
+      <!-- ===== ABA 2: TREINO RÁPIDO (200 QUESTÕES CLÁSSICAS) ===== -->
+      <div id="tab-quick" class="hidden bg-white rounded-3xl border-2 border-slate-200 p-5 sm:p-7 space-y-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+          <div>
+            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">Treino Rápido — Conjunções, Pronomes &amp; Sintaxe</h2>
+            <p class="text-xs sm:text-sm text-slate-500">200 questões em JSON com alternativas geradas dinamicamente.</p>
+          </div>
+          <span id="pool-count-badge" class="text-xs font-bold px-3 py-1 rounded-full bg-indigo-100 text-indigo-800">200 itens</span>
+        </div>
+
         <div class="space-y-2.5">
           <div class="text-xs font-extrabold uppercase tracking-wider text-slate-500">1. Tema do Banco</div>
           <div class="flex flex-wrap gap-2" id="category-chips">
             <button onclick="selectCategory('all')" data-cat="all" class="cat-chip btn-3d px-3.5 py-2 rounded-xl border-2 border-b-4 text-xs sm:text-sm font-bold">🎲 Todos <span class="chip-count opacity-75"></span></button>
             <button onclick="selectCategory('coord')" data-cat="coord" class="cat-chip btn-3d px-3.5 py-2 rounded-xl border-2 border-b-4 text-xs sm:text-sm font-bold">🔗 Coordenativas <span class="chip-count opacity-75"></span></button>
-            <button onclick="selectCategory('subord')" data-cat="subord" class="cat-chip btn-3d px-3.5 py-2 rounded-xl border-2 border-b-4 text-xs sm:text-sm font-bold">🧭 Subord. Adverbiais <span class="chip-count opacity-75"></span></button>
+            <button onclick="selectCategory('subord')" data-cat="subord" class="cat-chip btn-3d px-3.5 py-2 rounded-xl border-2 border-b-4 text-xs sm:text-sm font-bold">🧭 Subordinativas <span class="chip-count opacity-75"></span></button>
             <button onclick="selectCategory('pron')" data-cat="pron" class="cat-chip btn-3d px-3.5 py-2 rounded-xl border-2 border-b-4 text-xs sm:text-sm font-bold">👤 Pronomes <span class="chip-count opacity-75"></span></button>
+            <button onclick="selectCategory('sintaxe')" data-cat="sintaxe" class="cat-chip btn-3d px-3.5 py-2 rounded-xl border-2 border-b-4 text-xs sm:text-sm font-bold">⚖️ Regência, Crase &amp; Concord. <span class="chip-count opacity-75"></span></button>
             <button onclick="selectCategory('traps')" data-cat="traps" class="cat-chip btn-3d px-3.5 py-2 rounded-xl border-2 border-b-4 text-xs sm:text-sm font-bold">🔥 Só Pegadinhas <span class="chip-count opacity-75"></span></button>
           </div>
         </div>
 
-        <!-- Tamanho da Rodada -->
         <div class="space-y-2.5">
           <div class="text-xs font-extrabold uppercase tracking-wider text-slate-500">2. Tamanho da Rodada</div>
           <div class="inline-flex flex-wrap p-1 rounded-2xl bg-slate-100 gap-1">
@@ -206,9 +164,7 @@
           </div>
         </div>
 
-        <!-- 3 Cards dos Modos -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-1">
-          <!-- Modo 2: Desafio Relâmpago -->
           <div class="rounded-2xl border-2 border-slate-200 border-b-4 p-4 flex flex-col justify-between hover:border-amber-300 transition-colors bg-slate-50/40">
             <div>
               <div class="flex items-center justify-between mb-2.5">
@@ -216,14 +172,11 @@
                 <span id="record-sprint" class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-white border border-slate-200 text-slate-600">Rec: 0</span>
               </div>
               <h3 class="text-base font-extrabold text-slate-900">Desafio Relâmpago</h3>
-              <p class="text-xs text-slate-600 mt-1 mb-4">Quiz rápido com 3 vidas (❤️❤️❤️), multiplicador de combo e explicação imediata.</p>
+              <p class="text-xs text-slate-600 mt-1 mb-4">Quiz rápido com 3 vidas (❤️❤️❤️), combo e explicação imediata.</p>
             </div>
-            <button onclick="startClassicMode('sprint')" class="btn-3d w-full py-2.5 px-3 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-sm border-b-4 border-amber-700">
-              Jogar Relâmpago
-            </button>
+            <button onclick="startClassicMode('sprint')" class="btn-3d w-full py-2.5 px-3 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-sm border-b-4 border-amber-700">Jogar Relâmpago</button>
           </div>
 
-          <!-- Modo 3: Conexão Rápida -->
           <div class="rounded-2xl border-2 border-slate-200 border-b-4 p-4 flex flex-col justify-between hover:border-emerald-300 transition-colors bg-slate-50/40">
             <div>
               <div class="flex items-center justify-between mb-2.5">
@@ -231,14 +184,11 @@
                 <span id="record-match" class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-white border border-slate-200 text-slate-600">Rec: 0</span>
               </div>
               <h3 class="text-base font-extrabold text-slate-900">Conexão Rápida</h3>
-              <p class="text-xs text-slate-600 mt-1 mb-4">Pareie conjunções e pronomes com suas funções contra o relógio, sem pares ambíguos.</p>
+              <p class="text-xs text-slate-600 mt-1 mb-4">Pareie termos e funções contra o relógio com filtro antissinônimo.</p>
             </div>
-            <button onclick="startClassicMode('match')" class="btn-3d w-full py-2.5 px-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-sm border-b-4 border-emerald-700">
-              Jogar Conexão
-            </button>
+            <button onclick="startClassicMode('match')" class="btn-3d w-full py-2.5 px-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-sm border-b-4 border-emerald-700">Jogar Conexão</button>
           </div>
 
-          <!-- Modo 4: Lacuna de Prova -->
           <div class="rounded-2xl border-2 border-slate-200 border-b-4 p-4 flex flex-col justify-between hover:border-indigo-300 transition-colors bg-slate-50/40">
             <div>
               <div class="flex items-center justify-between mb-2.5">
@@ -246,19 +196,17 @@
                 <span id="record-gap" class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-white border border-slate-200 text-slate-600">Rec: 0</span>
               </div>
               <h3 class="text-base font-extrabold text-slate-900">Lacuna de Prova</h3>
-              <p class="text-xs text-slate-600 mt-1 mb-4">Frases estilo concurso com lacuna, botão de dica opcional e treino focado nos erros.</p>
+              <p class="text-xs text-slate-600 mt-1 mb-4">Complete lacunas estilo banca com dica opcional e revisão dos erros.</p>
             </div>
-            <button onclick="startClassicMode('gap')" class="btn-3d w-full py-2.5 px-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-sm border-b-4 border-indigo-800">
-              Jogar Lacuna
-            </button>
+            <button onclick="startClassicMode('gap')" class="btn-3d w-full py-2.5 px-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-sm border-b-4 border-indigo-800">Jogar Lacuna</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== TELA DE JOGO (ATIVA) ==================== -->
+    <!-- ==================== TELA DE JOGO ==================== -->
     <section id="view-game" class="hidden space-y-5 animate-fade">
-      <!-- Barra de Status do Jogo -->
+      <!-- HUD DO JOGO -->
       <div class="bg-white rounded-2xl border-2 border-slate-200 p-3.5 sm:p-4 flex flex-wrap items-center justify-between gap-3 shadow-sm">
         <div class="flex items-center gap-3">
           <button onclick="goHome()" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold text-sm" title="Voltar ao menu">✕</button>
@@ -278,7 +226,7 @@
           <div id="hud-lives" class="hidden text-sm sm:text-base tracking-widest">❤️❤️❤️</div>
           <div id="hud-errors" class="hidden px-2.5 py-1 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 font-bold text-xs">Erros: 0</div>
           <div id="hud-timer" class="hidden px-2.5 py-1 rounded-xl bg-slate-100 text-slate-700 font-mono font-bold text-xs sm:text-sm">00:00</div>
-          <div id="hud-streak-box" class="flex items-center gap-1 px-2.5 py-1 rounded-xl bg-amber-50 border border-amber-200 text-amber-700 font-extrabold text-xs sm:text-sm">
+          <div class="flex items-center gap-1 px-2.5 py-1 rounded-xl bg-amber-50 border border-amber-200 text-amber-700 font-extrabold text-xs sm:text-sm">
             <span>🔥</span><span id="hud-streak">0</span>
           </div>
           <div class="px-2.5 py-1 rounded-xl bg-indigo-50 border border-indigo-200 text-indigo-700 font-extrabold text-xs sm:text-sm">
@@ -287,84 +235,134 @@
         </div>
       </div>
 
-      <!-- ===== PALCO 1: RAIO-X DA FRASE ===== -->
+      <!-- ===== PALCO A: RADAR DE TERMOS (NÍVEL 1) ===== -->
+      <div id="stage-radar" class="hidden space-y-4">
+        <div class="bg-white rounded-3xl border-2 border-slate-200 p-5 sm:p-7 shadow-sm space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span id="radar-tag" class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">Nível 1 • Radar</span>
+            <button id="btn-radar-hint" onclick="showRadarHint()" class="hidden text-xs font-bold px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-700 border border-amber-200">💡 Ver Dica</button>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-indigo-50 border-2 border-indigo-200 flex flex-wrap items-center gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-indigo-600">🎯 Missão:</span>
+            <span class="text-base sm:text-lg font-extrabold text-slate-900">Toque no trecho que é <span id="radar-mission" class="text-indigo-700 underline decoration-indigo-300 decoration-2 underline-offset-4">...</span></span>
+          </div>
+
+          <div id="radar-hint-box" class="hidden p-3.5 rounded-2xl bg-amber-50 border border-amber-200 text-amber-900 text-sm font-medium animate-fade"></div>
+
+          <div id="radar-sentence-box" class="flex flex-wrap items-center gap-2.5 p-4 sm:p-6 rounded-2xl bg-slate-50 border border-slate-200 text-lg sm:text-2xl font-bold text-slate-900"></div>
+
+          <div id="radar-feedback" class="hidden p-4 rounded-2xl border-2 animate-fade">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <div id="radar-fb-title" class="font-extrabold text-base"></div>
+                <p id="radar-fb-text" class="text-sm font-medium mt-0.5"></p>
+              </div>
+              <button id="btn-radar-next" onclick="nextCampaignItem()" class="btn-3d shrink-0 px-6 py-3 rounded-2xl font-extrabold text-sm text-white border-b-4">Próximo →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== PALCO B: RAIO-X DA FRASE (NÍVEIS 2, 3, 4 E 5 HARDCORE) ===== -->
       <div id="stage-xray" class="hidden space-y-5">
-        <!-- Cartão da Frase Interativa -->
         <div class="bg-white rounded-3xl border-2 border-slate-200 p-5 sm:p-7 shadow-sm space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <span id="xray-pack-label" class="px-3 py-1 rounded-full text-xs font-bold bg-indigo-50 text-indigo-700 border border-indigo-100">Raio-X</span>
-            <span id="xray-target-counter" class="text-xs font-bold text-slate-500">Alvos: 0/5</span>
-          </div>
-
-          <p class="text-xs text-slate-500 font-medium">
-            Toque em qualquer trecho destacado ou <strong>vírgula</strong> para analisar na ordem que preferir:
-          </p>
-
-          <!-- Frase com tokens clicáveis -->
-          <div id="xray-sentence-box" class="flex flex-wrap items-baseline gap-y-4 gap-x-1.5 text-lg sm:text-2xl leading-relaxed font-semibold text-slate-900 p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-200">
-            <!-- Tokens injetados via JS -->
-          </div>
-
-          <!-- Banner de Raio-X Completo (aparece quando todos os alvos da frase terminam) -->
-          <div id="xray-complete-banner" class="hidden p-4 sm:p-5 rounded-2xl bg-emerald-50 border-2 border-emerald-300 flex flex-col sm:flex-row sm:items-center justify-between gap-4 animate-fade">
-            <div>
-              <div class="font-extrabold text-emerald-900 text-base">✅ Raio-X Completo desta frase!</div>
-              <p id="xray-complete-summary" class="text-sm text-emerald-800 mt-0.5"></p>
+            <div class="flex items-center gap-2">
+              <button id="btn-direct-order-hint" onclick="toggleDirectOrderHint()" class="hidden text-xs font-bold px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200">🔄 Pista: Ordem Direta</button>
+              <span id="xray-target-counter" class="text-xs font-bold text-slate-500">Alvos: 0/0</span>
             </div>
-            <button onclick="nextXraySentence()" class="btn-3d shrink-0 px-6 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm border-b-4 border-emerald-800">
-              Próxima Frase →
-            </button>
+          </div>
+
+          <div id="xray-direct-hint-box" class="hidden p-3.5 rounded-2xl bg-amber-50 border border-amber-200 text-amber-950 text-sm font-medium animate-fade"></div>
+
+          <p class="text-xs text-slate-500 font-medium">Toque nos trechos destacados (ou na <strong>vírgula</strong>) para analisar:</p>
+          <div id="xray-sentence-box" class="flex flex-wrap items-baseline gap-y-4 gap-x-1.5 text-lg sm:text-2xl leading-relaxed font-semibold text-slate-900 p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-200"></div>
+
+          <!-- Banner de Conclusão da Frase -->
+          <div id="xray-complete-banner" class="hidden p-4 sm:p-5 rounded-2xl bg-emerald-50 border-2 border-emerald-300 space-y-3 animate-fade">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <div class="font-extrabold text-emerald-900 text-base">✅ Raio-X Completo desta frase!</div>
+                <p id="xray-complete-summary" class="text-sm text-emerald-800 mt-0.5"></p>
+              </div>
+              <button id="btn-xray-next-sentence" onclick="nextCampaignItem()" class="btn-3d shrink-0 px-6 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm border-b-4 border-emerald-800">Próxima Frase →</button>
+            </div>
+            <div id="xray-direct-reveal" class="hidden p-3.5 rounded-xl bg-white/90 border border-emerald-200 text-sm text-slate-800"></div>
           </div>
         </div>
 
-        <!-- Painel de Análise do Alvo Selecionado -->
+        <!-- Card de Pergunta do Alvo Selecionado -->
         <div id="xray-question-card" class="bg-white rounded-3xl border-2 border-indigo-200 p-5 sm:p-6 shadow-sm space-y-4">
           <div class="flex flex-wrap items-center gap-2">
             <span id="xray-type-badge" class="px-3 py-1 rounded-xl text-xs font-extrabold uppercase tracking-wider bg-indigo-600 text-white">Função Sintática</span>
             <span class="text-sm font-bold text-slate-600">Analisando:</span>
             <span id="xray-selected-text" class="px-3 py-1 rounded-xl bg-amber-100 text-amber-950 font-extrabold text-sm border border-amber-300">"..."</span>
           </div>
-
-          <div id="xray-options" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <!-- 4 opções injetadas via JS -->
-          </div>
-
-          <!-- Feedback curto da resposta -->
+          <div id="xray-options" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
           <div id="xray-feedback" class="hidden p-4 rounded-2xl border-2 animate-fade">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
                 <div id="xray-fb-title" class="font-extrabold text-sm sm:text-base"></div>
                 <p id="xray-fb-text" class="text-xs sm:text-sm font-medium mt-0.5"></p>
               </div>
-              <button id="btn-xray-next-target" onclick="selectNextPendingXrayTarget()" class="btn-3d shrink-0 px-5 py-2.5 rounded-xl font-extrabold text-xs sm:text-sm text-white border-b-4">
-                Próximo trecho →
-              </button>
+              <button id="btn-xray-next-target" onclick="selectNextPendingXrayTarget()" class="btn-3d shrink-0 px-5 py-2.5 rounded-xl font-extrabold text-xs sm:text-sm text-white border-b-4">Próximo trecho →</button>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- ===== PALCO 2: CONEXÃO RÁPIDA ===== -->
+      <!-- ===== PALCO C: AUDITORIA DE BANCA / CAÇA AO ERRO (NÍVEL 5) ===== -->
+      <div id="stage-audit" class="hidden space-y-4">
+        <div class="bg-white rounded-3xl border-2 border-rose-200 p-5 sm:p-7 shadow-sm space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span id="audit-tag" class="px-3 py-1 rounded-full text-xs font-bold bg-rose-50 text-rose-700 border border-rose-200">🕵️ Auditoria de Banca</span>
+            <span class="text-xs font-bold text-slate-500">Sintaxe + Morfologia + Pontuação</span>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-900 text-white flex flex-wrap items-center gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-rose-300">🕵️ Missão:</span>
+            <span class="text-sm sm:text-base font-bold">Toque no <strong>único trecho errado</strong> da frase — ou valide abaixo se ela estiver <strong>100% correta</strong>.</span>
+          </div>
+
+          <div id="audit-sentence-box" class="flex flex-wrap items-center gap-2 p-4 sm:p-6 rounded-2xl bg-slate-50 border border-slate-200 text-lg sm:text-2xl font-bold text-slate-900"></div>
+
+          <div id="audit-valid-wrap" class="flex justify-center">
+            <button id="btn-audit-correct" onclick="handleAuditAnswer(-1)" class="btn-3d px-6 py-3 rounded-2xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border-2 border-emerald-300 border-b-4 font-extrabold text-sm">
+              ✅ Frase 100% correta (nenhum erro!)
+            </button>
+          </div>
+
+          <div id="audit-feedback" class="hidden p-4 sm:p-5 rounded-2xl border-2 space-y-3 animate-fade">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <div id="audit-fb-title" class="font-extrabold text-base"></div>
+                <p id="audit-fb-text" class="text-sm font-medium mt-0.5"></p>
+              </div>
+              <button id="btn-audit-next" onclick="nextCampaignItem()" class="btn-3d shrink-0 px-6 py-3 rounded-2xl font-extrabold text-sm text-white border-b-4">Próximo →</button>
+            </div>
+            <div id="audit-corrected-box" class="hidden p-3 rounded-xl bg-white/90 border border-slate-200 text-sm text-slate-800"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== PALCO D: CONEXÃO RÁPIDA (TREINO RÁPIDO) ===== -->
       <div id="stage-match" class="hidden space-y-4">
-        <p class="text-center text-sm font-medium text-slate-500">
-          Toque em um termo na <strong class="text-slate-700">esquerda</strong> e conecte ao seu equivalente na <strong class="text-slate-700">direita</strong>.
-        </p>
+        <p class="text-center text-sm font-medium text-slate-500">Toque em um termo na <strong class="text-slate-700">esquerda</strong> e conecte ao equivalente na <strong class="text-slate-700">direita</strong>.</p>
         <div class="grid grid-cols-2 gap-3 sm:gap-5">
           <div id="match-col-left" class="space-y-2.5"></div>
           <div id="match-col-right" class="space-y-2.5"></div>
         </div>
       </div>
 
-      <!-- ===== PALCO 3: QUIZ (RELÂMPAGO E LACUNA) ===== -->
+      <!-- ===== PALCO E: QUIZ (RELÂMPAGO & LACUNA) ===== -->
       <div id="stage-quiz" class="hidden space-y-5">
         <div class="bg-white rounded-3xl border-2 border-slate-200 p-5 sm:p-7 shadow-sm">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
             <span id="quiz-cat-pill" class="px-3 py-1 rounded-full text-xs font-bold bg-indigo-50 text-indigo-700 border border-indigo-100">Categoria</span>
-            <button id="btn-hint" onclick="showHint()" class="hidden text-xs font-bold px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-700 border border-amber-200">
-              💡 Ver Dica
-            </button>
+            <button id="btn-hint" onclick="showHint()" class="hidden text-xs font-bold px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-700 border border-amber-200">💡 Ver Dica</button>
           </div>
-
           <div id="quiz-prompt" class="text-lg sm:text-xl font-extrabold text-slate-900 leading-relaxed"></div>
           <div id="quiz-hint-box" class="hidden mt-4 p-3.5 rounded-2xl bg-amber-50 border border-amber-200 text-amber-900 text-sm font-medium animate-fade"></div>
           <div id="quiz-options" class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-6"></div>
@@ -375,9 +373,7 @@
                 <div id="feedback-title" class="font-extrabold text-base"></div>
                 <p id="feedback-text" class="text-sm font-medium"></p>
               </div>
-              <button id="btn-next-q" onclick="nextQuizQuestion()" class="btn-3d shrink-0 px-6 py-3 rounded-2xl font-extrabold text-sm text-white border-b-4">
-                Continuar →
-              </button>
+              <button id="btn-next-q" onclick="nextQuizQuestion()" class="btn-3d shrink-0 px-6 py-3 rounded-2xl font-extrabold text-sm text-white border-b-4">Continuar →</button>
             </div>
           </div>
         </div>
@@ -411,58 +407,44 @@
         </div>
 
         <div class="flex flex-wrap items-center justify-center gap-3 mt-7">
+          <button id="btn-next-level" onclick="playNextLevel()" class="hidden btn-3d px-6 py-3.5 rounded-2xl bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-sm border-b-4 border-emerald-700">
+            🚀 Avançar para o Próximo Nível
+          </button>
           <button id="btn-retry-mistakes" onclick="retryMistakes()" class="hidden btn-3d px-6 py-3.5 rounded-2xl bg-rose-600 hover:bg-rose-700 text-white font-extrabold text-sm border-b-4 border-rose-800">
             🎯 <span id="retry-mistakes-label">Treinar só os que errei</span> (<span id="mistake-count-btn">0</span>)
           </button>
-          <button onclick="restartCurrentMode()" class="btn-3d px-6 py-3.5 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-sm border-b-4 border-indigo-800">
-            🔄 Jogar Novamente
-          </button>
-          <button onclick="goHome()" class="btn-3d px-6 py-3.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-sm border-b-4 border-slate-300">
-            🏠 Menu Principal
-          </button>
+          <button onclick="restartCurrentMode()" class="btn-3d px-6 py-3.5 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-sm border-b-4 border-indigo-800">🔄 Jogar Novamente</button>
+          <button onclick="goHome()" class="btn-3d px-6 py-3.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-sm border-b-4 border-slate-300">🏠 Menu Principal</button>
         </div>
       </div>
 
-      <!-- Revisão dos Erros -->
       <div id="result-mistakes-box" class="hidden bg-white rounded-3xl border-2 border-rose-200 p-6 space-y-4">
-        <h3 class="text-lg font-extrabold text-rose-800 flex items-center gap-2">
-          <span>📌</span> Revisão dos Pontos que Escaparam
-        </h3>
+        <h3 class="text-lg font-extrabold text-rose-800 flex items-center gap-2"><span>📌</span> Revisão dos Pontos que Escaparam</h3>
         <div id="result-mistakes-list" class="space-y-3"></div>
       </div>
     </section>
-
   </main>
 
-  <!-- ==================== MODAL COLA RÁPIDA (COM BUSCA EM TEMPO REAL) ==================== -->
+  <!-- MODAL COLA RÁPIDA -->
   <div id="modal-cheat" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm animate-fade">
     <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[88vh] flex flex-col shadow-2xl border-2 border-slate-200 overflow-hidden">
       <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between bg-slate-50">
-        <div class="flex items-center gap-2">
-          <span class="text-xl">📌</span>
-          <h2 class="font-extrabold text-lg text-slate-900">Cola Rápida de Concurso</h2>
-        </div>
+        <div class="flex items-center gap-2"><span class="text-xl">📌</span><h2 class="font-extrabold text-lg text-slate-900">Cola Rápida de Concurso</h2></div>
         <button onclick="closeCheatSheet()" class="w-9 h-9 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold flex items-center justify-center">✕</button>
       </div>
-
-      <!-- Busca em tempo real -->
       <div class="px-5 py-3 border-b border-slate-200 bg-white">
-        <input id="cheat-search" type="text" oninput="filterCheatSheet()" placeholder="🔍 Buscar regra, conjunção, vírgula, teste do ISSO, cujo..." class="w-full px-4 py-2.5 rounded-xl border-2 border-slate-200 focus:border-indigo-500 focus:outline-none text-sm font-medium text-slate-800" />
+        <input id="cheat-search" type="text" oninput="filterCheatSheet()" placeholder="🔍 Buscar regra, conjunção, vírgula, crase, cujo, se/que..." class="w-full px-4 py-2.5 rounded-xl border-2 border-slate-200 focus:border-indigo-500 focus:outline-none text-sm font-medium text-slate-800" />
       </div>
-
-      <!-- Lista de cards da Cola -->
-      <div id="cheat-list" class="p-5 overflow-y-auto custom-scroll space-y-3 text-sm">
-        <!-- Preenchido via JS -->
-      </div>
+      <div id="cheat-list" class="p-5 overflow-y-auto custom-scroll space-y-3 text-sm"></div>
     </div>
   </div>
 
-  <!-- ==================== MODAL CONFIRMAÇÃO DE RESET ==================== -->
+  <!-- MODAL RESET -->
   <div id="modal-reset" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm animate-fade">
     <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl border-2 border-slate-200 text-center space-y-4">
       <div class="text-4xl">⚠️</div>
       <h3 class="text-lg font-extrabold text-slate-900">Resetar todo o progresso?</h3>
-      <p class="text-sm text-slate-600">Isso zera seu XP, os itens dominados e as frases dissecadas no Raio-X salvos neste navegador.</p>
+      <p class="text-sm text-slate-600">Isso zera seu XP, coroas dos Chefões, campanha e questões dominadas neste navegador.</p>
       <div class="flex gap-3 pt-2">
         <button onclick="closeResetModal()" class="btn-3d flex-1 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm border-b-4 border-slate-300">Cancelar</button>
         <button onclick="confirmResetProgress()" class="btn-3d flex-1 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm border-b-4 border-rose-800">Sim, Resetar</button>
@@ -470,2323 +452,6 @@
     </div>
   </div>
 
-  <script>
-    // =========================================================================
-    // 1. WEB AUDIO API NATIVA (SEM DEPENDÊNCIAS EXTERNAS)
-    // =========================================================================
-    let audioCtx = null;
-    function playSound(type) {
-      if (!state.soundOn) return;
-      try {
-        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-        if (!AudioContextClass) return;
-        if (!audioCtx) audioCtx = new AudioContextClass();
-        if (audioCtx.state === 'suspended') audioCtx.resume();
-
-        const playTone = (freq, startOffset, duration, wave = 'triangle', gainVal = 0.08) => {
-          const osc = audioCtx.createOscillator();
-          const gain = audioCtx.createGain();
-          osc.type = wave;
-          osc.frequency.setValueAtTime(freq, audioCtx.currentTime + startOffset);
-          gain.gain.setValueAtTime(gainVal, audioCtx.currentTime + startOffset);
-          gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + startOffset + duration);
-          osc.connect(gain);
-          gain.connect(audioCtx.destination);
-          osc.start(audioCtx.currentTime + startOffset);
-          osc.stop(audioCtx.currentTime + startOffset + duration);
-        };
-
-        if (type === 'correct') {
-          playTone(523.25, 0, 0.12);
-          playTone(659.25, 0.07, 0.16);
-        } else if (type === 'wrong') {
-          playTone(196, 0, 0.14, 'sawtooth', 0.05);
-          playTone(155, 0.09, 0.18, 'sawtooth', 0.05);
-        } else if (type === 'win') {
-          playTone(523.25, 0, 0.12);
-          playTone(659.25, 0.09, 0.12);
-          playTone(783.99, 0.18, 0.25);
-        }
-      } catch (e) {}
-    }
-
-    // =========================================================================
-    // 2. COLA RÁPIDA (CONTEÚDO PESQUISÁVEL)
-    // =========================================================================
-    const CHEAT_CARDS = [
-      {
-        title: '🔬 Termos da Oração (Sujeito, Predicado e Complementos)',
-        color: 'indigo',
-        body: '• <strong>Sujeito:</strong> quem pratica/sofre a ação (pergunte "quem/o quê?" ao verbo). Pode ser simples, composto, oculto (elíptico), indeterminado (3ª p. plural sem referente ou VTI+se) ou inexistente (haver=existir, fenômenos da natureza).<br>• <strong>Predicado na ordem invertida:</strong> ache o sujeito e retire-o; todo o resto (incluindo o verbo) é o predicado.<br>• <strong>Verbo de Ligação + Predicativo:</strong> liga o sujeito a um estado/característica (ex.: <em>estavam calmos</em>).<br>• <strong>Agente da Passiva:</strong> na voz passiva, indica quem praticou a ação (ex.: <em>foi escrito pela historiadora</em>).'
-      },
-      {
-        title: '🍴 Teste do ISSO — Complemento Nominal (CN) vs. Objeto Indireto (OI)',
-        color: 'amber',
-        body: '• Troque o substantivo por <strong>ISSO</strong>.<br>• <strong>Objeto Indireto (Garfo):</strong> o termo com preposição continua fazendo sentido com o verbo → <em>Entregou ISSO aos vencedores</em> (OI).<br>• <strong>Complemento Nominal (Escadinha):</strong> quebra com o verbo, pois completa um <strong>nome</strong> (substantivo abstrato, adjetivo ou advérbio) → <em>Têm certeza da falha</em> ("têm ISSO da falha" quebra = CN); <em>nocivo à saúde</em> (CN de adjetivo); <em>favoravelmente à mudança</em> (CN de advérbio).'
-      },
-      {
-        title: '🚨 Regras de Ouro da Vírgula (Pontuação)',
-        color: 'rose',
-        body: '• <strong>PROIBIDO:</strong> separar <strong>sujeito do verbo</strong> ou <strong>verbo do objeto</strong> (ordem direta).<br>• <strong>OBRIGATÓRIO:</strong> isolar <strong>aposto explicativo</strong>, <strong>vocativo</strong>, <strong>adjunto adverbial deslocado</strong> (longo), <strong>conjunções adversativas/conclusivas</strong> (<em>mas, porém, logo</em>), <strong>oração adverbial antecipada</strong> e <strong>oração adjetiva explicativa</strong>.'
-      },
-      {
-        title: '🔗 Conjunções Coordenativas (3A + CE)',
-        color: 'emerald',
-        body: '• <strong>Aditivas:</strong> e, nem, não só... mas também, bem como.<br>• <strong>Adversativas:</strong> mas, porém, todavia, contudo, entretanto, no entanto, não obstante, e (= mas).<br>• <strong>Alternativas:</strong> ou, ora... ora, quer... quer, já... já, seja... seja.<br>• <strong>Conclusivas:</strong> logo, portanto, por conseguinte, destarte, dessarte, assim, pois (após o verbo, entre vírgulas).<br>• <strong>Explicativas:</strong> porque, que, porquanto, pois (antes do verbo, comum após imperativo).'
-      },
-      {
-        title: '🧭 Subordinativas Adverbiais (6C + FPT) & Pares Traiçoeiros',
-        color: 'indigo',
-        body: '• <strong>Causal:</strong> porque, visto que, já que, uma vez que, porquanto, <strong>na medida em que</strong>, como (início).<br>• <strong>Concessiva:</strong> embora, <strong>conquanto</strong>, <strong>posto que</strong>, malgrado, se bem que, ainda que, mesmo que.<br>• <strong>Condicional:</strong> se, caso, <strong>contanto que</strong>, desde que, salvo se, a menos que.<br>• <strong>Conformativa:</strong> conforme, segundo, <strong>consoante</strong>, como (= conforme).<br>• <strong>Consecutiva:</strong> tão/tanto/tal/tamanho... que, de modo que.<br>• <strong>Comparativa:</strong> como, mais/menos... (do) que.<br>• <strong>Final:</strong> para que, <strong>a fim de que</strong>.<br>• <strong>Proporcional:</strong> <strong>à medida que</strong>, à proporção que, quanto mais... mais.<br>• <strong>Temporal:</strong> quando, enquanto, assim que, logo que, <strong>mal</strong> (= assim que).'
-      },
-      {
-        title: '👤 Pronomes (Relativos, O/A vs. Lhe e Demonstrativos)',
-        color: 'amber',
-        body: '• <strong>Relativos:</strong> <em>que / o qual</em> (retomam nome); <em>cujo</em> (posse, concorda com o seguinte e <strong>NUNCA</strong> aceita artigo depois); <em>onde</em> (lugar fixo) vs. <em>aonde</em> (movimento com prep. "a") vs. <em>em que</em> (tempo/ideia).<br>• <strong>O/A vs. Lhe:</strong> <em>o/a/os/as</em> (-lo/-la, -no/-na) = Objeto Direto; <em>lhe/lhes</em> = Objeto Indireto (= a ele/ela).<br>• <strong>Demonstrativos:</strong> <em>Este</em> = presente / perto de quem fala / o que ainda será dito; <em>Esse</em> = ouvinte / retoma o já dito; <em>Aquele</em> = distante / 1º citado.'
-      }
-    ];
-
-    // =========================================================================
-    // 3. BANCO DO NOVO MODO: 🔬 RAIO-X DA FRASE (20 FRASES COMPLETAS)
-    // =========================================================================
-    const XRAY_SENTENCES = [
-      // --- FRASE 1: Termos + Vírgula ERRADA (Sujeito / Verbo) ---
-      {
-        id: 'xr01',
-        packs: ['termos', 'virgula', 'morfo'],
-        title: 'Ordem Direta & Vírgula Proibida',
-        tokens: [
-          {
-            text: 'Os novos analistas',
-            target: {
-              type: 'Função Sintática',
-              options: ['Sujeito simples', 'Objeto direto', 'Aposto explicativo', 'Predicativo do sujeito'],
-              answer: 'Sujeito simples',
-              shortTag: 'Sujeito',
-              explanation: 'Quem revisou o relatório? "Os novos analistas" (núcleo: analistas). É sujeito simples.'
-            }
-          },
-          {
-            text: ',',
-            isComma: true,
-            target: {
-              type: 'Análise da Vírgula',
-              options: [
-                'Vírgula ERRADA: separa sujeito do verbo',
-                'Vírgula CORRETA: isola aposto explicativo',
-                'Vírgula CORRETA: isola adjunto adverbial deslocado',
-                'Vírgula CORRETA: antecede conjunção adversativa'
-              ],
-              answer: 'Vírgula ERRADA: separa sujeito do verbo',
-              shortTag: 'Vírgula ❌ Suj/V',
-              explanation: 'Regra de ouro: nunca se separa o sujeito do verbo com uma única vírgula.'
-            }
-          },
-          {
-            text: 'revisaram',
-            target: {
-              type: 'Função Sintática',
-              options: ['Verbo transitivo direto (VTD)', 'Verbo de ligação', 'Verbo intransitivo', 'Verbo transitivo indireto (VTI)'],
-              answer: 'Verbo transitivo direto (VTD)',
-              shortTag: 'VTD',
-              explanation: 'Quem revisa, revisa ALGO (sem preposição obrigatória) → VTD.'
-            }
-          },
-          {
-            text: 'o relatório anual',
-            target: {
-              type: 'Função Sintática',
-              options: ['Objeto direto', 'Objeto indireto', 'Complemento nominal', 'Adjunto adverbial'],
-              answer: 'Objeto direto',
-              shortTag: 'OD',
-              explanation: 'Completa o VTD "revisaram" sem preposição → Objeto Direto.'
-            }
-          },
-          {
-            text: 'rapidamente.',
-            target: {
-              type: 'Classe de Palavras',
-              options: ['Advérbio de modo', 'Adjetivo', 'Substantivo abstrato', 'Conjunção'],
-              answer: 'Advérbio de modo',
-              shortTag: 'Adv. Modo',
-              explanation: 'Palavra invariável terminada em "-mente" que modifica o verbo indicando modo.'
-            }
-          }
-        ]
-      },
-
-      // --- FRASE 2: Teste do ISSO — Complemento Nominal de Substantivo Abstrato ---
-      {
-        id: 'xr02',
-        packs: ['termos', 'morfo'],
-        title: 'Teste do ISSO: CN de Substantivo Abstrato',
-        tokens: [
-          {
-            text: 'Os técnicos',
-            target: {
-              type: 'Função Sintática',
-              options: ['Sujeito simples', 'Objeto direto', 'Vocativo', 'Agente da passiva'],
-              answer: 'Sujeito simples',
-              shortTag: 'Sujeito',
-              explanation: 'Quem tem certeza? "Os técnicos" → Sujeito simples.'
-            }
-          },
-          { text: 'têm' },
-          {
-            text: 'certeza',
-            target: {
-              type: 'Classe de Palavras',
-              options: ['Substantivo abstrato', 'Adjetivo', 'Advérbio', 'Verbo no infinitivo'],
-              answer: 'Substantivo abstrato',
-              shortTag: 'Subst. Abstrato',
-              explanation: '"Certeza" é um substantivo abstrato que exige complemento com preposição ("certeza de algo").'
-            }
-          },
-          {
-            text: 'da falha no sistema',
-            target: {
-              type: 'Função Sintática',
-              options: ['Complemento nominal', 'Objeto indireto', 'Agente da passiva', 'Adjunto adverbial'],
-              answer: 'Complemento nominal',
-              shortTag: 'CN',
-              explanation: 'Teste do ISSO: "Os técnicos têm ISSO da falha" quebra! Logo completa o nome "certeza" → Complemento Nominal.'
-            }
-          },
-          {
-            text: 'desde ontem.',
-            target: {
-              type: 'Função Sintática',
-              options: ['Adjunto adverbial de tempo', 'Objeto indireto', 'Complemento nominal', 'Predicativo do sujeito'],
-              answer: 'Adjunto adverbial de tempo',
-              shortTag: 'Adj. Adv. Tempo',
-              explanation: 'Indica circunstância temporal (quando?) ligada à oração.'
-            }
-          }
-        ]
-      },
-
-      // --- FRASE 3: Verbo Bitransitivo (Garfo: OD + OI) ---
-      {
-        id: 'xr03',
-        packs: ['termos', 'virgula'],
-        title: 'Verbo Bitransitivo (Garfo) & Vírgula Proibida',
-        tokens: [
-          { text: 'O diretor' },
-          {
-            text: 'entregou',
-            target: {
-              type: 'Função Sintática',
-              options: ['Verbo transitivo direto e indireto (VTDI)', 'Verbo de ligação', 'Verbo intransitivo', 'Verbo transitivo indireto'],
-              answer: 'Verbo transitivo direto e indireto (VTDI)',
-              shortTag: 'VTDI',
-              explanation: 'Quem entrega, entrega ALGO (OD) A ALGUÉM (OI) → verbo bitransitivo.'
-            }
-          },
-          {
-            text: ',',
-            isComma: true,
-            target: {
-              type: 'Análise da Vírgula',
-              options: [
-                'Vírgula ERRADA: separa verbo do objeto direto',
-                'Vírgula CORRETA: isola aposto explicativo',
-                'Vírgula CORRETA: isola vocativo',
-                'Vírgula CORRETA: separa orações coordenadas'
-              ],
-              answer: 'Vírgula ERRADA: separa verbo do objeto direto',
-              shortTag: 'Vírgula ❌ V/OD',
-              explanation: 'Não se separa o verbo de seu complemento (objeto direto) com vírgula.'
-            }
-          },
-          {
-            text: 'a medalha',
-            target: {
-              type: 'Função Sintática',
-              options: ['Objeto direto', 'Sujeito simples', 'Complemento nominal', 'Predicativo'],
-              answer: 'Objeto direto',
-              shortTag: 'OD',
-              explanation: 'Responde a "entregou o quê?" sem preposição → Objeto Direto.'
-            }
-          },
-          {
-            text: 'aos vencedores.',
-            target: {
-              type: 'Função Sintática',
-              options: ['Objeto indireto', 'Complemento nominal', 'Agente da passiva', 'Adjunto adnominal'],
-              answer: 'Objeto indireto',
-              shortTag: 'OI',
-              explanation: 'Teste do ISSO: "O diretor entregou ISSO aos vencedores" faz sentido! Liga-se ao verbo → Objeto Indireto.'
-            }
-          }
-        ]
-      },
-
-      // --- FRASE 4: Aposto Explicativo & Vírgulas Corretas ---
-      {
-        id: 'xr04',
-        packs: ['termos', 'virgula'],
-        title: 'Aposto Explicativo Isolado por Vírgulas',
-        tokens: [
-          {
-            text: 'Beatriz',
-            target: {
-              type: 'Função Sintática',
-              options: ['Sujeito simples', 'Vocativo', 'Objeto direto', 'Predicativo do sujeito'],
-              answer: 'Sujeito simples',
-              shortTag: 'Sujeito',
-              explanation: 'Quem conferiu o horário? "Beatriz" é o sujeito da oração.'
-            }
-          },
-          {
-            text: ',',
-            isComma: true,
-            target: {
-              type: 'Análise da Vírgula',
-              options: [
-                'Vírgula CORRETA: isola aposto explicativo',
-                'Vírgula ERRADA: separa sujeito do verbo',
-                'Vírgula CORRETA: isola vocativo',
-                'Vírgula CORRETA: antecede conjunção adversativa'
-              ],
-              answer: 'Vírgula CORRETA: isola aposto explicativo',
-              shortTag: 'Vírgula ✅ Aposto',
-              explanation: 'O aposto explicativo entre o sujeito e o verbo deve vir obrigatoriamente entre vírgulas.'
-            }
-          },
-          {
-            text: 'a nova supervisora do setor',
-            target: {
-              type: 'Função Sintática',
-              options: ['Aposto explicativo', 'Vocativo', 'Predicativo do sujeito', 'Objeto direto'],
-              answer: 'Aposto explicativo',
-              shortTag: 'Aposto',
-              explanation: 'Esclarece quem é Beatriz (aceita o teste "que é a nova supervisora").'
-            }
-          },
-          { text: ',' },
-          { text: 'conferiu' },
-          {
-            text: 'o horário.',
-            target: {
-              type: 'Função Sintática',
-              options: ['Objeto direto', 'Sujeito simples', 'Adjunto adverbial', 'Objeto indireto'],
-              answer: 'Objeto direto',
-              shortTag: 'OD',
-              explanation: 'Quem confere, confere ALGO → "o horário" é Objeto Direto.'
-            }
-          }
-        ]
-      },
-
-      // --- FRASE 5: Vocativo & Imperativo + Explicativa ---
-      {
-        id: 'xr05',
-        packs: ['termos', 'composto', 'virgula'],
-        title: 'Vocativo + Oração Explicativa',
-        tokens: [
-          {
-            text: 'Candidatos',
-            target: {
-              type: 'Função Sintática',
-              options: ['Vocativo', 'Sujeito simples', 'Aposto explicativo', 'Objeto direto'],
-              answer: 'Vocativo',
-              shortTag: 'Vocativo',
-              explanation: 'É um chamamento direto às pessoas com quem se fala (aceita "Ó candidatos!").'
-            }
-          },
-          {
-            text: ',',
-            isComma: true,
-            target: {
-              type: 'Análise da Vírgula',
-              options: [
-                'Vírgula CORRETA: isola vocativo',
-                'Vírgula ERRADA: separa sujeito do verbo',
-                'Vírgula CORRETA: isola aposto explicativo',
-                'Vírgula CORRETA: isola adjunto adverbial'
-              ],
-              answer: 'Vírgula CORRETA: isola vocativo',
-              shortTag: 'Vírgula ✅ Vocativo',
-              explanation: 'O vocativo é sempre separado por vírgula do restante da frase.'
-            }
-          },
-          { text: 'revisem o cartão,' },
-          {
-            text: 'pois',
-            target: {
-              type: 'Classe de Palavras',
-              options: ['Conjunção coordenativa explicativa', 'Conjunção coordenativa conclusiva', 'Preposição essencial', 'Pronome relativo'],
-              answer: 'Conjunção coordenativa explicativa',
-              shortTag: 'Conj. Explic.',
-              explanation: 'Anteposto ao verbo, justificando uma ordem no imperativo ("revisem"), "pois" = porque (explicativa).'
-            }
-          },
-          {
-            text: 'o tempo está acabando.',
-            target: {
-              type: 'Classificação da Oração',
-              options: ['Oração coordenada sindética explicativa', 'Oração coordenada sindética conclusiva', 'Oração subordinada consecutiva', 'Oração coordenada assindética'],
-              answer: 'Oração coordenada sindética explicativa',
-              shortTag: 'Coord. Explicativa',
-              explanation: 'Introduzida por "pois" antes do verbo, justifica a ordem anterior.'
-            }
-          }
-        ]
-      },
-
-      // --- FRASE 6: Predicado na Ordem Invertida (Sujeito Posposto) ---
-      {
-        id: 'xr06',
-        packs: ['termos', 'morfo'],
-        title: 'Ordem Invertida & Sujeito Posposto',
-        tokens: [
-          {
-            text: 'Surgiram durante o debate',
-            target: {
-              type: 'Função Sintática',
-              options: ['Predicado completo', 'Sujeito composto', 'Objeto direto', 'Oração sem sujeito'],
-              answer: 'Predicado completo',
-              shortTag: 'Predicado',
-              explanation: 'Na ordem direta: "Várias dúvidas relevantes surgiram durante o debate". Retirando o sujeito, o que sobra é o predicado!'
-            }
-          },
-          {
-            text: 'várias',
-            target: {
-              type: 'Função Sintática',
-              options: ['Adjunto adnominal', 'Núcleo do sujeito', 'Adjunto adverbial', 'Predicativo'],
-              answer: 'Adjunto adnominal',
-              shortTag: 'Adj. Adnom.',
-              explanation: 'Pronome indefinido que acompanha e determina o núcleo "dúvidas" dentro do sujeito.'
-            }
-          },
-          {
-            text: 'dúvidas',
-            target: {
-              type: 'Função Sintática',
-              options: ['Núcleo do sujeito', 'Objeto direto', 'Adjunto adnominal', 'Complemento nominal'],
-              answer: 'Núcleo do sujeito',
-              shortTag: 'Núcleo Suj.',
-              explanation: 'Palavra principal (substantivo) do sujeito posposto "várias dúvidas relevantes".'
-            }
-          },
-          {
-            text: 'relevantes.',
-            target: {
-              type: 'Classe de Palavras',
-              options: ['Adjetivo', 'Advérbio', 'Substantivo', 'Conjunção'],
-              answer: 'Adjetivo',
-              shortTag: 'Adjetivo',
-              explanation: 'Caracteriza o substantivo "dúvidas" (exercendo função de adjunto adnominal).'
-            }
-          }
-        ]
-      },
-
-      // --- FRASE 7: Verbo de Ligação + Predicativo + CN de Adjetivo ---
-      {
-        id: 'xr07',
-        packs: ['termos', 'morfo'],
-        title: 'Verbo de Ligação & CN de Adjetivo',
-        tokens: [
-          {
-            text: 'O novo horário',
-            target: {
-              type: 'Função Sintática',
-              options: ['Sujeito simples', 'Objeto direto', 'Adjunto adverbial', 'Aposto'],
-              answer: 'Sujeito simples',
-              shortTag: 'Sujeito',
-              explanation: 'Termo sobre o qual se declara uma característica ("é favorável").'
-            }
-          },
-          {
-            text: 'é',
-            target: {
-              type: 'Função Sintática',
-              options: ['Verbo de ligação', 'Verbo transitivo direto', 'Verbo transitivo indireto', 'Verbo intransitivo'],
-              answer: 'Verbo de ligação',
-              shortTag: 'VL',
-              explanation: 'O verbo "ser" atua como ponte entre o sujeito e o predicativo "favorável".'
-            }
-          },
-          {
-            text: 'favorável',
-            target: {
-              type: 'Função Sintática',
-              options: ['Predicativo do sujeito', 'Objeto direto', 'Adjunto adverbial', 'Núcleo do sujeito'],
-              answer: 'Predicativo do sujeito',
-              shortTag: 'Pred. Suj.',
-              explanation: 'Adjetivo que atribui característica ao sujeito por meio do verbo de ligação.'
-            }
-          },
-          {
-            text: 'aos estudantes.',
-            target: {
-              type: 'Função Sintática',
-              options: ['Complemento nominal', 'Objeto indireto', 'Agente da passiva', 'Adjunto adnominal'],
-              answer: 'Complemento nominal',
-              shortTag: 'CN (Adjetivo)',
-              explanation: 'Verbo de ligação nunca pede objeto indireto! "Aos estudantes" completa o adjetivo "favorável" → CN.'
-            }
-          }
-        ]
-      },
-
-      // --- FRASE 8: Voz Passiva & Agente da Passiva ---
-      {
-        id: 'xr08',
-        packs: ['termos', 'morfo'],
-        title: 'Voz Passiva Analítica & Agente da Passiva',
-        tokens: [
-          {
-            text: 'O contrato',
-            target: {
-              type: 'Função Sintática',
-              options: ['Sujeito paciente', 'Objeto direto', 'Agente da passiva', 'Vocativo'],
-              answer: 'Sujeito paciente',
-              shortTag: 'Suj. Paciente',
-              explanation: 'Na voz passiva, "O contrato" sofre a ação de ser assinado.'
-            }
-          },
-          {
-            text: 'foi assinado',
-            target: {
-              type: 'Classe de Palavras',
-              options: ['Locução verbal (voz passiva)', 'Verbo de ligação simples', 'Substantivo composto', 'Conjunção'],
-              answer: 'Locução verbal (voz passiva)',
-              shortTag: 'Loc. Verbal',
-              explanation: 'Verbo auxiliar "ser" + particípio ("assinado") formando a voz passiva analítica.'
-            }
-          },
-          {
-            text: 'pela diretora financeira',
-            target: {
-              type: 'Função Sintática',
-              options: ['Agente da passiva', 'Complemento nominal', 'Objeto indireto', 'Adjunto adverbial de lugar'],
-              answer: 'Agente da passiva',
-              shortTag: 'Ag. Passiva',
-              explanation: 'Indica quem praticou a ação na voz passiva (na ativa: "A diretora financeira assinou o contrato").'
-            }
-          },
-          {
-            text: 'na sede.',
-            target: {
-              type: 'Função Sintática',
-              options: ['Adjunto adverbial de lugar', 'Objeto indireto', 'Complemento nominal', 'Aposto'],
-              answer: 'Adjunto adverbial de lugar',
-              shortTag: 'Adj. Adv. Lugar',
-              explanation: 'Expressa a circunstância de lugar (onde foi assinado?).'
-            }
-          }
-        ]
-      },
-
-      // --- FRASE 9: Adjunto Adverbial Deslocado + Oração Sem Sujeito ---
-      {
-        id: 'xr09',
-        packs: ['termos', 'virgula'],
-        title: 'Adjunto Adverbial Deslocado & Oração Sem Sujeito',
-        tokens: [
-          {
-            text: 'Na semana passada',
-            target: {
-              type: 'Função Sintática',
-              options: ['Adjunto adverbial de tempo', 'Sujeito simples', 'Objeto direto', 'Aposto explicativo'],
-              answer: 'Adjunto adverbial de tempo',
-              shortTag: 'Adj. Adv. Tempo',
-              explanation: 'Locução adverbial deslocada para o início da frase indicando tempo.'
-            }
-          },
-          {
-            text: ',',
-            isComma: true,
-            target: {
-              type: 'Análise da Vírgula',
-              options: [
-                'Vírgula CORRETA: isola adjunto adverbial deslocado',
-                'Vírgula ERRADA: separa sujeito do verbo',
-                'Vírgula CORRETA: isola vocativo',
-                'Vírgula CORRETA: isola oração adjetiva'
-              ],
-              answer: 'Vírgula CORRETA: isola adjunto adverbial deslocado',
-              shortTag: 'Vírgula ✅ Adj. Adv.',
-              explanation: 'Adjunto adverbial longo deslocado para o início do período exige vírgula.'
-            }
-          },
-          {
-            text: 'houve',
-            target: {
-              type: 'Função Sintática',
-              options: ['Verbo impessoal (oração sem sujeito)', 'Verbo de ligação', 'Verbo com sujeito indeterminado', 'Verbo com sujeito oculto'],
-              answer: 'Verbo impessoal (oração sem sujeito)',
-              shortTag: 'Oração s/ Suj.',
-              explanation: 'O verbo "haver" no sentido de "existir" é impessoal (fica sempre no singular, sem sujeito).'
-            }
-          },
-          {
-            text: 'protestos pacíficos',
-            target: {
-              type: 'Função Sintática',
-              options: ['Objeto direto', 'Sujeito simples', 'Predicativo do sujeito', 'Agente da passiva'],
-              answer: 'Objeto direto',
-              shortTag: 'OD',
-              explanation: 'Cuidado! Com "haver" = existir, o termo que vem depois NÃO é sujeito — é Objeto Direto!'
-            }
-          },
-          { text: 'na praça.' }
-        ]
-      },
-
-      // --- FRASE 10: Sujeito Indeterminado com VTI + SE ---
-      {
-        id: 'xr10',
-        packs: ['termos', 'morfo'],
-        title: 'Sujeito Indeterminado (VTI + SE)',
-        tokens: [
-          {
-            text: 'Necessita-se',
-            target: {
-              type: 'Função Sintática',
-              options: ['Verbo com sujeito indeterminado', 'Oração sem sujeito', 'Sujeito oculto', 'Voz passiva sintética'],
-              answer: 'Verbo com sujeito indeterminado',
-              shortTag: 'Suj. Indeterm.',
-              explanation: 'Verbo transitivo indireto ("necessitar de") na 3ª pessoa do singular + "se" = Sujeito Indeterminado.'
-            }
-          },
-          {
-            text: 'se',
-            target: {
-              type: 'Classe de Palavras',
-              options: ['Índice de indeterminação do sujeito', 'Pronome apassivador', 'Conjunção condicional', 'Conjunção integrante'],
-              answer: 'Índice de indeterminação do sujeito',
-              shortTag: 'IIS',
-              explanation: 'Junto a VTI (com preposição depois), o "se" é Índice de Indeterminação do Sujeito (IIS).'
-            }
-          },
-          {
-            text: 'de tradutores fluentes',
-            target: {
-              type: 'Função Sintática',
-              options: ['Objeto indireto', 'Sujeito paciente', 'Objeto direto', 'Complemento nominal'],
-              answer: 'Objeto indireto',
-              shortTag: 'OI',
-              explanation: 'Quem necessita, necessita DE algo → "de tradutores fluentes" é Objeto Indireto.'
-            }
-          },
-          {
-            text: 'para o congresso.',
-            target: {
-              type: 'Função Sintática',
-              options: ['Adjunto adverbial de finalidade', 'Objeto direto', 'Aposto', 'Predicativo'],
-              answer: 'Adjunto adverbial de finalidade',
-              shortTag: 'Adj. Adv. Final.',
-              explanation: 'Indica o objetivo/finalidade para o qual se necessita de tradutores.'
-            }
-          }
-        ]
-      },
-
-      // --- FRASE 11: Conjunção Adversativa & Vírgula Obrigatória ---
-      {
-        id: 'xr11',
-        packs: ['composto', 'virgula'],
-        title: 'Oração Coordenada Adversativa',
-        tokens: [
-          {
-            text: 'O relatório ficou pronto cedo',
-            target: {
-              type: 'Classificação da Oração',
-              options: ['Oração coordenada assindética', 'Oração subordinada adverbial', 'Oração coordenada sindética', 'Oração subordinada substantiva'],
-              answer: 'Oração coordenada assindética',
-              shortTag: 'Coord. Assind.',
-              explanation: 'Oração independente sem conjunção introduzindo-a → coordenada assindética.'
-            }
-          },
-          {
-            text: ',',
-            isComma: true,
-            target: {
-              type: 'Análise da Vírgula',
-              options: [
-                'Vírgula CORRETA: antecede conjunção adversativa',
-                'Vírgula ERRADA: separa sujeito do verbo',
-                'Vírgula CORRETA: isola vocativo',
-                'Vírgula CORRETA: isola aposto explicativo'
-              ],
-              answer: 'Vírgula CORRETA: antecede conjunção adversativa',
-              shortTag: 'Vírgula ✅ Advers.',
-              explanation: 'Antes de conjunções adversativas (mas, porém, todavia, contudo), a vírgula é obrigatória.'
-            }
-          },
-          {
-            text: 'todavia',
-            target: {
-              type: 'Classe de Palavras',
-              options: ['Conjunção coordenativa adversativa', 'Conjunção coordenativa conclusiva', 'Conjunção subordinativa concessiva', 'Advérbio de tempo'],
-              answer: 'Conjunção coordenativa adversativa',
-              shortTag: 'Conj. Advers.',
-              explanation: '"Todavia" equivale a "mas / porém" → coordenativa adversativa.'
-            }
-          },
-          {
-            text: 'precisou de uma revisão final.',
-            target: {
-              type: 'Classificação da Oração',
-              options: ['Oração coordenada sindética adversativa', 'Oração subordinada concessiva', 'Oração coordenada conclusiva', 'Oração subordinada causal'],
-              answer: 'Oração coordenada sindética adversativa',
-              shortTag: 'Coord. Advers.',
-              explanation: 'Oração iniciada por conjunção adversativa com sujeito oculto ("O relatório").'
-            }
-          }
-        ]
-      },
-
-      // --- FRASE 12: Conjunção Concessiva Antecipada + Vírgula ---
-      {
-        id: 'xr12',
-        packs: ['composto', 'virgula'],
-        title: 'Oração Adverbial Concessiva Antecipada',
-        tokens: [
-          {
-            text: 'Conquanto',
-            target: {
-              type: 'Classe de Palavras',
-              options: ['Conjunção subordinativa concessiva', 'Conjunção subordinativa causal', 'Conjunção coordenativa conclusiva', 'Conjunção condicional'],
-              answer: 'Conjunção subordinativa concessiva',
-              shortTag: 'Conj. Concess.',
-              explanation: 'Macete: CONquanto = CONcessiva (= embora). Nunca confunda com porquanto (= porque)!'
-            }
-          },
-          {
-            text: 'a prova estivesse difícil',
-            target: {
-              type: 'Classificação da Oração',
-              options: ['Oração subordinada adverbial concessiva', 'Oração coordenada adversativa', 'Oração subordinada causal', 'Oração principal'],
-              answer: 'Oração subordinada adverbial concessiva',
-              shortTag: 'Sub. Concessiva',
-              explanation: 'Expressa um obstáculo que não impediu a ação principal.'
-            }
-          },
-          {
-            text: ',',
-            isComma: true,
-            target: {
-              type: 'Análise da Vírgula',
-              options: [
-                'Vírgula CORRETA: isola oração adverbial antecipada',
-                'Vírgula ERRADA: separa sujeito do verbo',
-                'Vírgula CORRETA: isola aposto explicativo',
-                'Vírgula ERRADA: separa verbo do objeto'
-              ],
-              answer: 'Vírgula CORRETA: isola oração adverbial antecipada',
-              shortTag: 'Vírgula ✅ Adv. Antec.',
-              explanation: 'Quando a oração subordinada adverbial vem ANTES da principal, a vírgula é obrigatória.'
-            }
-          },
-          {
-            text: 'os candidatos passaram.',
-            target: {
-              type: 'Classificação da Oração',
-              options: ['Oração principal', 'Oração subordinada adjetiva', 'Oração coordenada assindética', 'Oração subordinada substantiva'],
-              answer: 'Oração principal',
-              shortTag: 'Oração Principal',
-              explanation: 'É a oração nuclear do período composto por subordinação.'
-            }
-          }
-        ]
-      },
-
-      // --- FRASE 13: Oração Subordinada Adjetiva Explicativa vs Restritiva ---
-      {
-        id: 'xr13',
-        packs: ['composto', 'virgula', 'morfo'],
-        title: 'Oração Adjetiva Explicativa & Pronome Relativo',
-        tokens: [
-          { text: 'Os médicos' },
-          {
-            text: ',',
-            isComma: true,
-            target: {
-              type: 'Análise da Vírgula',
-              options: [
-                'Vírgula CORRETA: isola oração adjetiva explicativa',
-                'Vírgula ERRADA: separa sujeito do verbo',
-                'Vírgula CORRETA: isola vocativo',
-                'Vírgula CORRETA: antecede conjunção conclusiva'
-              ],
-              answer: 'Vírgula CORRETA: isola oração adjetiva explicativa',
-              shortTag: 'Vírgula ✅ Adj. Explic.',
-              explanation: 'As vírgulas isolam a oração adjetiva explicativa (generalizando para todos os médicos).'
-            }
-          },
-          {
-            text: 'que',
-            target: {
-              type: 'Classe de Palavras',
-              options: ['Pronome relativo', 'Conjunção integrante', 'Conjunção explicativa', 'Conjunção consecutiva'],
-              answer: 'Pronome relativo',
-              shortTag: 'Pron. Relativo',
-              explanation: 'Retoma "Os médicos" e pode ser trocado por "os quais".'
-            }
-          },
-          {
-            text: 'fazem juramento ético',
-            target: {
-              type: 'Classificação da Oração',
-              options: ['Oração subordinada adjetiva explicativa', 'Oração subordinada adjetiva restritiva', 'Oração subordinada substantiva subjetiva', 'Oração coordenada explicativa'],
-              answer: 'Oração subordinada adjetiva explicativa',
-              shortTag: 'Sub. Adj. Explic.',
-              explanation: 'Iniciada por pronome relativo e isolada por vírgulas → Adjetiva Explicativa.'
-            }
-          },
-          { text: ', merecem respeito.' }
-        ]
-      },
-
-      // --- FRASE 14: Oração Subordinada Substantiva Subjetiva ---
-      {
-        id: 'xr14',
-        packs: ['composto', 'morfo'],
-        title: 'Subordinada Substantiva Subjetiva (Teste do ISSO)',
-        tokens: [
-          {
-            text: 'É fundamental',
-            target: {
-              type: 'Classificação da Oração',
-              options: ['Oração principal (sem sujeito explícito)', 'Oração coordenada assindética', 'Oração subordinada adverbial', 'Oração subordinada adjetiva'],
-              answer: 'Oração principal (sem sujeito explícito)',
-              shortTag: 'Oração Principal',
-              explanation: 'Estrutura típica "É + adjetivo": o sujeito virá na oração subordinada seguinte.'
-            }
-          },
-          {
-            text: 'que',
-            target: {
-              type: 'Classe de Palavras',
-              options: ['Conjunção integrante', 'Pronome relativo', 'Conjunção causal', 'Advérbio'],
-              answer: 'Conjunção integrante',
-              shortTag: 'Conj. Integrante',
-              explanation: 'Introduz uma oração que pode ser trocada inteira por "ISSO" ("É fundamental ISSO").'
-            }
-          },
-          {
-            text: 'o grupo revise os dados.',
-            target: {
-              type: 'Classificação da Oração',
-              options: ['Oração subordinada substantiva subjetiva', 'Oração subordinada substantiva objetiva direta', 'Oração subordinada adjetiva', 'Oração coordenada sindética'],
-              answer: 'Oração subordinada substantiva subjetiva',
-              shortTag: 'Subst. Subjetiva',
-              explanation: 'Trocando por ISSO: "É fundamental ISSO" → "ISSO é fundamental". Exerce função de SUJEITO!'
-            }
-          }
-        ]
-      },
-
-      // --- FRASE 15: Sujeito Composto & Núcleos do Sujeito ---
-      {
-        id: 'xr15',
-        packs: ['termos', 'morfo'],
-        title: 'Sujeito Composto & Adjuntos Adnominais',
-        tokens: [
-          {
-            text: 'O',
-            target: {
-              type: 'Função Sintática',
-              options: ['Adjunto adnominal', 'Núcleo do sujeito', 'Objeto direto', 'Aposto'],
-              answer: 'Adjunto adnominal',
-              shortTag: 'Adj. Adnom.',
-              explanation: 'Artigo definido que acompanha o substantivo "caderno" dentro do sujeito.'
-            }
-          },
-          {
-            text: 'caderno',
-            target: {
-              type: 'Função Sintática',
-              options: ['Núcleo do sujeito', 'Adjunto adnominal', 'Predicativo', 'Objeto direto'],
-              answer: 'Núcleo do sujeito',
-              shortTag: 'Núcleo Suj. 1',
-              explanation: 'Primeiro substantivo principal do sujeito composto ("caderno" e "caneta").'
-            }
-          },
-          { text: 'azul e a' },
-          {
-            text: 'caneta',
-            target: {
-              type: 'Função Sintática',
-              options: ['Núcleo do sujeito', 'Objeto direto', 'Adjunto adnominal', 'Complemento nominal'],
-              answer: 'Núcleo do sujeito',
-              shortTag: 'Núcleo Suj. 2',
-              explanation: 'Segundo núcleo, formando um sujeito composto (2 núcleos).'
-            }
-          },
-          { text: 'preta sumiram' },
-          {
-            text: 'da gaveta.',
-            target: {
-              type: 'Função Sintática',
-              options: ['Adjunto adverbial de lugar', 'Objeto indireto', 'Complemento nominal', 'Agente da passiva'],
-              answer: 'Adjunto adverbial de lugar',
-              shortTag: 'Adj. Adv. Lugar',
-              explanation: '"Sumir" é intransitivo; "da gaveta" indica o lugar de onde sumiram.'
-            }
-          }
-        ]
-      },
-
-      // --- FRASE 16: Pois Conclusivo (Posposto ao Verbo) + Vírgulas ---
-      {
-        id: 'xr16',
-        packs: ['composto', 'virgula'],
-        title: 'O Camaleão POIS (Conclusivo)',
-        tokens: [
-          {
-            text: 'Todos estudaram com método;',
-            target: {
-              type: 'Classificação da Oração',
-              options: ['Oração coordenada assindética', 'Oração subordinada causal', 'Oração subordinada final', 'Oração coordenada explicativa'],
-              answer: 'Oração coordenada assindética',
-              shortTag: 'Coord. Assind.',
-              explanation: 'Primeira oração independente, sem conjunção.'
-            }
-          },
-          { text: 'merecem' },
-          {
-            text: ',',
-            isComma: true,
-            target: {
-              type: 'Análise da Vírgula',
-              options: [
-                'Vírgula CORRETA: isola conjunção conclusiva deslocada',
-                'Vírgula ERRADA: separa verbo do objeto direto',
-                'Vírgula CORRETA: isola vocativo',
-                'Vírgula ERRADA: separa sujeito do verbo'
-              ],
-              answer: 'Vírgula CORRETA: isola conjunção conclusiva deslocada',
-              shortTag: 'Vírgula ✅ Conj. Desl.',
-              explanation: 'Conjunções deslocadas para o meio da oração (como "pois" conclusivo ou "porém") ficam obrigatoriamente entre vírgulas.'
-            }
-          },
-          {
-            text: 'pois',
-            target: {
-              type: 'Classe de Palavras',
-              options: ['Conjunção coordenativa conclusiva', 'Conjunção coordenativa explicativa', 'Conjunção subordinativa causal', 'Advérbio'],
-              answer: 'Conjunção coordenativa conclusiva',
-              shortTag: 'Conj. Concl.',
-              explanation: 'Posposto ao verbo ("merecem") e entre vírgulas, "pois" equivale a PORTANTO (conclusiva).'
-            }
-          },
-          { text: ', a aprovação.' }
-        ]
-      },
-
-      // --- FRASE 17: Pronome Relativo CUJO + Sujeito Oculto ---
-      {
-        id: 'xr17',
-        packs: ['composto', 'morfo'],
-        title: 'Pronome Relativo CUJO & Regência',
-        tokens: [
-          {
-            text: 'Conheci',
-            target: {
-              type: 'Função Sintática',
-              options: ['Verbo com sujeito oculto (elíptico)', 'Verbo com sujeito indeterminado', 'Oração sem sujeito', 'Verbo de ligação'],
-              answer: 'Verbo com sujeito oculto (elíptico)',
-              shortTag: 'Suj. Oculto (Eu)',
-              explanation: 'Pela desinência verbal ("Conheci"), sabemos exatamente que o sujeito é "Eu" (oculto/desinencial).'
-            }
-          },
-          { text: 'a escritora' },
-          {
-            text: 'cujo',
-            target: {
-              type: 'Classe de Palavras',
-              options: ['Pronome relativo (indica posse)', 'Conjunção integrante', 'Pronome demonstrativo', 'Advérbio relativo'],
-              answer: 'Pronome relativo (indica posse)',
-              shortTag: 'Pron. Rel. Posse',
-              explanation: '"Cujo" indica posse ("livro da escritora"), concorda com "livro" e nunca aceita artigo depois.'
-            }
-          },
-          {
-            text: 'livro venceu o prêmio.',
-            target: {
-              type: 'Classificação da Oração',
-              options: ['Oração subordinada adjetiva restritiva', 'Oração subordinada adjetiva explicativa', 'Oração subordinada substantiva', 'Oração coordenada sindética'],
-              answer: 'Oração subordinada adjetiva restritiva',
-              shortTag: 'Sub. Adj. Restrit.',
-              explanation: 'Introduzida por pronome relativo ("cujo") e SEM vírgula → Adjetiva Restritiva.'
-            }
-          }
-        ]
-      },
-
-      // --- FRASE 18: Conjunção Proporcional (À medida que) + Vírgula ---
-      {
-        id: 'xr18',
-        packs: ['composto', 'virgula'],
-        title: 'Proporcional Antecipada (À medida que)',
-        tokens: [
-          {
-            text: 'À medida que',
-            target: {
-              type: 'Classe de Palavras',
-              options: ['Locução conjuntiva proporcional', 'Locução conjuntiva causal', 'Locução conjuntiva concessiva', 'Locução conjuntiva final'],
-              answer: 'Locução conjuntiva proporcional',
-              shortTag: 'Loc. Proporc.',
-              explanation: '"À medida que" (com crase) = à proporção que. Não confunda com "na medida em que" (causal)!'
-            }
-          },
-          {
-            text: 'treinava questões',
-            target: {
-              type: 'Classificação da Oração',
-              options: ['Oração subordinada adverbial proporcional', 'Oração subordinada adverbial causal', 'Oração subordinada adverbial temporal', 'Oração coordenada aditiva'],
-              answer: 'Oração subordinada adverbial proporcional',
-              shortTag: 'Sub. Proporcional',
-              explanation: 'Expressa uma ação que cresce proporcionalmente à ação da oração principal.'
-            }
-          },
-          {
-            text: ',',
-            isComma: true,
-            target: {
-              type: 'Análise da Vírgula',
-              options: [
-                'Vírgula CORRETA: isola oração adverbial antecipada',
-                'Vírgula ERRADA: separa sujeito do verbo',
-                'Vírgula ERRADA: separa verbo do objeto',
-                'Vírgula CORRETA: isola vocativo'
-              ],
-              answer: 'Vírgula CORRETA: isola oração adverbial antecipada',
-              shortTag: 'Vírgula ✅ Adv. Antec.',
-              explanation: 'Oração subordinada adverbial anteposta à principal exige vírgula.'
-            }
-          },
-          {
-            text: 'errava menos.',
-            target: {
-              type: 'Classificação da Oração',
-              options: ['Oração principal', 'Oração subordinada consecutiva', 'Oração coordenada conclusiva', 'Oração subordinada comparativa'],
-              answer: 'Oração principal',
-              shortTag: 'Oração Principal',
-              explanation: 'É o núcleo do período (com sujeito oculto "ele/ela").'
-            }
-          }
-        ]
-      },
-
-      // --- FRASE 19: Complemento Nominal de Advérbio + Vírgula ---
-      {
-        id: 'xr19',
-        packs: ['termos', 'virgula', 'morfo'],
-        title: 'CN de Advérbio & Adjunto Deslocado',
-        tokens: [
-          {
-            text: 'Favoravelmente',
-            target: {
-              type: 'Classe de Palavras',
-              options: ['Advérbio de modo', 'Adjetivo', 'Substantivo abstrato', 'Conjunção'],
-              answer: 'Advérbio de modo',
-              shortTag: 'Advérbio',
-              explanation: 'Advérbio derivado de adjetivo ("favorável") que também pode exigir complemento nominal.'
-            }
-          },
-          {
-            text: 'à mudança',
-            target: {
-              type: 'Função Sintática',
-              options: ['Complemento nominal', 'Objeto indireto', 'Agente da passiva', 'Sujeito simples'],
-              answer: 'Complemento nominal',
-              shortTag: 'CN (Advérbio)',
-              explanation: 'Completa o sentido do advérbio "favoravelmente" (favoravelmente A algo) → Complemento Nominal.'
-            }
-          },
-          {
-            text: ',',
-            isComma: true,
-            target: {
-              type: 'Análise da Vírgula',
-              options: [
-                'Vírgula CORRETA: isola adjunto adverbial deslocado',
-                'Vírgula ERRADA: separa sujeito do verbo',
-                'Vírgula CORRETA: isola vocativo',
-                'Vírgula CORRETA: antecede conjunção adversativa'
-              ],
-              answer: 'Vírgula CORRETA: isola adjunto adverbial deslocado',
-              shortTag: 'Vírgula ✅ Adj. Adv.',
-              explanation: 'Isola o bloco adverbial antecipado ("Favoravelmente à mudança").'
-            }
-          },
-          {
-            text: 'a maioria',
-            target: {
-              type: 'Função Sintática',
-              options: ['Sujeito simples', 'Objeto direto', 'Aposto', 'Vocativo'],
-              answer: 'Sujeito simples',
-              shortTag: 'Sujeito',
-              explanation: 'Quem votou pelo novo horário? "A maioria" → Sujeito simples.'
-            }
-          },
-          { text: 'votou pelo novo horário.' }
-        ]
-      },
-
-      // --- FRASE 20: Subordinada Consecutiva (Tão... que) ---
-      {
-        id: 'xr20',
-        packs: ['composto', 'morfo'],
-        title: 'Oração Adverbial Consecutiva (Tão... que)',
-        tokens: [
-          {
-            text: 'O temporal',
-            target: {
-              type: 'Função Sintática',
-              options: ['Sujeito simples', 'Objeto direto', 'Adjunto adverbial', 'Agente da passiva'],
-              answer: 'Sujeito simples',
-              shortTag: 'Sujeito',
-              explanation: 'Sujeito da oração principal ("O temporal foi tão intenso").'
-            }
-          },
-          {
-            text: 'foi',
-            target: {
-              type: 'Função Sintática',
-              options: ['Verbo de ligação', 'Verbo transitivo direto', 'Verbo transitivo indireto', 'Verbo intransitivo'],
-              answer: 'Verbo de ligação',
-              shortTag: 'VL',
-              explanation: 'Liga o sujeito "O temporal" ao predicativo "intenso".'
-            }
-          },
-          {
-            text: 'tão',
-            target: {
-              type: 'Classe de Palavras',
-              options: ['Advérbio de intensidade', 'Pronome relativo', 'Conjunção adversativa', 'Adjetivo'],
-              answer: 'Advérbio de intensidade',
-              shortTag: 'Adv. Intensid.',
-              explanation: 'Intensifica o adjetivo "intenso" e prepara a consequência ("tão... que").'
-            }
-          },
-          { text: 'intenso' },
-          {
-            text: 'que interrompeu a energia.',
-            target: {
-              type: 'Classificação da Oração',
-              options: ['Oração subordinada adverbial consecutiva', 'Oração subordinada adverbial causal', 'Oração subordinada adjetiva', 'Oração coordenada conclusiva'],
-              answer: 'Oração subordinada adverbial consecutiva',
-              shortTag: 'Sub. Consecutiva',
-              explanation: 'Interromper a energia foi a CONSEQUÊNCIA da intensidade do temporal ("tão... que").'
-            }
-          }
-        ]
-      }
-    ];
-
-    // =========================================================================
-    // 4. BANCO DE CONJUNÇÕES & PRONOMES (64 ITENS VERIFICADOS)
-    //    matchKey garante matematicamente ZERO ambiguidade na Conexão Rápida
-    // =========================================================================
-    const CLASSIC_DB = [
-      // --- COORDENATIVAS (20) ---
-      { id:'co01', category:'coord', isTrap:false, term:'E (aditivo)', matchKey:'soma_simples', matchTarget:'Soma simples (Aditiva)',
-        sprintQuestion:'Em "Revisou a teoria e fez vinte questões", a conjunção E é:', sprintOptions:['Coordenativa aditiva','Coordenativa adversativa','Coordenativa conclusiva','Subordinativa causal'], sprintAnswer:'Coordenativa aditiva',
-        gapSentence:'A comissão analisou os recursos [ ___ ] publicou o gabarito.', gapOptions:['e','porém','portanto','conquanto'], gapAnswer:'e',
-        hint:'Soma duas ações sequenciais.', explanation:'"E" em seu uso padrão soma ideias (coordenativa aditiva).' },
-      { id:'co02', category:'coord', isTrap:true, term:'E (adversativo)', matchKey:'e_adversativo', matchTarget:'Equivale a "mas" (Contraste)',
-        sprintQuestion:'Em "Estudou o ano inteiro, e não passou", a conjunção E tem valor:', sprintOptions:['Adversativo (= mas)','Aditivo simples','Conclusivo (= logo)','Explicativo (= pois)'], sprintAnswer:'Adversativo (= mas)',
-        gapSentence:'Viu o sinal vermelho, [ ___ ] cruzou a avenida mesmo assim.', gapOptions:['e (= mas)','logo','porquanto','consoante'], gapAnswer:'e (= mas)',
-        hint:'Há quebra de expectativa entre as duas ações.', explanation:'Quando liga fatos opostos, "e" assume valor adversativo (= mas).' },
-      { id:'co03', category:'coord', isTrap:false, term:'Nem (= e não)', matchKey:'soma_neg', matchTarget:'Soma negativa (= e não)',
-        sprintQuestion:'Em "Não entregou o relatório nem justificou", NEM classifica-se como:', sprintOptions:['Coordenativa aditiva','Coordenativa alternativa','Coordenativa adversativa','Subordinativa condicional'], sprintAnswer:'Coordenativa aditiva',
-        gapSentence:'O servidor não assinou a ata [ ___ ] compareceu à reunião.', gapOptions:['nem','mas','logo','ora'], gapAnswer:'nem',
-        hint:'Soma duas negações.', explanation:'"Nem" equivale a "e não" (coordenativa aditiva).' },
-      { id:'co04', category:'coord', isTrap:true, term:'Não só... mas também', matchKey:'soma_enf', matchTarget:'Soma enfática (Aditiva)',
-        sprintQuestion:'Pegadinha! "Não só revisou o edital mas também fez simulados" é:', sprintOptions:['Coordenativa aditiva','Coordenativa adversativa','Subordinativa concessiva','Coordenativa conclusiva'], sprintAnswer:'Coordenativa aditiva',
-        gapSentence:'O sistema [ ___ ] agilizou o serviço [ ___ ] reduziu falhas.', gapOptions:['não só / mas também','ora / ora','tão / que','embora / mas'], gapAnswer:'não só / mas também',
-        hint:'Apesar da palavra "mas", soma dois benefícios.', explanation:'"Não só... mas também" soma ideias com ênfase (aditiva, nunca adversativa).' },
-      { id:'co05', category:'coord', isTrap:false, term:'Bem como', matchKey:'bem_como', matchTarget:'Acréscimo (= e também)',
-        sprintQuestion:'Em "Organizou os arquivos, bem como atualizou as planilhas", BEM COMO indica:', sprintOptions:['Adição / Soma','Comparação','Conclusão','Concessão'], sprintAnswer:'Adição / Soma',
-        gapSentence:'O edital exige sintaxe, [ ___ ] interpretação de textos.', gapOptions:['bem como','todavia','porquanto','destarte'], gapAnswer:'bem como',
-        hint:'Acrescenta uma segunda exigência.', explanation:'"Bem como" tem valor aditivo (= e também).' },
-      { id:'co06', category:'coord', isTrap:false, term:'Mas', matchKey:'mas_inicio', matchTarget:'Oposição (sempre no início)',
-        sprintQuestion:'Qual é a regra sintática da conjunção adversativa MAS?', sprintOptions:['Fica sempre no início da oração','Pode ir para o meio entre vírgulas','Introduz sempre uma causa','Equivale a "portanto"'], sprintAnswer:'Fica sempre no início da oração',
-        gapSentence:'A prova estava longa, [ ___ ] o tempo foi suficiente.', gapOptions:['mas','portanto','porquanto','mal'], gapAnswer:'mas',
-        hint:'Conjunção adversativa clássica no início da 2ª oração.', explanation:'"Mas" é coordenativa adversativa e não admite deslocamento.' },
-      { id:'co07', category:'coord', isTrap:false, term:'Porém', matchKey:'porem_desl', matchTarget:'Oposição (pode ser deslocada)',
-        sprintQuestion:'Em "O prazo era curto; a equipe, porém, entregou tudo", PORÉM é:', sprintOptions:['Coordenativa adversativa','Coordenativa conclusiva','Subordinativa concessiva','Coordenativa explicativa'], sprintAnswer:'Coordenativa adversativa',
-        gapSentence:'Tinha verba limitada; [ ___ ], atingiu todas as metas.', gapOptions:['porém','logo','porquanto','consoante'], gapAnswer:'porém',
-        hint:'Contraste entre verba limitada e metas atingidas.', explanation:'"Porém" é adversativa (= mas) e aceita deslocamento entre vírgulas.' },
-      { id:'co08', category:'coord', isTrap:false, term:'Todavia', matchKey:'adv_todavia', matchTarget:'Ressalva formal (= mas)',
-        sprintQuestion:'A conjunção TODAVIA pode ser substituída sem alteração de sentido por:', sprintOptions:['entretanto','por conseguinte','porquanto','conquanto'], sprintAnswer:'entretanto',
-        gapSentence:'Os dados foram conferidos, [ ___ ] restou uma divergência.', gapOptions:['todavia','destarte','pois','consoante'], gapAnswer:'todavia',
-        hint:'Expressa ressalva/oposição.', explanation:'"Todavia" é coordenativa adversativa, sinônimo de "mas" e "entretanto".' },
-      { id:'co09', category:'coord', isTrap:false, term:'Contudo', matchKey:'adv_contudo', matchTarget:'Contraste (= porém)',
-        sprintQuestion:'Qual é a "conjunção-chefe" equivalente a CONTUDO?', sprintOptions:['Mas (Adversativa)','Portanto (Conclusiva)','Embora (Concessiva)','Porque (Explicativa)'], sprintAnswer:'Mas (Adversativa)',
-        gapSentence:'Dominava a matéria; [ ___ ], o nervosismo atrapalhou.', gapOptions:['contudo','logo','porquanto','mal'], gapAnswer:'contudo',
-        hint:'Opõe o domínio ao nervosismo.', explanation:'"Contudo" é conjunção coordenativa adversativa.' },
-      { id:'co10', category:'coord', isTrap:false, term:'Entretanto', matchKey:'adv_entretanto', matchTarget:'Oposição (= no entanto)',
-        sprintQuestion:'Em "A lei foi sancionada, entretanto falta regulamentação", temos:', sprintOptions:['Oração coordenada adversativa','Oração coordenada conclusiva','Oração subordinada causal','Oração coordenada aditiva'], sprintAnswer:'Oração coordenada adversativa',
-        gapSentence:'A medida agradou aos usuários; [ ___ ], gerou críticas.', gapOptions:['entretanto','destarte','porquanto','consoante'], gapAnswer:'entretanto',
-        hint:'Contrasta agrado com críticas.', explanation:'"Entretanto" introduz oposição (coordenativa adversativa).' },
-      { id:'co11', category:'coord', isTrap:true, term:'Não obstante', matchKey:'nao_obstante', matchTarget:'Apesar disso / Contraste',
-        sprintQuestion:'Em "O orçamento caiu; não obstante, a obra continuou", NÃO OBSTANTE indica:', sprintOptions:['Oposição / Contraste','Conclusão lógica','Causa direta','Finalidade'], sprintAnswer:'Oposição / Contraste',
-        gapSentence:'As chuvas atrasaram a colheita; [ ___ ], a safra bateu recorde.', gapOptions:['não obstante','por conseguinte','porquanto','consoante'], gapAnswer:'não obstante',
-        hint:'Equivale a "contudo / apesar disso".', explanation:'"Não obstante" marca contraste (adversativo ou concessivo).' },
-      { id:'co12', category:'coord', isTrap:false, term:'Ora... ora', matchKey:'alt_ora', matchTarget:'Alternância (Alternativa)',
-        sprintQuestion:'Em "Ora o servidor respondia rápido, ora travava", temos conjunção:', sprintOptions:['Coordenativa alternativa','Subordinativa temporal','Coordenativa aditiva','Coordenativa conclusiva'], sprintAnswer:'Coordenativa alternativa',
-        gapSentence:'[ ___ ] estudava português, [ ___ ] fazia questões de direito.', gapOptions:['Ora / ora','Logo / logo','Pois / pois','Mas / mas'], gapAnswer:'Ora / ora',
-        hint:'Alternância de ações.', explanation:'"Ora... ora" é par correlativo das coordenadas alternativas.' },
-      { id:'co13', category:'coord', isTrap:false, term:'Quer... quer', matchKey:'alt_quer', matchTarget:'Escolha / Alternância (Alternativa)',
-        sprintQuestion:'Em "Quer chova, quer faça sol, haverá prova", QUER... QUER é:', sprintOptions:['Coordenativa alternativa','Subordinativa condicional','Coordenativa aditiva','Subordinativa causal'], sprintAnswer:'Coordenativa alternativa',
-        gapSentence:'[ ___ ] aceite o acordo, [ ___ ] recorra, o prazo termina hoje.', gapOptions:['Quer / quer','Nem / nem','Logo / logo','Tão / que'], gapAnswer:'Quer / quer',
-        hint:'Alternância de possibilidades.', explanation:'"Quer... quer" expressa alternância (coordenativa alternativa).' },
-      { id:'co14', category:'coord', isTrap:false, term:'Logo', matchKey:'conc_logo', matchTarget:'Conclusão direta (= portanto)',
-        sprintQuestion:'Em "Cumpriu todos os requisitos, logo foi habilitado", LOGO é:', sprintOptions:['Coordenativa conclusiva','Subordinativa temporal','Coordenativa explicativa','Coordenativa adversativa'], sprintAnswer:'Coordenativa conclusiva',
-        gapSentence:'As provas são claras; [ ___ ], o pedido será deferido.', gapOptions:['logo','porém','conquanto','mal'], gapAnswer:'logo',
-        hint:'Introduz a conclusão lógica.', explanation:'"Logo" (= portanto) é conjunção coordenativa conclusiva.' },
-      { id:'co15', category:'coord', isTrap:true, term:'Por conseguinte', matchKey:'conc_conseguinte', matchTarget:'Portanto (Conclusiva formal)',
-        sprintQuestion:'A locução POR CONSEGUINTE tem valor semântico de:', sprintOptions:['Conclusão (= portanto)','Oposição (= mas)','Causa (= porque)','Concessão (= embora)'], sprintAnswer:'Conclusão (= portanto)',
-        gapSentence:'Houve empate técnico; [ ___ ], aplicou-se o critério de idade.', gapOptions:['por conseguinte','todavia','conquanto','malgrado'], gapAnswer:'por conseguinte',
-        hint:'Conclusão lógica do empate.', explanation:'"Por conseguinte" é coordenativa conclusiva (= portanto).' },
-      { id:'co16', category:'coord', isTrap:true, term:'Destarte', matchKey:'conc_destarte', matchTarget:'Desta forma / Portanto (Conclusiva)',
-        sprintQuestion:'Muito cobrada em concursos, DESTARTE equivale a:', sprintOptions:['Portanto (Conclusiva)','Embora (Concessiva)','Porque (Explicativa)','Conforme (Conformativa)'], sprintAnswer:'Portanto (Conclusiva)',
-        gapSentence:'O réu provou sua inocência; [ ___ ], foi absolvido.', gapOptions:['destarte','contudo','conquanto','porquanto'], gapAnswer:'destarte',
-        hint:'Conclusão lógica da inocência.', explanation:'"Destarte" (e "dessarte") = portanto (coordenativa conclusiva).' },
-      { id:'co17', category:'coord', isTrap:true, term:'Pois (após o verbo)', matchKey:'pois_concl', matchTarget:'Portanto (Conclusiva deslocada)',
-        sprintQuestion:'Em "Estudou com foco; merece, pois, a aprovação", POIS é:', sprintOptions:['Conclusiva (= portanto)','Explicativa (= porque)','Adversativa (= mas)','Concessiva (= embora)'], sprintAnswer:'Conclusiva (= portanto)',
-        gapSentence:'O prazo encerrou ontem; o recurso é, [ ___ ], intempestivo.', gapOptions:['pois','mas','nem','embora'], gapAnswer:'pois',
-        hint:'Depois do verbo e entre vírgulas (= portanto).', explanation:'Posposto ao verbo e entre vírgulas, "pois" é sempre conclusiva.' },
-      { id:'co18', category:'coord', isTrap:true, term:'Pois (antes do verbo)', matchKey:'pois_explic', matchTarget:'Porque (Explicativa)',
-        sprintQuestion:'Em "Leve agasalho, pois vai esfriar à noite", POIS é:', sprintOptions:['Explicativa (= porque)','Conclusiva (= portanto)','Adversativa (= mas)','Condicional (= se)'], sprintAnswer:'Explicativa (= porque)',
-        gapSentence:'Revise agora, [ ___ ] o simulado começa em dez minutos.', gapOptions:['pois','logo','destarte','todavia'], gapAnswer:'pois',
-        hint:'Antes do verbo, justificando uma ordem.', explanation:'Antes do verbo, "pois" atua como coordenativa explicativa.' },
-      { id:'co19', category:'coord', isTrap:false, term:'Porque (após imperativo)', matchKey:'explic_porque', matchTarget:'Justificativa de ordem (Explicativa)',
-        sprintQuestion:'Em "Fale baixo, porque há pessoas estudando", PORQUE introduz oração:', sprintOptions:['Coordenativa explicativa','Coordenativa conclusiva','Subordinativa consecutiva','Coordenativa adversativa'], sprintAnswer:'Coordenativa explicativa',
-        gapSentence:'Confira o gabarito, [ ___ ] não haverá segunda chamada.', gapOptions:['porque','portanto','todavia','conquanto'], gapAnswer:'porque',
-        hint:'Justifica o imperativo "Confira".', explanation:'Após verbo no imperativo, "porque" é coordenativa explicativa.' },
-      { id:'co20', category:'coord', isTrap:true, term:'Que (= porque)', matchKey:'explic_que', matchTarget:'Explicativa após imperativo',
-        sprintQuestion:'Em "Venha logo, que o ônibus já vai partir", QUE funciona como:', sprintOptions:['Conjunção coordenativa explicativa','Pronome relativo','Conjunção integrante','Conjunção comparativa'], sprintAnswer:'Conjunção coordenativa explicativa',
-        gapSentence:'Apresse o passo, [ ___ ] os portões fecham às 13h.', gapOptions:['que','logo','todavia','conquanto'], gapAnswer:'que',
-        hint:'Equivale diretamente a "porque / pois".', explanation:'Equivalendo a "porque" após ordem, "que" é conjunção explicativa.' },
-
-      // --- SUBORDINATIVAS ADVERBIAIS (24) ---
-      { id:'su01', category:'subord', isTrap:false, term:'Embora', matchKey:'conc_embora', matchTarget:'Obstáculo superado (Concessiva)',
-        sprintQuestion:'Em "Embora chovesse, o evento ocorreu", EMBORA é:', sprintOptions:['Subordinativa concessiva','Coordenativa adversativa','Subordinativa causal','Subordinativa condicional'], sprintAnswer:'Subordinativa concessiva',
-        gapSentence:'[ ___ ] o tempo fosse curto, ela revisou tudo.', gapOptions:['Embora','Visto que','Portanto','Consoante'], gapAnswer:'Embora',
-        hint:'Obstáculo que não impediu a ação.', explanation:'"Embora" é a conjunção-chefe das concessivas.' },
-      { id:'su02', category:'subord', isTrap:true, term:'Conquanto', matchKey:'conc_conquanto', matchTarget:'Embora (Concessiva — não é causal!)',
-        sprintQuestion:'Pegadinha campeã! A conjunção CONQUANTO equivale a:', sprintOptions:['Embora (Concessiva)','Porque (Causal)','Portanto (Conclusiva)','Conforme (Conformativa)'], sprintAnswer:'Embora (Concessiva)',
-        gapSentence:'[ ___ ] a prova fosse difícil, atingiu a nota máxima.', gapOptions:['Conquanto','Porquanto','Destarte','Consoante'], gapAnswer:'Conquanto',
-        hint:'CONquanto = CONcessiva (= embora).', explanation:'"Conquanto" é concessiva (= embora). Não confunda com "porquanto"!' },
-      { id:'su03', category:'subord', isTrap:true, term:'Posto que', matchKey:'conc_posto', matchTarget:'Embora (Concessiva na norma culta)',
-        sprintQuestion:'Na norma culta de concursos públicos, POSTO QUE tem valor:', sprintOptions:['Concessivo (= embora)','Causal (= visto que)','Condicional (= caso)','Final (= para que)'], sprintAnswer:'Concessivo (= embora)',
-        gapSentence:'A equipe manteve o ritmo, [ ___ ] o prazo tivesse sido ampliado.', gapOptions:['posto que','visto que','a fim de que','à medida que'], gapAnswer:'posto que',
-        hint:'Verbo no subjuntivo + ideia de concessão.', explanation:'Em provas, "posto que" é estritamente concessiva (= embora).' },
-      { id:'su04', category:'subord', isTrap:true, term:'Malgrado', matchKey:'conc_malgrado', matchTarget:'Apesar de / Embora (Concessiva)',
-        sprintQuestion:'Em "Malgrado os obstáculos, o projeto vingou", MALGRADO expressa:', sprintOptions:['Concessão (= apesar de / embora)','Causa (= já que)','Tempo (= assim que)','Proporção (= à medida que)'], sprintAnswer:'Concessão (= apesar de / embora)',
-        gapSentence:'[ ___ ] as críticas iniciais, a reforma deu certo.', gapOptions:['Malgrado','Consoante','Porquanto','Destarte'], gapAnswer:'Malgrado',
-        hint:'Significa "apesar de / embora".', explanation:'"Malgrado" expressa valor concessivo.' },
-      { id:'su05', category:'subord', isTrap:true, term:'Se bem que', matchKey:'conc_sebem', matchTarget:'Embora (não é condicional!)',
-        sprintQuestion:'Apesar de começar com "se", a locução SE BEM QUE é:', sprintOptions:['Subordinativa concessiva','Subordinativa condicional','Subordinativa causal','Subordinativa comparativa'], sprintAnswer:'Subordinativa concessiva',
-        gapSentence:'A proposta é ótima, [ ___ ] exija investimento alto.', gapOptions:['se bem que','contanto que','a fim de que','visto que'], gapAnswer:'se bem que',
-        hint:'Equivale a "embora / ainda que".', explanation:'"Se bem que" é concessiva, não condicional.' },
-      { id:'su06', category:'subord', isTrap:true, term:'Visto que', matchKey:'caus_visto', matchTarget:'Já que / Porque (Causal)',
-        sprintQuestion:'Diferente de "posto que", a locução VISTO QUE expressa:', sprintOptions:['Causa (= porque / já que)','Concessão (= embora)','Condição (= se)','Finalidade (= para que)'], sprintAnswer:'Causa (= porque / já que)',
-        gapSentence:'A licitação foi adiada, [ ___ ] houve falha no anexo.', gapOptions:['visto que','posto que','conquanto','malgrado'], gapAnswer:'visto que',
-        hint:'Traz o motivo real do adiamento.', explanation:'"Visto que" é subordinativa causal (= já que).' },
-      { id:'su07', category:'subord', isTrap:true, term:'Porquanto', matchKey:'caus_porquanto', matchTarget:'Porque (Causal / Explicativa)',
-        sprintQuestion:'Qual é o erro mais comum envolvendo PORQUANTO?', sprintOptions:['Confundir com "conquanto" (embora)','Confundir com "portanto" (logo)','Usar como pronome relativo','Usar como advérbio'], sprintAnswer:'Confundir com "conquanto" (embora)',
-        gapSentence:'A audiência foi remarcada, [ ___ ] a testemunha faltou.', gapOptions:['porquanto','conquanto','posto que','malgrado'], gapAnswer:'porquanto',
-        hint:'PORquanto = PORque.', explanation:'"Porquanto" equivale a "porque" (causal/explicativa).' },
-      { id:'su08', category:'subord', isTrap:true, term:'Na medida em que', matchKey:'caus_namedida', matchTarget:'Visto que (Causal — não é proporção!)',
-        sprintQuestion:'A locução NA MEDIDA EM QUE expressa ideia de:', sprintOptions:['Causa (= visto que / porque)','Proporção (= à proporção que)','Concessão (= embora)','Tempo (= quando)'], sprintAnswer:'Causa (= visto que / porque)',
-        gapSentence:'O edital foi retificado, [ ___ ] continha um erro na tabela.', gapOptions:['na medida em que','à medida que','conquanto','contanto que'], gapAnswer:'na medida em que',
-        hint:'Indica o motivo da retificação.', explanation:'"Na medida em que" é causal; "à medida que" (com crase) é proporcional.' },
-      { id:'su09', category:'subord', isTrap:true, term:'Como (início da frase)', matchKey:'caus_como', matchTarget:'Já que (Causal)',
-        sprintQuestion:'Em "Como faltou energia, a sessão foi suspensa", COMO tem valor:', sprintOptions:['Causal (= já que)','Comparativo','Conformativo','Condicional'], sprintAnswer:'Causal (= já que)',
-        gapSentence:'[ ___ ] o servidor caiu, o prazo foi prorrogado.', gapOptions:['Como','Conquanto','Embora','Caso'], gapAnswer:'Como',
-        hint:'No início da frase trazendo o motivo (= já que).', explanation:'"Como" abrindo o período com sentido de "já que" é causal.' },
-      { id:'su10', category:'subord', isTrap:false, term:'Uma vez que', matchKey:'caus_umavez', matchTarget:'Motivo (= já que / Causal)',
-        sprintQuestion:'Em "Uma vez que todos concordaram, assinamos", UMA VEZ QUE é:', sprintOptions:['Causal','Temporal','Concessiva','Final'], sprintAnswer:'Causal',
-        gapSentence:'[ ___ ] o prazo expirou, o sistema bloqueou envios.', gapOptions:['Uma vez que','Conquanto','Posto que','A fim de que'], gapAnswer:'Uma vez que',
-        hint:'Equivale a "já que".', explanation:'"Uma vez que" indica causa (subordinativa causal).' },
-      { id:'su11', category:'subord', isTrap:true, term:'Contanto que', matchKey:'cond_contanto', matchTarget:'Desde que / Se (Condicional)',
-        sprintQuestion:'Não confunda com "conquanto"! A locução CONTANTO QUE é:', sprintOptions:['Condicional (= se / desde que)','Concessiva (= embora)','Causal (= porque)','Final (= para que)'], sprintAnswer:'Condicional (= se / desde que)',
-        gapSentence:'O orçamento será aprovado, [ ___ ] os gastos caiam 10%.', gapOptions:['contanto que','conquanto','porquanto','a fim de que'], gapAnswer:'contanto que',
-        hint:'Impõe uma condição.', explanation:'"Contanto que" é condicional; "conquanto" é concessiva.' },
-      { id:'su12', category:'subord', isTrap:false, term:'Caso', matchKey:'cond_caso', matchTarget:'Hipótese (= se / Condicional)',
-        sprintQuestion:'A conjunção CASO exige verbo no subjuntivo e indica:', sprintOptions:['Condição','Concessão','Causa','Tempo'], sprintAnswer:'Condição',
-        gapSentence:'[ ___ ] o pagamento atrase, haverá multa.', gapOptions:['Caso','Embora','Visto que','Consoante'], gapAnswer:'Caso',
-        hint:'Equivale a "se".', explanation:'"Caso" é subordinativa condicional.' },
-      { id:'su13', category:'subord', isTrap:false, term:'Salvo se / A menos que', matchKey:'cond_salvo', matchTarget:'Exceção condicional (Condicional)',
-        sprintQuestion:'A locução SALVO SE introduz oração subordinada adverbial:', sprintOptions:['Condicional','Concessiva','Consecutiva','Proporcional'], sprintAnswer:'Condicional',
-        gapSentence:'A prova ocorrerá domingo, [ ___ ] haja decisão judicial.', gapOptions:['salvo se','visto que','a fim de que','consoante'], gapAnswer:'salvo se',
-        hint:'Condição negativa (= a menos que).', explanation:'"Salvo se" e "a menos que" são condicionais.' },
-      { id:'su14', category:'subord', isTrap:true, term:'Consoante', matchKey:'conf_consoante', matchTarget:'Conforme / Segundo (Conformativa)',
-        sprintQuestion:'Em "Agimos consoante determina a norma", CONSOANTE equivale a:', sprintOptions:['Conforme (Conformativa)','Embora (Concessiva)','Porque (Causal)','Para que (Final)'], sprintAnswer:'Conforme (Conformativa)',
-        gapSentence:'Os dados foram auditados [ ___ ] prevê o regulamento.', gapOptions:['consoante','conquanto','porquanto','malgrado'], gapAnswer:'consoante',
-        hint:'Sinônimo formal de "conforme".', explanation:'"Consoante" é conjunção subordinativa conformativa.' },
-      { id:'su15', category:'subord', isTrap:false, term:'Segundo', matchKey:'conf_segundo', matchTarget:'De acordo com (Conformativa)',
-        sprintQuestion:'Em "Segundo informa o edital, a prova dura 4h", SEGUNDO é:', sprintOptions:['Conjunção conformativa','Numeral ordinal','Preposição de tempo','Advérbio'], sprintAnswer:'Conjunção conformativa',
-        gapSentence:'[ ___ ] aponta o estudo, a aprovação cresceu.', gapOptions:['Segundo','Conquanto','Posto que','Mal'], gapAnswer:'Segundo',
-        hint:'Equivale a "conforme".', explanation:'"Segundo" com valor de "conforme" é conformativa.' },
-      { id:'su16', category:'subord', isTrap:false, term:'Tão... que', matchKey:'consec_tao', matchTarget:'Consequência de intensidade (Consecutiva)',
-        sprintQuestion:'Em "O som estava tão alto que acordou o prédio", temos:', sprintOptions:['Subordinativa consecutiva','Subordinativa causal','Subordinativa comparativa','Subordinativa final'], sprintAnswer:'Subordinativa consecutiva',
-        gapSentence:'A chuva foi [ ___ ] forte [ ___ ] alagou a avenida.', gapOptions:['tão / que','mais / do que','ora / ora','não só / mas'], gapAnswer:'tão / que',
-        hint:'Intensidade seguida de consequência.', explanation:'"Tão/tanto/tal... que" forma oração consecutiva.' },
-      { id:'su17', category:'subord', isTrap:false, term:'De modo que', matchKey:'consec_demodo', matchTarget:'Resultado (Consecutiva)',
-        sprintQuestion:'Em "Falou com clareza, de modo que todos entenderam", DE MODO QUE é:', sprintOptions:['Consecutiva','Causal','Conformativa','Condicional'], sprintAnswer:'Consecutiva',
-        gapSentence:'A ponte foi interditada, [ ___ ] os carros desviaram.', gapOptions:['de modo que','conquanto','consoante','a menos que'], gapAnswer:'de modo que',
-        hint:'O desvio é consequência da interdição.', explanation:'"De modo que" introduz consequência (consecutiva).' },
-      { id:'su18', category:'subord', isTrap:false, term:'Mais... do que', matchKey:'comp_mais', matchTarget:'Comparação (Comparativa)',
-        sprintQuestion:'Em "A prova exigiu mais prática do que teoria", temos oração:', sprintOptions:['Subordinativa comparativa','Subordinativa consecutiva','Subordinativa proporcional','Subordinativa conformativa'], sprintAnswer:'Subordinativa comparativa',
-        gapSentence:'Esta versão tem [ ___ ] recursos [ ___ ] a anterior.', gapOptions:['mais / do que','tão / que','quanto / mais','não só / mas'], gapAnswer:'mais / do que',
-        hint:'Compara duas versões.', explanation:'"Mais... (do) que" forma oração comparativa.' },
-      { id:'su19', category:'subord', isTrap:true, term:'A fim de que', matchKey:'fin_afim', matchTarget:'Para que / Objetivo (Final)',
-        sprintQuestion:'Em "Antecipou o envio a fim de que todos lessem", A FIM DE QUE é:', sprintOptions:['Final (= para que)','Consecutiva','Condicional','Causal'], sprintAnswer:'Final (= para que)',
-        gapSentence:'Publicou um guia [ ___ ] evitassem erros na inscrição.', gapOptions:['a fim de que','contanto que','posto que','à medida que'], gapAnswer:'a fim de que',
-        hint:'Expressa finalidade/intenção.', explanation:'"A fim de que" é locução subordinativa final (= para que).' },
-      { id:'su20', category:'subord', isTrap:false, term:'Para que', matchKey:'fin_para', matchTarget:'Finalidade direta (Final)',
-        sprintQuestion:'A locução PARA QUE introduz oração subordinada adverbial:', sprintOptions:['Final','Consecutiva','Causal','Condicional'], sprintAnswer:'Final',
-        gapSentence:'Organizou o caderno [ ___ ] a revisão ficasse rápida.', gapOptions:['para que','posto que','porquanto','consoante'], gapAnswer:'para que',
-        hint:'Indica o objetivo.', explanation:'"Para que" é a conjunção-chefe das finais.' },
-      { id:'su21', category:'subord', isTrap:true, term:'À medida que', matchKey:'prop_amedida', matchTarget:'À proporção que (Proporcional)',
-        sprintQuestion:'A locução À MEDIDA QUE (com crase) expressa ideia de:', sprintOptions:['Proporção','Causa','Tempo pontual','Condição'], sprintAnswer:'Proporção',
-        gapSentence:'[ ___ ] resolvia simulados, sua velocidade aumentava.', gapOptions:['À medida que','Na medida em que','Posto que','A fim de que'], gapAnswer:'À medida que',
-        hint:'Ações que progridem juntas.', explanation:'"À medida que" (com crase) é proporcional.' },
-      { id:'su22', category:'subord', isTrap:false, term:'Quanto mais... mais', matchKey:'prop_quanto', matchTarget:'Crescimento simultâneo (Proporcional)',
-        sprintQuestion:'Em "Quanto mais pratica, menos erra", a relação é de:', sprintOptions:['Proporção','Comparação','Consequência','Condição'], sprintAnswer:'Proporção',
-        gapSentence:'[ ___ ] revisamos os erros, [ ___ ] confiança ganhamos.', gapOptions:['Quanto mais / mais','Tão / que','Não só / mas também','Ou / ou'], gapAnswer:'Quanto mais / mais',
-        hint:'Relação proporcional direta.', explanation:'"Quanto mais... mais/menos" é proporcional.' },
-      { id:'su23', category:'subord', isTrap:true, term:'Mal (= assim que)', matchKey:'temp_mal', matchTarget:'Tempo imediato (= assim que)',
-        sprintQuestion:'Em "Mal chegou em casa, começou a estudar", a palavra MAL é:', sprintOptions:['Conjunção temporal (= assim que)','Advérbio de modo','Conjunção causal','Conjunção concessiva'], sprintAnswer:'Conjunção temporal (= assim que)',
-        gapSentence:'[ ___ ] o gabarito saiu, o site ficou congestionado.', gapOptions:['Mal','Consoante','Destarte','Porquanto'], gapAnswer:'Mal',
-        hint:'No início da oração, equivale a "assim que".', explanation:'"Mal" com sentido de "assim que" é conjunção temporal.' },
-      { id:'su24', category:'subord', isTrap:false, term:'Assim que / Logo que', matchKey:'temp_assim', matchTarget:'Momento imediato (Temporal)',
-        sprintQuestion:'As locuções ASSIM QUE e LOGO QUE expressam circunstância de:', sprintOptions:['Tempo','Conclusão','Causa','Finalidade'], sprintAnswer:'Tempo',
-        gapSentence:'[ ___ ] o edital sair, faremos o cronograma.', gapOptions:['Assim que','Posto que','Porquanto','Consoante'], gapAnswer:'Assim que',
-        hint:'Ação imediatamente posterior no tempo.', explanation:'"Assim que" e "logo que" são temporais.' },
-
-      // --- PRONOMES (20) ---
-      { id:'pr01', category:'pron', isTrap:false, term:'Que (= o qual)', matchKey:'rel_que', matchTarget:'Pronome relativo universal',
-        sprintQuestion:'Como confirmar se QUE é pronome relativo em "O livro que li"?', sprintOptions:['Trocando por "o qual / a qual"','Trocando a oração por "ISSO"','Trocando por "porque"','Colocando "embora"'], sprintAnswer:'Trocando por "o qual / a qual"',
-        gapSentence:'Os candidatos [ ___ ] revisaram acertaram mais.', gapOptions:['que','cujo','onde','lhes'], gapAnswer:'que',
-        hint:'Retoma "os candidatos" (= os quais).', explanation:'"Que" retomando substantivo (= o qual) é pronome relativo.' },
-      { id:'pr02', category:'pron', isTrap:false, term:'O qual / A qual', matchKey:'rel_oqual', matchTarget:'Relativo após prep. dissílaba',
-        sprintQuestion:'Qual frase usa corretamente o relativo após preposição dissílaba?', sprintOptions:['A norma sobre a qual falamos mudou.','A norma sobre que falamos mudou.','A norma cuja falamos mudou.','A norma onde falamos mudou.'], sprintAnswer:'A norma sobre a qual falamos mudou.',
-        gapSentence:'A norma sobre [ ___ ] debatemos já entrou em vigor.', gapOptions:['a qual','que','cuja','onde'], gapAnswer:'a qual',
-        hint:'Após "sobre", usa-se o relativo flexionado.', explanation:'Após preposições com 2+ sílabas ("sobre", "contra"), usa-se "o qual / a qual".' },
-      { id:'pr03', category:'pron', isTrap:true, term:'Cujo / Cuja', matchKey:'rel_cujo', matchTarget:'Posse — SEM artigo depois!',
-        sprintQuestion:'Qual é a regra de ouro do pronome relativo CUJO?', sprintOptions:['Indica posse e NÃO aceita artigo depois','Exige artigo ("cujo o")','Concorda com o termo anterior','Substitui "onde"'], sprintAnswer:'Indica posse e NÃO aceita artigo depois',
-        gapSentence:'Conheci a autora [ ___ ] livro venceu o prêmio.', gapOptions:['cujo','cujo o','que o','onde o'], gapAnswer:'cujo',
-        hint:'Concorda com "livro" e rejeita artigo depois.', explanation:'"Cujo" indica posse, concorda com o termo seguinte e rejeita artigo.' },
-      { id:'pr04', category:'pron', isTrap:true, term:'Onde (lugar fixo)', matchKey:'rel_onde', matchTarget:'Lugar físico estático (= em que)',
-        sprintQuestion:'Quando o pronome relativo ONDE está correto na norma culta?', sprintOptions:['Apenas para lugar físico com verbo estático','Para épocas ou situações','Com verbos de movimento','Para retomar pessoas'], sprintAnswer:'Apenas para lugar físico com verbo estático',
-        gapSentence:'A sala [ ___ ] faremos a prova fica no 2º andar.', gapOptions:['onde','aonde','cujo','quem'], gapAnswer:'onde',
-        hint:'"Sala" é lugar físico fixo.', explanation:'"Onde" só retoma lugar físico fixo (= em que).' },
-      { id:'pr05', category:'pron', isTrap:true, term:'Aonde (movimento)', matchKey:'rel_aonde', matchTarget:'Movimento + prep. "a" (= ao qual)',
-        sprintQuestion:'Em "A cidade ___ vamos é linda", usa-se AONDE porque:', sprintOptions:['"Ir" é verbo de movimento que pede prep. "a"','"Cidade" é feminino','Equivale a "em que"','Serve para qualquer lugar'], sprintAnswer:'"Ir" é verbo de movimento que pede prep. "a"',
-        gapSentence:'O auditório [ ___ ] se dirigiram já estava lotado.', gapOptions:['aonde','onde','cujo','quem'], gapAnswer:'aonde',
-        hint:'Dirigir-se A algum lugar (movimento).', explanation:'"Aonde" = a + onde, exigido por verbos de movimento com prep. "a".' },
-      { id:'pr06', category:'pron', isTrap:true, term:'Em que (tempo/ideia)', matchKey:'rel_emque', matchTarget:'Substitui "onde" para não-lugares',
-        sprintQuestion:'Em "Vivemos uma época ___ tudo muda", qual forma é correta?', sprintOptions:['em que (época não é lugar físico)','onde','aonde','cujo'], sprintAnswer:'em que (época não é lugar físico)',
-        gapSentence:'Chegamos a um momento [ ___ ] a revisão decide tudo.', gapOptions:['em que','onde','aonde','cujo'], gapAnswer:'em que',
-        hint:'"Momento" é tempo -> proibido usar "onde".', explanation:'Para tempo, leis ou ideias abstratas, use "em que / no qual".' },
-      { id:'pr07', category:'pron', isTrap:false, term:'Quem (relativo)', matchKey:'rel_quem', matchTarget:'Pessoas com preposição',
-        sprintQuestion:'Como pronome relativo, QUEM refere-se exclusivamente a:', sprintOptions:['Pessoas, antecedido de preposição','Lugares físicos','Posse','Objetos'], sprintAnswer:'Pessoas, antecedido de preposição',
-        gapSentence:'A coordenadora a [ ___ ] entreguei o ofício elogiou.', gapOptions:['quem','onde','cujo','aonde'], gapAnswer:'quem',
-        hint:'Retoma pessoa após preposição "a".', explanation:'O relativo "quem" refere-se a pessoas e vem com preposição.' },
-      { id:'pr08', category:'pron', isTrap:true, term:'O / A / Os / As', matchKey:'obl_oa', matchTarget:'Substitui Objeto Direto (VTD)',
-        sprintQuestion:'Os pronomes oblíquos O, A, OS, AS exercem função de:', sprintOptions:['Objeto Direto (sem preposição)','Objeto Indireto (com preposição)','Sujeito simples','Adjunto adverbial'], sprintAnswer:'Objeto Direto (sem preposição)',
-        gapSentence:'Encontrei a apostila e [ ___ ] deixei na mesa.', gapOptions:['a','lhe','ela','consigo'], gapAnswer:'a',
-        hint:'Deixar ALGO (Objeto Direto feminino).', explanation:'"O, a, os, as" substituem exclusivamente Objeto Direto.' },
-      { id:'pr09', category:'pron', isTrap:true, term:'-lo / -la (após R/S/Z)', matchKey:'obl_lo', matchTarget:'OD após verbo terminado em R/S/Z',
-        sprintQuestion:'Ao juntar "revisar + o relatório", a forma correta é:', sprintOptions:['revisá-lo','revisar-lhe','revisar-o','revisá-no'], sprintAnswer:'revisá-lo',
-        gapSentence:'O edital é longo, mas precisamos lê-[ ___ ] bem.', gapOptions:['lo','lhe','o','no'], gapAnswer:'lo',
-        hint:'Verbo "ler" termina em R -> cai o R e entra "-lo".', explanation:'Após R, S ou Z, o/a/os/as viram -lo/-la/-los/-las.' },
-      { id:'pr10', category:'pron', isTrap:false, term:'-no / -na (som nasal)', matchKey:'obl_no', matchTarget:'OD após verbo terminado em M/ÃO',
-        sprintQuestion:'Ao juntar "entregaram + as provas", a forma correta é:', sprintOptions:['entregaram-nas','entregaram-las','entregaram-lhes','entregaram-as'], sprintAnswer:'entregaram-nas',
-        gapSentence:'Recolheram os cartões e arquivaram-[ ___ ] no cofre.', gapOptions:['nos','los','lhes','os'], gapAnswer:'nos',
-        hint:'Verbo terminado em M (som nasal) + os = -nos.', explanation:'Após som nasal (m, ão, õe), o/a/os/as viram -no/-na/-nos/-nas.' },
-      { id:'pr11', category:'pron', isTrap:true, term:'Lhe / Lhes', matchKey:'obl_lhe', matchTarget:'Substitui Objeto Indireto (= a ele)',
-        sprintQuestion:'Os pronomes LHE e LHES substituem normalmente qual termo?', sprintOptions:['Objeto Indireto (= a ele / a ela)','Objeto Direto (= o / a)','Sujeito','Agente da passiva'], sprintAnswer:'Objeto Indireto (= a ele / a ela)',
-        gapSentence:'O chefe pediu o balanço, então enviei-[ ___ ] o arquivo.', gapOptions:['lhe','o','lo','ele'], gapAnswer:'lhe',
-        hint:'Enviei o arquivo A ELE (Objeto Indireto).', explanation:'"Lhe" substitui Objeto Indireto referente a pessoa.' },
-      { id:'pr12', category:'pron', isTrap:true, term:'Obedecer-lhe (VTI)', matchKey:'vti_lhe', matchTarget:'VTI pede LHE, nunca O/A',
-        sprintQuestion:'Como "obedecer" é VTI (obedecer A), a forma correta é:', sprintOptions:['Obedecer-lhe','Obedecê-lo','Obedecer ele','Obedecê-la'], sprintAnswer:'Obedecer-lhe',
-        gapSentence:'O regulamento é claro; devemos obedecer-[ ___ ].', gapOptions:['lhe','lo','o','no'], gapAnswer:'lhe',
-        hint:'VTI regido por "a" exige "lhe".', explanation:'Verbos como "obedecer" e "pagar" (a pessoa) exigem "lhe".' },
-      { id:'pr13', category:'pron', isTrap:true, term:'Eu (antes de infinitivo)', matchKey:'eu_inf', matchTarget:'Sujeito de verbo no infinitivo',
-        sprintQuestion:'Antes de verbo no infinitivo ("para ___ fazer"), usa-se:', sprintOptions:['EU (sujeito do verbo)','MIM (após preposição)','ME','LHE'], sprintAnswer:'EU (sujeito do verbo)',
-        gapSentence:'Enviou o PDF para [ ___ ] revisar no sábado.', gapOptions:['eu','mim','me','comigo'], gapAnswer:'eu',
-        hint:'"Eu" conjuga o verbo "revisar".', explanation:'"Mim" nunca é sujeito de verbo; antes de infinitivo, use "eu".' },
-      { id:'pr14', category:'pron', isTrap:true, term:'Mim (sem verbo depois)', matchKey:'mim_prep', matchTarget:'Após preposição, SEM verbo depois',
-        sprintQuestion:'Em "Entre ___ e você não há dúvidas", usa-se:', sprintOptions:['mim','eu','me','te'], sprintAnswer:'mim',
-        gapSentence:'Entre [ ___ ] e você, essa regra já fixou.', gapOptions:['mim','eu','me','te'], gapAnswer:'mim',
-        hint:'Após "entre", usa-se pronome oblíquo tônico.', explanation:'Sem verbo no infinitivo para conjugar, após preposição usa-se "mim".' },
-      { id:'pr15', category:'pron', isTrap:true, term:'Este / Isto (catáfora)', matchKey:'dem_este', matchTarget:'Presente / Anuncia o que virá',
-        sprintQuestion:'Para anunciar algo que ainda será dito na frase, usa-se:', sprintOptions:['Este / Isto (catáfora)','Esse / Isso (anáfora)','Aquele / Aquilo','O qual'], sprintAnswer:'Este / Isto (catáfora)',
-        gapSentence:'O segredo é [ ___ ]: revisar os erros toda semana.', gapOptions:['este','esse','aquele','isso'], gapAnswer:'este',
-        hint:'Aponta para o que vem depois dos dois-pontos.', explanation:'"Este / isto" tem função catafórica (anuncia o que ainda será dito).' },
-      { id:'pr16', category:'pron', isTrap:true, term:'Esse / Isso (anáfora)', matchKey:'dem_esse', matchTarget:'Retoma o que JÁ foi dito',
-        sprintQuestion:'Para retomar uma ideia mencionada na frase anterior, usa-se:', sprintOptions:['Esse / Isso (anáfora)','Este / Isto (catáfora)','Aquele / Aquilo','Cujo'], sprintAnswer:'Esse / Isso (anáfora)',
-        gapSentence:'A banca mudou a data; [ ___ ] alteração surpreendeu.', gapOptions:['essa','esta','aquela','isto'], gapAnswer:'essa',
-        hint:'Retoma a informação anterior.', explanation:'"Esse / essa / isso" retoma o que já foi dito (anáfora).' },
-      { id:'pr17', category:'pron', isTrap:false, term:'Aquele / Aquela', matchKey:'dem_aquele', matchTarget:'Distante / 1º termo citado',
-        sprintQuestion:'Na retomada de dois termos, AQUELE retoma:', sprintOptions:['O primeiro termo citado (mais distante)','O último termo citado','Ambos','Nenhum'], sprintAnswer:'O primeiro termo citado (mais distante)',
-        gapSentence:'Em 1988 houve a Constituinte; [ ___ ] ano foi histórico.', gapOptions:['aquele','este','esse','isto'], gapAnswer:'aquele',
-        hint:'Passado remoto/distante.', explanation:'"Aquele" indica distância no tempo/espaço ou o 1º termo citado.' },
-      { id:'pr18', category:'pron', isTrap:true, term:'Si / Consigo', matchKey:'refl_consigo', matchTarget:'Sempre reflexivo (= a si mesmo)',
-        sprintQuestion:'Na norma culta, o pronome CONSIGO deve ser usado apenas com valor:', sprintOptions:['Reflexivo (próprio sujeito)','De tratamento (= com você)','Indefinido','Possessivo'], sprintAnswer:'Reflexivo (próprio sujeito)',
-        gapSentence:'A juíza levou os autos [ ___ ] para o gabinete.', gapOptions:['consigo','com você','lhe','o'], gapAnswer:'consigo',
-        hint:'Levou com ela mesma (valor reflexivo).', explanation:'"Si" e "consigo" são estritamente reflexivos.' },
-      { id:'pr19', category:'pron', isTrap:true, term:'Vossa Excelência', matchKey:'trat_vossa', matchTarget:'Verbo e possessivos na 3ª pessoa',
-        sprintQuestion:'Qual é a concordância correta com VOSSA EXCELÊNCIA?', sprintOptions:['Verbo e pronomes na 3ª pessoa ("trouxe seu")','Verbo na 2ª pessoa ("trouxestes vosso")','Verbo na 1ª pessoa','Sempre no plural'], sprintAnswer:'Verbo e pronomes na 3ª pessoa ("trouxe seu")',
-        gapSentence:'Vossa Excelência já analisou [ ___ ] parecer?', gapOptions:['seu','vosso','teu','vossa'], gapAnswer:'seu',
-        hint:'Pronomes de tratamento concordam na 3ª pessoa.', explanation:'Apesar do "Vossa", verbo e possessivos vão para a 3ª pessoa.' },
-      { id:'pr20', category:'pron', isTrap:false, term:'Próclise (atrativa)', matchKey:'col_proclise', matchTarget:'Pronome ANTES do verbo (não/nunca)',
-        sprintQuestion:'Em "___ me avisaram da mudança", qual palavra atrai próclise?', sprintOptions:['Não (palavra negativa)','Vírgula','Início absoluto de frase','Imperativo afirmativo'], sprintAnswer:'Não (palavra negativa)',
-        gapSentence:'Nunca [ ___ ] esqueça de checar a regência.', gapOptions:['se','lhe','o','eu'], gapAnswer:'se',
-        hint:'"Nunca" é palavra negativa atrativa.', explanation:'Palavras negativas ("não, nunca, jamais") atraem o pronome para antes do verbo.' }
-    ];
-
-    // =========================================================================
-    // 5. ESTADO GLOBAL & LOCALSTORAGE
-    // =========================================================================
-    const STORAGE_KEY = 'arenaSintaxeCompleta_v3';
-    const state = {
-      soundOn: true,
-      xp: 0,
-      masteredIds: new Set(),
-      xraySolvedIds: new Set(),
-      records: { xray: 0, sprint: 0, match: 0, gap: 0 },
-
-      // Seleções da Home
-      xrayPack: 'all',
-      category: 'all',
-      roundSize: 10,
-
-      // Estado da Rodada Ativa
-      mode: null, // 'xray' | 'sprint' | 'match' | 'gap'
-      isMistakeReview: false,
-      score: 0,
-      streak: 0,
-      maxStreak: 0,
-      correctCount: 0,
-      totalAttempts: 0,
-      mistakes: [],
-
-      // Raio-X
-      xrayQueue: [],
-      xrayIdx: 0,
-      xrayActiveTargetIdx: null,
-      xrayTargetStates: {}, // tokenIdx -> { solved: bool, hadError: bool }
-      xraySentenceHadError: false,
-
-      // Match
-      matchPairs: [],
-      matchSelectedLeft: null,
-      matchSelectedRight: null,
-      matchSolvedIds: new Set(),
-      matchErrors: 0,
-      matchTimerSec: 0,
-      matchTimerId: null,
-      matchLocked: false,
-
-      // Quiz (Sprint / Gap)
-      quizItems: [],
-      quizIndex: 0,
-      lives: 3,
-      answeredCurrent: false
-    };
-
-    function loadProgress() {
-      try {
-        const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
-        if (raw.xp) state.xp = raw.xp;
-        if (Array.isArray(raw.masteredIds)) state.masteredIds = new Set(raw.masteredIds);
-        if (Array.isArray(raw.xraySolvedIds)) state.xraySolvedIds = new Set(raw.xraySolvedIds);
-        if (raw.records) state.records = { ...state.records, ...raw.records };
-      } catch (e) {}
-      updateHomeUI();
-    }
-
-    function saveProgress() {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify({
-          xp: state.xp,
-          masteredIds: Array.from(state.masteredIds),
-          xraySolvedIds: Array.from(state.xraySolvedIds),
-          records: state.records
-        }));
-      } catch (e) {}
-    }
-
-    // =========================================================================
-    // 6. UTILITÁRIOS
-    // =========================================================================
-    function shuffle(arr) {
-      const a = [...arr];
-      for (let i = a.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [a[i], a[j]] = [a[j], a[i]];
-      }
-      return a;
-    }
-
-    function getClassicPool(cat = state.category) {
-      if (cat === 'all') return [...CLASSIC_DB];
-      if (cat === 'traps') return CLASSIC_DB.filter(i => i.isTrap);
-      return CLASSIC_DB.filter(i => i.category === cat);
-    }
-
-    function getXrayPool(pack = state.xrayPack) {
-      if (pack === 'all') return [...XRAY_SENTENCES];
-      return XRAY_SENTENCES.filter(s => s.packs.includes(pack));
-    }
-
-    function getMatchPairCount() {
-      return state.roundSize === 10 ? 6 : (state.roundSize === 15 ? 8 : 10);
-    }
-
-    function formatTime(sec) {
-      return `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
-    }
-
-    function toggleSound() {
-      state.soundOn = !state.soundOn;
-      document.getElementById('sound-icon').textContent = state.soundOn ? '🔊' : '🔇';
-    }
-
-    // =========================================================================
-    // 7. NAVEGAÇÃO & HOME UI
-    // =========================================================================
-    function showView(id) {
-      ['view-home', 'view-game', 'view-result'].forEach(v => {
-        document.getElementById(v).classList.toggle('hidden', v !== id);
-      });
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    function goHome() {
-      stopMatchTimer();
-      showView('view-home');
-      updateHomeUI();
-    }
-
-    function updateHomeUI() {
-      document.getElementById('hdr-xray').textContent = `${state.xraySolvedIds.size}/${XRAY_SENTENCES.length}`;
-      document.getElementById('hdr-mastered').textContent = `${state.masteredIds.size}/${CLASSIC_DB.length}`;
-      document.getElementById('hdr-xp').textContent = state.xp;
-      document.getElementById('record-xray').textContent = `Frases dissecadas: ${state.xraySolvedIds.size}/${XRAY_SENTENCES.length}`;
-      document.getElementById('record-sprint').textContent = `Rec: ${state.records.sprint}`;
-      document.getElementById('record-match').textContent = `Rec: ${state.records.match}`;
-      document.getElementById('record-gap').textContent = `Rec: ${state.records.gap}`;
-
-      document.querySelectorAll('.cat-chip').forEach(btn => {
-        const count = getClassicPool(btn.dataset.cat).length;
-        btn.querySelector('.chip-count').textContent = `(${count})`;
-      });
-    }
-
-    function selectXrayPack(pack) {
-      state.xrayPack = pack;
-      document.querySelectorAll('.xpack-chip').forEach(btn => {
-        const active = btn.dataset.pack === pack;
-        btn.className = active
-          ? 'xpack-chip px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold border-2 border-emerald-300 bg-white text-indigo-900 shadow-sm transition-all'
-          : 'xpack-chip px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border-2 border-white/25 bg-white/10 hover:bg-white/20 text-white transition-all';
-      });
-    }
-
-    function selectCategory(cat) {
-      state.category = cat;
-      document.querySelectorAll('.cat-chip').forEach(btn => {
-        const active = btn.dataset.cat === cat;
-        btn.className = active
-          ? 'cat-chip btn-3d px-3.5 py-2 rounded-xl border-2 border-indigo-600 border-b-4 bg-indigo-600 text-white text-xs sm:text-sm font-bold'
-          : 'cat-chip btn-3d px-3.5 py-2 rounded-xl border-2 border-slate-200 border-b-4 bg-white hover:border-indigo-300 text-slate-700 text-xs sm:text-sm font-bold';
-      });
-      document.getElementById('pool-count-badge').textContent = `${getClassicPool(cat).length} itens`;
-    }
-
-    function selectRoundSize(size) {
-      state.roundSize = size;
-      document.querySelectorAll('.size-btn').forEach(btn => {
-        const active = Number(btn.dataset.size) === size;
-        btn.className = active
-          ? 'size-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-white text-indigo-700 shadow-sm'
-          : 'size-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:text-slate-900';
-      });
-    }
-
-    function resetGameHUD() {
-      stopMatchTimer();
-      state.score = 0;
-      state.streak = 0;
-      state.maxStreak = 0;
-      state.correctCount = 0;
-      state.totalAttempts = 0;
-      state.mistakes = [];
-
-      document.getElementById('hud-score').textContent = '0';
-      document.getElementById('hud-streak').textContent = '0';
-      document.getElementById('game-progress-bar').style.width = '0%';
-      ['hud-lives', 'hud-errors', 'hud-timer', 'stage-xray', 'stage-match', 'stage-quiz'].forEach(id => {
-        document.getElementById(id).classList.add('hidden');
-      });
-    }
-
-    function addMistake(item) {
-      if (!state.mistakes.some(m => m.id === item.id)) {
-        state.mistakes.push(item);
-      }
-    }
-
-    // =========================================================================
-    // 8. MODO 1: 🔬 RAIO-X DA FRASE
-    // =========================================================================
-    function startXray(customSentences = null) {
-      resetGameHUD();
-      state.mode = 'xray';
-      state.isMistakeReview = Boolean(customSentences);
-
-      const pool = customSentences ? [...customSentences] : shuffle(getXrayPool());
-      state.xrayQueue = pool;
-      state.xrayIdx = 0;
-
-      document.getElementById('game-mode-title').textContent = state.isMistakeReview ? '🔬 Revisão: Raio-X' : '🔬 Raio-X da Frase';
-      document.getElementById('stage-xray').classList.remove('hidden');
-      showView('view-game');
-      loadXraySentence();
-    }
-
-    function loadXraySentence() {
-      const sentence = state.xrayQueue[state.xrayIdx];
-      state.xrayTargetStates = {};
-      state.xraySentenceHadError = false;
-
-      let firstTargetIdx = null;
-      sentence.tokens.forEach((tk, idx) => {
-        if (tk.target) {
-          state.xrayTargetStates[idx] = { solved: false, hadError: false };
-          if (firstTargetIdx === null) firstTargetIdx = idx;
-        }
-      });
-
-      state.xrayActiveTargetIdx = firstTargetIdx;
-
-      document.getElementById('game-sub-info').textContent = `Frase ${state.xrayIdx + 1} de ${state.xrayQueue.length}`;
-      const pct = Math.round((state.xrayIdx / state.xrayQueue.length) * 100);
-      document.getElementById('game-progress-bar').style.width = `${pct}%`;
-      document.getElementById('xray-pack-label').textContent = sentence.title;
-      document.getElementById('xray-complete-banner').classList.add('hidden');
-      document.getElementById('xray-question-card').classList.remove('hidden');
-
-      renderXraySentence();
-      renderXrayQuestion();
-    }
-
-    function renderXraySentence() {
-      const sentence = state.xrayQueue[state.xrayIdx];
-      const box = document.getElementById('xray-sentence-box');
-      box.innerHTML = '';
-
-      const totalTargets = Object.keys(state.xrayTargetStates).length;
-      const solvedCount = Object.values(state.xrayTargetStates).filter(s => s.solved).length;
-      document.getElementById('xray-target-counter').textContent = `Alvos: ${solvedCount}/${totalTargets}`;
-
-      sentence.tokens.forEach((tk, idx) => {
-        if (!tk.target) {
-          const span = document.createElement('span');
-          span.className = 'text-slate-700 px-0.5';
-          span.textContent = tk.text;
-          box.appendChild(span);
-          return;
-        }
-
-        const st = state.xrayTargetStates[idx];
-        const isActive = idx === state.xrayActiveTargetIdx && !st.solved;
-
-        const wrapper = document.createElement('button');
-        wrapper.type = 'button';
-        wrapper.onclick = () => {
-          if (!st.solved) {
-            state.xrayActiveTargetIdx = idx;
-            renderXraySentence();
-            renderXrayQuestion();
-          }
-        };
-
-        let baseClasses = 'inline-flex flex-col items-center rounded-xl transition-all focus:outline-none ';
-        if (tk.isComma) {
-          baseClasses += 'px-2.5 py-0.5 mx-0.5 font-extrabold ';
-        } else {
-          baseClasses += 'px-2.5 py-1 ';
-        }
-
-        if (st.solved) {
-          if (st.hadError) {
-            baseClasses += 'bg-amber-100 border-2 border-amber-400 text-amber-950 cursor-default';
-          } else {
-            baseClasses += 'bg-emerald-100 border-2 border-emerald-400 text-emerald-950 cursor-default';
-          }
-        } else if (isActive) {
-          baseClasses += 'bg-indigo-600 border-2 border-indigo-700 text-white xray-active-token cursor-pointer';
-        } else {
-          baseClasses += tk.isComma
-            ? 'bg-rose-100 hover:bg-rose-200 border-2 border-dashed border-rose-400 text-rose-800 cursor-pointer'
-            : 'bg-white hover:bg-indigo-50 border-2 border-dashed border-indigo-300 text-slate-900 cursor-pointer';
-        }
-
-        wrapper.className = baseClasses;
-
-        const textSpan = document.createElement('span');
-        textSpan.textContent = tk.text;
-        wrapper.appendChild(textSpan);
-
-        if (st.solved) {
-          const tag = document.createElement('span');
-          tag.className = `text-[10px] sm:text-[11px] font-extrabold uppercase tracking-tight px-1.5 py-0.5 rounded-md mt-0.5 ${st.hadError ? 'bg-amber-200 text-amber-900' : 'bg-emerald-200 text-emerald-900'}`;
-          tag.textContent = tk.target.shortTag;
-          wrapper.appendChild(tag);
-        }
-
-        box.appendChild(wrapper);
-      });
-    }
-
-    function renderXrayQuestion() {
-      const sentence = state.xrayQueue[state.xrayIdx];
-      const idx = state.xrayActiveTargetIdx;
-      const fbBox = document.getElementById('xray-feedback');
-      fbBox.classList.add('hidden');
-
-      if (idx === null || !sentence.tokens[idx] || !sentence.tokens[idx].target) {
-        return;
-      }
-
-      const tk = sentence.tokens[idx];
-      const target = tk.target;
-
-      document.getElementById('xray-type-badge').textContent = target.type;
-      document.getElementById('xray-selected-text').textContent = tk.isComma ? 'Vírgula ( , )' : `"${tk.text}"`;
-
-      const optsBox = document.getElementById('xray-options');
-      optsBox.innerHTML = '';
-
-      shuffle(target.options).forEach((opt, i) => {
-        const btn = document.createElement('button');
-        btn.className = 'xray-opt-btn btn-3d text-left p-3.5 sm:p-4 rounded-2xl border-2 border-slate-200 border-b-4 bg-white hover:border-indigo-400 hover:bg-indigo-50/40 font-bold text-slate-800 text-xs sm:text-sm flex items-center gap-3';
-        btn.dataset.value = opt;
-        btn.innerHTML = `
-          <span class="w-6 h-6 shrink-0 rounded-lg bg-slate-100 text-slate-600 text-xs font-extrabold flex items-center justify-center">${String.fromCharCode(65 + i)}</span>
-          <span>${opt}</span>
-        `;
-        btn.onclick = () => handleXrayAnswer(btn, opt);
-        optsBox.appendChild(btn);
-      });
-    }
-
-    function handleXrayAnswer(clickedBtn, selectedVal) {
-      const sentence = state.xrayQueue[state.xrayIdx];
-      const idx = state.xrayActiveTargetIdx;
-      const st = state.xrayTargetStates[idx];
-      if (!st || st.solved) return;
-
-      const target = sentence.tokens[idx].target;
-      const isCorrect = selectedVal === target.answer;
-
-      state.totalAttempts++;
-      st.solved = true;
-
-      document.querySelectorAll('.xray-opt-btn').forEach(btn => {
-        btn.disabled = true;
-        if (btn.dataset.value === target.answer) {
-          btn.classList.remove('border-slate-200', 'bg-white');
-          btn.classList.add('border-emerald-500', 'bg-emerald-50', 'text-emerald-900');
-        } else if (btn === clickedBtn && !isCorrect) {
-          btn.classList.remove('border-slate-200', 'bg-white');
-          btn.classList.add('border-rose-500', 'bg-rose-50', 'text-rose-900', 'animate-shake');
-        } else {
-          btn.classList.add('opacity-45');
-        }
-      });
-
-      const fbBox = document.getElementById('xray-feedback');
-      const fbTitle = document.getElementById('xray-fb-title');
-      const fbText = document.getElementById('xray-fb-text');
-      const btnNext = document.getElementById('btn-xray-next-target');
-
-      fbBox.classList.remove('hidden', 'bg-emerald-50', 'border-emerald-300', 'bg-amber-50', 'border-amber-300');
-      btnNext.classList.remove('bg-emerald-600','hover:bg-emerald-700','border-emerald-800','bg-amber-600','hover:bg-amber-700','border-amber-800');
-
-      if (isCorrect) {
-        playSound('correct');
-        state.correctCount++;
-        state.streak++;
-        if (state.streak > state.maxStreak) state.maxStreak = state.streak;
-        const pts = 50 + (state.streak - 1) * 10;
-        state.score += pts;
-
-        fbBox.classList.add('bg-emerald-50', 'border-emerald-300');
-        fbTitle.className = 'font-extrabold text-sm sm:text-base text-emerald-800';
-        fbTitle.textContent = `✅ Exato! (+${pts} pts)`;
-        fbText.className = 'text-xs sm:text-sm font-medium text-emerald-900 mt-0.5';
-        fbText.textContent = target.explanation;
-        btnNext.classList.add('bg-emerald-600', 'hover:bg-emerald-700', 'border-emerald-800');
-      } else {
-        playSound('wrong');
-        st.hadError = true;
-        state.xraySentenceHadError = true;
-        state.streak = 0;
-        addMistake(sentence);
-
-        fbBox.classList.add('bg-amber-50', 'border-amber-300');
-        fbTitle.className = 'font-extrabold text-sm sm:text-base text-amber-900';
-        fbTitle.textContent = `⚠️ Correto: ${target.answer}`;
-        fbText.className = 'text-xs sm:text-sm font-medium text-amber-950 mt-0.5';
-        fbText.textContent = target.explanation;
-        btnNext.classList.add('bg-amber-600', 'hover:bg-amber-700', 'border-amber-800');
-      }
-
-      document.getElementById('hud-score').textContent = state.score;
-      document.getElementById('hud-streak').textContent = state.streak;
-      renderXraySentence();
-
-      // Verifica se todos os alvos desta frase foram resolvidos
-      const remainingIdx = Object.keys(state.xrayTargetStates).find(k => !state.xrayTargetStates[k].solved);
-      if (remainingIdx === undefined) {
-        btnNext.textContent = 'Ver Raio-X Completo ✓';
-      } else {
-        btnNext.textContent = 'Próximo trecho →';
-      }
-    }
-
-    function selectNextPendingXrayTarget() {
-      const remainingKey = Object.keys(state.xrayTargetStates).find(k => !state.xrayTargetStates[k].solved);
-      if (remainingKey !== undefined) {
-        state.xrayActiveTargetIdx = Number(remainingKey);
-        renderXraySentence();
-        renderXrayQuestion();
-      } else {
-        // Frase concluída!
-        const sentence = state.xrayQueue[state.xrayIdx];
-        state.xraySolvedIds.add(sentence.id);
-        saveProgress();
-
-        const totalT = Object.keys(state.xrayTargetStates).length;
-        const perfectT = Object.values(state.xrayTargetStates).filter(s => !s.hadError).length;
-
-        document.getElementById('xray-question-card').classList.add('hidden');
-        document.getElementById('xray-complete-summary').textContent =
-          `Você acertou ${perfectT} de ${totalT} trechos de primeira. Veja acima o Raio-X completo com todas as etiquetas.`;
-        const banner = document.getElementById('xray-complete-banner');
-        banner.classList.remove('hidden');
-        const nextBtn = banner.querySelector('button');
-        nextBtn.textContent = state.xrayIdx === state.xrayQueue.length - 1 ? 'Finalizar Rodada →' : 'Próxima Frase →';
-        playSound('win');
-      }
-    }
-
-    function nextXraySentence() {
-      state.xrayIdx++;
-      if (state.xrayIdx < state.xrayQueue.length) {
-        loadXraySentence();
-      } else {
-        finishGame();
-      }
-    }
-
-    // =========================================================================
-    // 9. MODOS CLÁSSICOS: RELÂMPAGO, CONEXÃO RÁPIDA E LACUNA DE PROVA
-    // =========================================================================
-    function startClassicMode(mode, customPool = null) {
-      resetGameHUD();
-      state.mode = mode;
-      state.isMistakeReview = Boolean(customPool);
-      showView('view-game');
-
-      if (mode === 'match') initMatchMode(customPool);
-      else initQuizMode(mode, customPool);
-    }
-
-    // --- CONEXÃO RÁPIDA (GARANTINDO ZERO AMBIGUIDADE) ---
-    function initMatchMode(customPool) {
-      document.getElementById('game-mode-title').textContent = state.isMistakeReview ? '🔗 Revisão: Conexão' : '🔗 Conexão Rápida';
-      document.getElementById('stage-match').classList.remove('hidden');
-      document.getElementById('hud-timer').classList.remove('hidden');
-      document.getElementById('hud-errors').classList.remove('hidden');
-
-      const rawPool = shuffle(customPool ? [...customPool] : getClassicPool());
-      const pairCount = customPool ? Math.min(10, rawPool.length) : getMatchPairCount();
-
-      // Seleção matematicamente livre de ambiguidade por matchKey e matchTarget
-      const usedKeys = new Set();
-      const usedTargets = new Set();
-      const selected = [];
-      for (const item of rawPool) {
-        if (!usedKeys.has(item.matchKey) && !usedTargets.has(item.matchTarget)) {
-          usedKeys.add(item.matchKey);
-          usedTargets.add(item.matchTarget);
-          selected.push(item);
-          if (selected.length === pairCount) break;
-        }
-      }
-
-      state.matchPairs = selected;
-      state.matchSelectedLeft = null;
-      state.matchSelectedRight = null;
-      state.matchSolvedIds = new Set();
-      state.matchErrors = 0;
-      state.matchLocked = false;
-      state.matchTimerSec = 0;
-
-      document.getElementById('hud-errors').textContent = 'Erros: 0';
-      document.getElementById('hud-timer').textContent = '00:00';
-      document.getElementById('game-sub-info').textContent = `Conecte ${selected.length} pares`;
-
-      state.matchTimerId = setInterval(() => {
-        state.matchTimerSec++;
-        document.getElementById('hud-timer').textContent = formatTime(state.matchTimerSec);
-      }, 1000);
-
-      renderMatchBoard();
-    }
-
-    function stopMatchTimer() {
-      if (state.matchTimerId) {
-        clearInterval(state.matchTimerId);
-        state.matchTimerId = null;
-      }
-    }
-
-    function renderMatchBoard() {
-      const colL = document.getElementById('match-col-left');
-      const colR = document.getElementById('match-col-right');
-      colL.innerHTML = '';
-      colR.innerHTML = '';
-
-      shuffle(state.matchPairs).forEach(item => {
-        const btn = document.createElement('button');
-        btn.id = `m-left-${item.id}`;
-        btn.className = 'btn-3d w-full min-h-[56px] p-3 rounded-2xl border-2 border-slate-200 border-b-4 bg-white hover:border-indigo-300 text-slate-900 font-extrabold text-xs sm:text-sm text-center flex items-center justify-center';
-        btn.textContent = item.term;
-        btn.onclick = () => selectMatchCard('left', item.id);
-        colL.appendChild(btn);
-      });
-
-      shuffle(state.matchPairs).forEach(item => {
-        const btn = document.createElement('button');
-        btn.id = `m-right-${item.id}`;
-        btn.className = 'btn-3d w-full min-h-[56px] p-3 rounded-2xl border-2 border-slate-200 border-b-4 bg-white hover:border-indigo-300 text-slate-700 font-bold text-xs sm:text-sm text-center flex items-center justify-center';
-        btn.textContent = item.matchTarget;
-        btn.onclick = () => selectMatchCard('right', item.id);
-        colR.appendChild(btn);
-      });
-    }
-
-    function selectMatchCard(side, id) {
-      if (state.matchLocked || state.matchSolvedIds.has(id)) return;
-      if (side === 'left') {
-        if (state.matchSelectedLeft) styleMatchCard(`m-left-${state.matchSelectedLeft}`, 'default');
-        state.matchSelectedLeft = id;
-        styleMatchCard(`m-left-${id}`, 'selected');
-      } else {
-        if (state.matchSelectedRight) styleMatchCard(`m-right-${state.matchSelectedRight}`, 'default');
-        state.matchSelectedRight = id;
-        styleMatchCard(`m-right-${id}`, 'selected');
-      }
-      if (state.matchSelectedLeft && state.matchSelectedRight) checkMatchPair();
-    }
-
-    function styleMatchCard(elId, status) {
-      const el = document.getElementById(elId);
-      if (!el) return;
-      el.classList.remove(
-        'border-slate-200','bg-white','text-slate-900','text-slate-700',
-        'border-indigo-500','bg-indigo-50','text-indigo-800','ring-2','ring-indigo-200',
-        'border-emerald-500','bg-emerald-50','text-emerald-700','opacity-45',
-        'border-rose-500','bg-rose-50','text-rose-700','animate-shake','animate-pop'
-      );
-      if (status === 'default') el.classList.add('border-slate-200','bg-white', elId.includes('left') ? 'text-slate-900' : 'text-slate-700');
-      else if (status === 'selected') el.classList.add('border-indigo-500','bg-indigo-50','text-indigo-800','ring-2','ring-indigo-200');
-      else if (status === 'correct') { el.classList.add('border-emerald-500','bg-emerald-50','text-emerald-700','animate-pop','opacity-45'); el.disabled = true; }
-      else if (status === 'wrong') el.classList.add('border-rose-500','bg-rose-50','text-rose-700','animate-shake');
-    }
-
-    function checkMatchPair() {
-      state.matchLocked = true;
-      state.totalAttempts++;
-      const lId = state.matchSelectedLeft;
-      const rId = state.matchSelectedRight;
-
-      if (lId === rId) {
-        playSound('correct');
-        state.correctCount++;
-        state.streak++;
-        if (state.streak > state.maxStreak) state.maxStreak = state.streak;
-        state.score += 30 + Math.min(state.streak * 5, 40);
-        state.matchSolvedIds.add(lId);
-        state.masteredIds.add(lId);
-
-        styleMatchCard(`m-left-${lId}`, 'correct');
-        styleMatchCard(`m-right-${rId}`, 'correct');
-        document.getElementById('hud-score').textContent = state.score;
-        document.getElementById('hud-streak').textContent = state.streak;
-        document.getElementById('game-progress-bar').style.width = `${Math.round((state.matchSolvedIds.size / state.matchPairs.length) * 100)}%`;
-
-        state.matchSelectedLeft = null;
-        state.matchSelectedRight = null;
-        state.matchLocked = false;
-
-        if (state.matchSolvedIds.size === state.matchPairs.length) {
-          stopMatchTimer();
-          state.score += Math.max(0, 80 - state.matchTimerSec);
-          setTimeout(finishGame, 350);
-        }
-      } else {
-        playSound('wrong');
-        state.streak = 0;
-        state.matchErrors++;
-        document.getElementById('hud-streak').textContent = '0';
-        document.getElementById('hud-errors').textContent = `Erros: ${state.matchErrors}`;
-        const wrongItem = state.matchPairs.find(p => p.id === lId);
-        if (wrongItem) addMistake(wrongItem);
-
-        styleMatchCard(`m-left-${lId}`, 'wrong');
-        styleMatchCard(`m-right-${rId}`, 'wrong');
-        setTimeout(() => {
-          styleMatchCard(`m-left-${lId}`, 'default');
-          styleMatchCard(`m-right-${rId}`, 'default');
-          state.matchSelectedLeft = null;
-          state.matchSelectedRight = null;
-          state.matchLocked = false;
-        }, 420);
-      }
-    }
-
-    // --- RELÂMPAGO & LACUNA DE PROVA ---
-    function initQuizMode(mode, customPool) {
-      const isSprint = mode === 'sprint';
-      document.getElementById('game-mode-title').textContent = isSprint
-        ? (state.isMistakeReview ? '⚡ Revisão: Relâmpago' : '⚡ Desafio Relâmpago')
-        : (state.isMistakeReview ? '📝 Revisão: Lacuna' : '📝 Lacuna de Prova');
-      document.getElementById('stage-quiz').classList.remove('hidden');
-
-      if (isSprint) {
-        state.lives = 3;
-        document.getElementById('hud-lives').classList.remove('hidden');
-        document.getElementById('hud-lives').textContent = '❤️❤️❤️';
-      }
-
-      const pool = customPool ? [...customPool] : getClassicPool();
-      const limit = customPool ? pool.length : Math.min(state.roundSize, pool.length);
-      state.quizItems = shuffle(pool).slice(0, limit);
-      state.quizIndex = 0;
-      renderQuizQuestion();
-    }
-
-    function renderQuizQuestion() {
-      state.answeredCurrent = false;
-      const item = state.quizItems[state.quizIndex];
-      const isGap = state.mode === 'gap';
-
-      document.getElementById('game-sub-info').textContent = `Questão ${state.quizIndex + 1} de ${state.quizItems.length}`;
-      document.getElementById('game-progress-bar').style.width = `${Math.round((state.quizIndex / state.quizItems.length) * 100)}%`;
-
-      const catLabels = { coord: 'Conjunção Coordenativa', subord: 'Subordinativa Adverbial', pron: 'Pronomes' };
-      document.getElementById('quiz-cat-pill').textContent = (item.isTrap ? '🔥 Pegadinha • ' : '') + (catLabels[item.category] || 'Sintaxe');
-
-      const btnHint = document.getElementById('btn-hint');
-      const hintBox = document.getElementById('quiz-hint-box');
-      hintBox.classList.add('hidden');
-      if (isGap && item.hint) {
-        btnHint.classList.remove('hidden');
-        hintBox.innerHTML = `<strong>💡 Dica:</strong> ${item.hint}`;
-      } else {
-        btnHint.classList.add('hidden');
-      }
-
-      const promptEl = document.getElementById('quiz-prompt');
-      if (isGap) {
-        promptEl.innerHTML = item.gapSentence.replace(
-          /\[ ___ \]/g,
-          '<span class="inline-block px-3 py-0.5 mx-1 rounded-lg bg-indigo-100 text-indigo-700 border-b-2 border-indigo-400 font-mono text-base">_____</span>'
-        );
-      } else {
-        promptEl.textContent = item.sprintQuestion;
-      }
-
-      const opts = shuffle(isGap ? item.gapOptions : item.sprintOptions);
-      const container = document.getElementById('quiz-options');
-      container.innerHTML = '';
-
-      opts.forEach((opt, idx) => {
-        const btn = document.createElement('button');
-        btn.className = 'quiz-opt-btn btn-3d text-left p-4 rounded-2xl border-2 border-slate-200 border-b-4 bg-white hover:border-indigo-400 hover:bg-indigo-50/40 font-bold text-slate-800 text-sm flex items-center gap-3';
-        btn.dataset.value = opt;
-        btn.innerHTML = `
-          <span class="w-7 h-7 shrink-0 rounded-lg bg-slate-100 text-slate-600 text-xs font-extrabold flex items-center justify-center">${String.fromCharCode(65 + idx)}</span>
-          <span>${opt}</span>
-        `;
-        btn.onclick = () => handleQuizAnswer(btn, opt);
-        container.appendChild(btn);
-      });
-
-      document.getElementById('quiz-feedback').classList.add('hidden');
-    }
-
-    function showHint() {
-      document.getElementById('quiz-hint-box').classList.remove('hidden');
-      document.getElementById('btn-hint').classList.add('hidden');
-    }
-
-    function handleQuizAnswer(clickedBtn, selectedVal) {
-      if (state.answeredCurrent) return;
-      state.answeredCurrent = true;
-      state.totalAttempts++;
-
-      const item = state.quizItems[state.quizIndex];
-      const correctVal = state.mode === 'gap' ? item.gapAnswer : item.sprintAnswer;
-      const isCorrect = selectedVal === correctVal;
-
-      document.querySelectorAll('.quiz-opt-btn').forEach(btn => {
-        btn.disabled = true;
-        if (btn.dataset.value === correctVal) {
-          btn.classList.remove('border-slate-200', 'bg-white');
-          btn.classList.add('border-emerald-500', 'bg-emerald-50', 'text-emerald-900');
-        } else if (btn === clickedBtn && !isCorrect) {
-          btn.classList.remove('border-slate-200', 'bg-white');
-          btn.classList.add('border-rose-500', 'bg-rose-50', 'text-rose-900', 'animate-shake');
-        } else {
-          btn.classList.add('opacity-45');
-        }
-      });
-
-      const fbBox = document.getElementById('quiz-feedback');
-      const fbTitle = document.getElementById('feedback-title');
-      const fbText = document.getElementById('feedback-text');
-      const btnNext = document.getElementById('btn-next-q');
-
-      fbBox.classList.remove('hidden', 'bg-emerald-50', 'border-emerald-300', 'bg-rose-50', 'border-rose-300');
-      btnNext.classList.remove('bg-emerald-500','hover:bg-emerald-600','border-emerald-700','bg-rose-600','hover:bg-rose-700','border-rose-800');
-
-      if (isCorrect) {
-        playSound('correct');
-        state.correctCount++;
-        state.streak++;
-        if (state.streak > state.maxStreak) state.maxStreak = state.streak;
-        state.masteredIds.add(item.id);
-
-        const pts = 100 + (state.streak - 1) * 20;
-        state.score += pts;
-
-        fbBox.classList.add('bg-emerald-50', 'border-emerald-300');
-        fbTitle.className = 'font-extrabold text-base text-emerald-800';
-        fbTitle.textContent = `✅ Certo! (+${pts} pts)`;
-        fbText.className = 'text-sm font-medium text-emerald-900';
-        fbText.textContent = item.explanation;
-        btnNext.classList.add('bg-emerald-500', 'hover:bg-emerald-600', 'border-emerald-700');
-      } else {
-        playSound('wrong');
-        state.streak = 0;
-        addMistake(item);
-
-        if (state.mode === 'sprint') {
-          state.lives--;
-          document.getElementById('hud-lives').textContent = '❤️'.repeat(state.lives) + '🤍'.repeat(3 - state.lives);
-        }
-
-        fbBox.classList.add('bg-rose-50', 'border-rose-300');
-        fbTitle.className = 'font-extrabold text-base text-rose-800';
-        fbTitle.textContent = `❌ Resposta certa: ${correctVal}`;
-        fbText.className = 'text-sm font-medium text-rose-900';
-        fbText.textContent = item.explanation;
-        btnNext.classList.add('bg-rose-600', 'hover:bg-rose-700', 'border-rose-800');
-      }
-
-      document.getElementById('hud-score').textContent = state.score;
-      document.getElementById('hud-streak').textContent = state.streak;
-
-      if (state.mode === 'sprint' && state.lives <= 0) btnNext.textContent = 'Ver Resultado →';
-      else if (state.quizIndex === state.quizItems.length - 1) btnNext.textContent = 'Finalizar →';
-      else btnNext.textContent = 'Continuar →';
-    }
-
-    function nextQuizQuestion() {
-      if (state.mode === 'sprint' && state.lives <= 0) {
-        finishGame();
-        return;
-      }
-      state.quizIndex++;
-      if (state.quizIndex < state.quizItems.length) renderQuizQuestion();
-      else finishGame();
-    }
-
-    // =========================================================================
-    // 10. TELA DE RESULTADO & REVISÃO DE ERROS
-    // =========================================================================
-    function finishGame() {
-      playSound('win');
-      document.getElementById('game-progress-bar').style.width = '100%';
-
-      const accuracy = state.totalAttempts > 0 ? Math.round((state.correctCount / state.totalAttempts) * 100) : 0;
-      const gainedXp = Math.max(10, Math.round(state.score / 5));
-      state.xp += gainedXp;
-
-      if (!state.isMistakeReview && state.score > (state.records[state.mode] || 0)) {
-        state.records[state.mode] = state.score;
-      }
-      saveProgress();
-      updateHomeUI();
-
-      document.getElementById('res-score').textContent = state.score;
-      document.getElementById('res-accuracy').textContent = `${accuracy}%`;
-      document.getElementById('res-combo').textContent = state.maxStreak;
-      document.getElementById('res-xp').textContent = `+${gainedXp}`;
-
-      if (accuracy >= 90) {
-        document.getElementById('result-emoji').textContent = '🏆';
-        document.getElementById('result-title').textContent = 'Nível de Gabarito!';
-        document.getElementById('result-subtitle').textContent = 'Precisão cirúrgica nesta rodada.';
-      } else if (accuracy >= 70) {
-        document.getElementById('result-emoji').textContent = '🚀';
-        document.getElementById('result-title').textContent = 'Excelente Evolução!';
-        document.getElementById('result-subtitle').textContent = 'A base está ficando automática.';
-      } else {
-        document.getElementById('result-emoji').textContent = '💪';
-        document.getElementById('result-title').textContent = 'Bom Treino!';
-        document.getElementById('result-subtitle').textContent = 'Use o botão abaixo para atacar exatamente o que escapou.';
-      }
-
-      const mistakesBox = document.getElementById('result-mistakes-box');
-      const mistakesList = document.getElementById('result-mistakes-list');
-      const btnRetry = document.getElementById('btn-retry-mistakes');
-
-      if (state.mistakes.length > 0) {
-        mistakesBox.classList.remove('hidden');
-        btnRetry.classList.remove('hidden');
-        document.getElementById('retry-mistakes-label').textContent =
-          state.mode === 'xray' ? 'Treinar só as frases em que errei' : 'Treinar só os que errei';
-        document.getElementById('mistake-count-btn').textContent = state.mistakes.length;
-
-        mistakesList.innerHTML = '';
-        state.mistakes.forEach(item => {
-          const div = document.createElement('div');
-          div.className = 'p-4 rounded-2xl bg-rose-50/70 border border-rose-200 text-left';
-          if (state.mode === 'xray') {
-            const fullText = item.tokens.map(t => t.text).join(' ').replace(/\s+,/g, ',');
-            div.innerHTML = `
-              <div class="font-extrabold text-slate-900 text-sm">${item.title}</div>
-              <p class="text-xs sm:text-sm text-slate-700 mt-1 italic">"${fullText}"</p>
-            `;
-          } else {
-            div.innerHTML = `
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="font-extrabold text-slate-900">${item.term}</span>
-                <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">${item.matchTarget}</span>
-              </div>
-              <p class="text-sm text-slate-700 mt-1.5">${item.explanation}</p>
-            `;
-          }
-          mistakesList.appendChild(div);
-        });
-      } else {
-        mistakesBox.classList.add('hidden');
-        btnRetry.classList.add('hidden');
-      }
-
-      showView('view-result');
-    }
-
-    function restartCurrentMode() {
-      if (state.mode === 'xray') startXray();
-      else startClassicMode(state.mode);
-    }
-
-    function retryMistakes() {
-      if (!state.mistakes.length) return;
-      const list = [...state.mistakes];
-      if (state.mode === 'xray') startXray(list);
-      else startClassicMode(state.mode, list);
-    }
-
-    // =========================================================================
-    // 11. MODAIS: COLA RÁPIDA (COM BUSCA) & RESET SEGURO
-    // =========================================================================
-    function renderCheatCards(query = '') {
-      const container = document.getElementById('cheat-list');
-      const q = query.trim().toLowerCase();
-      const filtered = CHEAT_CARDS.filter(c =>
-        !q || c.title.toLowerCase().includes(q) || c.body.toLowerCase().includes(q)
-      );
-
-      if (!filtered.length) {
-        container.innerHTML = '<p class="text-center text-slate-500 py-8 font-medium">Nenhum tópico encontrado para essa busca.</p>';
-        return;
-      }
-
-      const bgMap = {
-        indigo: 'bg-indigo-50/70 border-indigo-200',
-        amber: 'bg-amber-50/70 border-amber-200',
-        rose: 'bg-rose-50/70 border-rose-200',
-        emerald: 'bg-emerald-50/70 border-emerald-200'
-      };
-
-      container.innerHTML = filtered.map(c => `
-        <div class="p-4 rounded-2xl border ${bgMap[c.color] || 'bg-slate-50 border-slate-200'} space-y-1.5">
-          <div class="font-extrabold text-slate-900 text-sm sm:text-base">${c.title}</div>
-          <div class="text-xs sm:text-sm text-slate-700 leading-relaxed">${c.body}</div>
-        </div>
-      `).join('');
-    }
-
-    function openCheatSheet() {
-      document.getElementById('cheat-search').value = '';
-      renderCheatCards('');
-      document.getElementById('modal-cheat').classList.remove('hidden');
-    }
-    function closeCheatSheet() {
-      document.getElementById('modal-cheat').classList.add('hidden');
-    }
-    function filterCheatSheet() {
-      renderCheatCards(document.getElementById('cheat-search').value);
-    }
-
-    function openResetModal() {
-      document.getElementById('modal-reset').classList.remove('hidden');
-    }
-    function closeResetModal() {
-      document.getElementById('modal-reset').classList.add('hidden');
-    }
-    function confirmResetProgress() {
-      state.xp = 0;
-      state.masteredIds = new Set();
-      state.xraySolvedIds = new Set();
-      state.records = { xray: 0, sprint: 0, match: 0, gap: 0 };
-      try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
-      closeResetModal();
-      updateHomeUI();
-    }
-
-    document.getElementById('modal-cheat').addEventListener('click', e => {
-      if (e.target.id === 'modal-cheat') closeCheatSheet();
-    });
-    document.getElementById('modal-reset').addEventListener('click', e => {
-      if (e.target.id === 'modal-reset') closeResetModal();
-    });
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') { closeCheatSheet(); closeResetModal(); }
-    });
-
-    // =========================================================================
-    // 12. INICIALIZAÇÃO
-    // =========================================================================
-    loadProgress();
-    selectXrayPack('all');
-    selectCategory('all');
-    selectRoundSize(10);
-  </script>
+  <script src="./app.js"></script>
 </body>
 </html>

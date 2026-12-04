@@ -1,0 +1,533 @@
+{
+  "xray_types": {
+    "sujeito": "Função Sintática",
+    "termo": "Função Sintática",
+    "verbo": "Predicação Verbal",
+    "virgula": "Análise da Vírgula",
+    "oracao_coord": "Classificação da Oração",
+    "oracao_sub_adv": "Classificação da Oração",
+    "oracao_sub_subst": "Classificação da Oração",
+    "oracao_sub_adj": "Classificação da Oração",
+    "classe_conj": "Classe de Palavras",
+    "classe_geral": "Classe de Palavras",
+    "funcao_se": "Função do SE",
+    "funcao_que": "Função do QUE"
+  },
+  "xray_pools": {
+    "sujeito": [
+      "Sujeito simples",
+      "Sujeito composto",
+      "Sujeito oculto (elíptico)",
+      "Sujeito indeterminado",
+      "Sujeito paciente",
+      "Sujeito oracional",
+      "Sujeito posposto",
+      "Oração sem sujeito",
+      "Núcleo do sujeito",
+      "Vocativo",
+      "Objeto direto"
+    ],
+    "termo": [
+      "Objeto direto",
+      "Objeto indireto",
+      "Objeto direto preposicionado",
+      "Objeto direto pleonástico",
+      "Complemento nominal",
+      "Adjunto adnominal",
+      "Adjunto adverbial de tempo",
+      "Adjunto adverbial de lugar",
+      "Adjunto adverbial de modo",
+      "Adjunto adverbial de causa",
+      "Adjunto adverbial de finalidade",
+      "Adjunto adverbial de instrumento",
+      "Adjunto adverbial de concessão",
+      "Predicativo do sujeito",
+      "Predicativo do objeto",
+      "Aposto explicativo",
+      "Aposto enumerativo",
+      "Aposto resumitivo",
+      "Aposto especificativo",
+      "Vocativo",
+      "Agente da passiva",
+      "Predicado completo",
+      "Predicado nominal",
+      "Predicado verbo-nominal",
+      "Sujeito simples",
+      "Núcleo do sujeito"
+    ],
+    "verbo": [
+      "Verbo transitivo direto (VTD)",
+      "Verbo transitivo indireto (VTI)",
+      "Verbo transitivo direto e indireto (VTDI)",
+      "Verbo intransitivo (VI)",
+      "Verbo de ligação (VL)",
+      "Verbo impessoal (oração sem sujeito)",
+      "Verbo com sujeito oculto (elíptico)",
+      "Verbo com sujeito indeterminado",
+      "Locução verbal (voz passiva)"
+    ],
+    "virgula": [
+      "Vírgula ERRADA: separa sujeito do verbo",
+      "Vírgula ERRADA: separa verbo do objeto direto",
+      "Vírgula ERRADA: separa verbo do objeto indireto",
+      "Vírgula ERRADA: separa nome do complemento nominal",
+      "Vírgula ERRADA: separa oração principal da substantiva",
+      "Vírgula CORRETA: isola aposto explicativo",
+      "Vírgula CORRETA: isola vocativo",
+      "Vírgula CORRETA: isola adjunto adverbial deslocado",
+      "Vírgula CORRETA: antecede conjunção adversativa",
+      "Vírgula CORRETA: isola conjunção conclusiva deslocada",
+      "Vírgula CORRETA: isola oração adverbial antecipada",
+      "Vírgula CORRETA: isola oração adjetiva explicativa",
+      "Vírgula CORRETA: marca elipse do verbo (zeugma)",
+      "Vírgula CORRETA: separa termos de enumeração",
+      "Vírgula CORRETA: isola expressão explicativa/retificativa",
+      "Vírgula CORRETA: separa orações coordenadas assindéticas",
+      "Vírgula CORRETA: separa oração com sujeitos diferentes antes de 'e'"
+    ],
+    "oracao_coord": [
+      "Oração coordenada assindética",
+      "Oração coordenada sindética aditiva",
+      "Oração coordenada sindética adversativa",
+      "Oração coordenada sindética alternativa",
+      "Oração coordenada sindética conclusiva",
+      "Oração coordenada sindética explicativa",
+      "Oração principal",
+      "Oração subordinada adverbial concessiva"
+    ],
+    "oracao_sub_adv": [
+      "Oração subordinada adverbial causal",
+      "Oração subordinada adverbial concessiva",
+      "Oração subordinada adverbial condicional",
+      "Oração subordinada adverbial conformativa",
+      "Oração subordinada adverbial consecutiva",
+      "Oração subordinada adverbial comparativa",
+      "Oração subordinada adverbial final",
+      "Oração subordinada adverbial proporcional",
+      "Oração subordinada adverbial temporal",
+      "Oração principal",
+      "Oração coordenada sindética adversativa"
+    ],
+    "oracao_sub_subst": [
+      "Oração subordinada substantiva subjetiva",
+      "Oração subordinada substantiva objetiva direta",
+      "Oração subordinada substantiva objetiva indireta",
+      "Oração subordinada substantiva completiva nominal",
+      "Oração subordinada substantiva predicativa",
+      "Oração subordinada substantiva apositiva",
+      "Oração principal",
+      "Oração subordinada adjetiva restritiva"
+    ],
+    "oracao_sub_adj": [
+      "Oração subordinada adjetiva restritiva",
+      "Oração subordinada adjetiva explicativa",
+      "Oração subordinada substantiva subjetiva",
+      "Oração subordinada substantiva objetiva direta",
+      "Oração coordenada sindética explicativa",
+      "Oração principal"
+    ],
+    "classe_conj": [
+      "Conjunção coordenativa aditiva",
+      "Conjunção coordenativa adversativa",
+      "Conjunção coordenativa alternativa",
+      "Conjunção coordenativa conclusiva",
+      "Conjunção coordenativa explicativa",
+      "Conjunção subordinativa causal",
+      "Conjunção subordinativa concessiva",
+      "Conjunção subordinativa condicional",
+      "Conjunção subordinativa conformativa",
+      "Conjunção subordinativa consecutiva",
+      "Conjunção subordinativa comparativa",
+      "Conjunção subordinativa final",
+      "Conjunção subordinativa proporcional",
+      "Conjunção subordinativa temporal",
+      "Conjunção integrante"
+    ],
+    "classe_geral": [
+      "Substantivo abstrato",
+      "Substantivo concreto",
+      "Adjetivo",
+      "Advérbio de modo",
+      "Advérbio de intensidade",
+      "Advérbio de tempo",
+      "Advérbio de negação",
+      "Pronome relativo",
+      "Pronome relativo (indica posse)",
+      "Pronome demonstrativo",
+      "Pronome oblíquo átono",
+      "Preposição essencial",
+      "Artigo definido",
+      "Locução prepositiva",
+      "Locução verbal (voz passiva)"
+    ],
+    "funcao_se": [
+      "Índice de indeterminação do sujeito (IIS)",
+      "Pronome apassivador (PA)",
+      "Conjunção subordinativa condicional",
+      "Conjunção integrante",
+      "Pronome reflexivo",
+      "Parte integrante do verbo (PIV)",
+      "Partícula expletiva (de realce)"
+    ],
+    "funcao_que": [
+      "Pronome relativo",
+      "Conjunção integrante",
+      "Conjunção coordenativa explicativa",
+      "Conjunção subordinativa consecutiva",
+      "Conjunção subordinativa causal",
+      "Conjunção subordinativa comparativa",
+      "Partícula expletiva (de realce)"
+    ]
+  },
+  "classic_pools": {
+    "class_coord": [
+      "Coordenativa aditiva",
+      "Coordenativa adversativa",
+      "Coordenativa alternativa",
+      "Coordenativa conclusiva",
+      "Coordenativa explicativa",
+      "Subordinativa causal",
+      "Subordinativa concessiva"
+    ],
+    "class_subord": [
+      "Subordinativa causal",
+      "Subordinativa concessiva",
+      "Subordinativa condicional",
+      "Subordinativa conformativa",
+      "Subordinativa consecutiva",
+      "Subordinativa comparativa",
+      "Subordinativa final",
+      "Subordinativa proporcional",
+      "Subordinativa temporal",
+      "Coordenativa adversativa",
+      "Coordenativa conclusiva"
+    ],
+    "conj_coord": [
+      "e",
+      "nem",
+      "mas",
+      "porém",
+      "todavia",
+      "contudo",
+      "entretanto",
+      "no entanto",
+      "não obstante",
+      "logo",
+      "portanto",
+      "destarte",
+      "por conseguinte",
+      "pois",
+      "porque",
+      "ou"
+    ],
+    "conj_subord": [
+      "embora",
+      "conquanto",
+      "posto que",
+      "malgrado",
+      "se bem que",
+      "visto que",
+      "porquanto",
+      "na medida em que",
+      "uma vez que",
+      "contanto que",
+      "caso",
+      "salvo se",
+      "consoante",
+      "segundo",
+      "a fim de que",
+      "para que",
+      "à medida que",
+      "mal",
+      "assim que",
+      "de modo que"
+    ],
+    "pron_rel": [
+      "que",
+      "o qual",
+      "a qual",
+      "os quais",
+      "as quais",
+      "cujo",
+      "cuja",
+      "onde",
+      "aonde",
+      "em que",
+      "quem",
+      "donde"
+    ],
+    "pron_obl": [
+      "o",
+      "a",
+      "os",
+      "as",
+      "lo",
+      "la",
+      "los",
+      "las",
+      "no",
+      "na",
+      "nos",
+      "nas",
+      "lhe",
+      "lhes",
+      "se",
+      "me",
+      "te",
+      "consigo"
+    ],
+    "pron_dem": [
+      "este",
+      "esta",
+      "isto",
+      "esse",
+      "essa",
+      "isso",
+      "aquele",
+      "aquela",
+      "aquilo"
+    ],
+    "crase_opts": [
+      "à",
+      "a",
+      "às",
+      "as",
+      "há"
+    ],
+    "regencia_prep": [
+      "a",
+      "à",
+      "de",
+      "da",
+      "em",
+      "na",
+      "com",
+      "para",
+      "pelo",
+      "sobre"
+    ],
+    "class_sintaxe": [
+      "Verbo transitivo direto (VTD)",
+      "Verbo transitivo indireto (VTI)",
+      "Verbo transitivo direto e indireto (VTDI)",
+      "Crase obrigatória",
+      "Crase proibida",
+      "Crase facultativa",
+      "Concordância no singular (obrigatória)",
+      "Concordância no plural (obrigatória)",
+      "Vírgula obrigatória",
+      "Vírgula proibida"
+    ]
+  },
+  "cheat_cards": [
+    {
+      "title": "🔬 Termos da Oração (Sujeito, Predicado e Complementos)",
+      "color": "indigo",
+      "body": "• <strong>Sujeito:</strong> quem pratica/sofre a ação (pergunte 'quem/o quê?' ao verbo). Pode ser simples, composto, oculto (elíptico), indeterminado (3ª p. plural sem referente ou VTI/VI/VL + se), paciente ou inexistente (haver=existir, fazer tempo, fenômenos da natureza).<br>• <strong>Predicado na ordem invertida:</strong> ache o sujeito e retire-o; todo o resto (incluindo o verbo) é o predicado.<br>• <strong>Verbo de Ligação + Predicativo:</strong> liga o sujeito a um estado/característica (ex.: <em>estavam calmos</em>).<br>• <strong>Agente da Passiva:</strong> na voz passiva, indica quem praticou a ação (ex.: <em>foi escrito pela historiadora</em>)."
+    },
+    {
+      "title": "🍴 Teste do ISSO — Complemento Nominal (CN) vs. Objeto Indireto (OI)",
+      "color": "amber",
+      "body": "• Troque o substantivo por <strong>ISSO</strong>.<br>• <strong>Objeto Indireto:</strong> o termo com preposição continua fazendo sentido com o verbo → <em>Entregou ISSO aos vencedores</em> (OI).<br>• <strong>Complemento Nominal:</strong> completa um <strong>nome</strong> (substantivo abstrato, adjetivo ou advérbio) com sentido passivo → <em>Têm certeza da falha</em> (CN); <em>nocivo à saúde</em> (CN de adjetivo); <em>favoravelmente à mudança</em> (CN de advérbio).<br>• <strong>CN vs. Adjunto Adnominal (com 'de'):</strong> agente/posse = Adjunto Adnominal (<em>invenção do cientista</em>); alvo/paciente = CN (<em>invenção da vacina</em>)."
+    },
+    {
+      "title": "🚨 Regras de Ouro da Vírgula (Pontuação)",
+      "color": "rose",
+      "body": "• <strong>PROIBIDO:</strong> separar <strong>sujeito do verbo</strong>, <strong>verbo do complemento (OD/OI)</strong>, <strong>nome do complemento nominal</strong> ou <strong>oração principal da subordinada substantiva</strong> (salvo apositiva).<br>• <strong>OBRIGATÓRIO:</strong> isolar <strong>aposto explicativo</strong>, <strong>vocativo</strong>, <strong>adjunto adverbial longo deslocado</strong>, <strong>conjunções adversativas/conclusivas</strong>, <strong>oração adverbial antecipada</strong>, <strong>oração adjetiva explicativa</strong> e marcar <strong>zeugma</strong> (elipse do verbo)."
+    },
+    {
+      "title": "🔗 Conjunções Coordenativas (3A + CE)",
+      "color": "emerald",
+      "body": "• <strong>Aditivas:</strong> e, nem, não só... mas também, bem como.<br>• <strong>Adversativas:</strong> mas, porém, todavia, contudo, entretanto, no entanto, não obstante, e (= mas).<br>• <strong>Alternativas:</strong> ou, ora... ora, quer... quer, já... já, seja... seja.<br>• <strong>Conclusivas:</strong> logo, portanto, por conseguinte, destarte, dessarte, assim, pois (após o verbo, entre vírgulas).<br>• <strong>Explicativas:</strong> porque, que, porquanto, pois (antes do verbo, comum após imperativo)."
+    },
+    {
+      "title": "🧭 Subordinativas Adverbiais (6C + FPT) & Pares Traiçoeiros",
+      "color": "indigo",
+      "body": "• <strong>Causal:</strong> porque, visto que, já que, uma vez que, porquanto, <strong>na medida em que</strong>, como (início).<br>• <strong>Concessiva:</strong> embora, <strong>conquanto</strong>, <strong>posto que</strong>, malgrado, se bem que, ainda que, mesmo que.<br>• <strong>Condicional:</strong> se, caso, <strong>contanto que</strong>, desde que, salvo se, a menos que.<br>• <strong>Conformativa:</strong> conforme, segundo, <strong>consoante</strong>, como (= conforme).<br>• <strong>Consecutiva:</strong> tão/tanto/tal/tamanho... que, de modo/sorte que.<br>• <strong>Comparativa:</strong> como, mais/menos... (do) que.<br>• <strong>Final:</strong> para que, <strong>a fim de que</strong>.<br>• <strong>Proporcional:</strong> <strong>à medida que</strong>, à proporção que, quanto mais... mais.<br>• <strong>Temporal:</strong> quando, enquanto, assim que, logo que, <strong>mal</strong> (= assim que)."
+    },
+    {
+      "title": "👤 Pronomes (Relativos, O/A vs. Lhe, Colocação e Demonstrativos)",
+      "color": "amber",
+      "body": "• <strong>Relativos:</strong> <em>que / o qual</em> (retomam nome); <em>cujo</em> (posse, concorda com o seguinte e <strong>NUNCA</strong> aceita artigo depois); <em>onde</em> (lugar fixo) vs. <em>aonde</em> (movimento com 'a') vs. <em>em que</em> (tempo/ideia).<br>• <strong>O/A vs. Lhe:</strong> <em>o/a/os/as</em> (-lo/-la, -no/-na) = Objeto Direto; <em>lhe/lhes</em> = Objeto Indireto (= a ele/ela).<br>• <strong>Próclise obrigatória:</strong> palavras negativas, advérbios sem vírgula, pronomes relativos/indefinidos/interrogativos e conjunções subordinativas.<br>• <strong>Demonstrativos:</strong> <em>Este</em> = presente / perto de quem fala / anuncia (catáfora); <em>Esse</em> = retoma o já dito (anáfora); <em>Aquele</em> = distante / 1º citado."
+    },
+    {
+      "title": "🎯 Funções do SE e do QUE (Campeãs de Prova)",
+      "color": "emerald",
+      "body": "• <strong>SE — Pronome Apassivador (PA):</strong> com VTD/VTDI + sujeito paciente (verbo concorda com o sujeito: <em>Alugam-se casas</em> = Casas são alugadas).<br>• <strong>SE — Índice de Indeterminação (IIS):</strong> com VTI, VI ou VL (verbo sempre na 3ª p. singular: <em>Precisa-se de técnicos</em>).<br>• <strong>QUE — Pronome Relativo:</strong> retoma antecedente (= o qual) e inicia oração adjetiva.<br>• <strong>QUE — Conjunção Integrante:</strong> a oração inteira pode ser trocada por <strong>ISSO</strong> (inicia oração substantiva)."
+    },
+    {
+      "title": "⚖️ Regência Verbal & Crase (Atalhos de Concurso)",
+      "color": "rose",
+      "body": "• <strong>Assistir:</strong> ver/presenciar = VTI (<em>assistir ao filme</em>); ajudar = VTD (<em>assistir o paciente</em>).<br>• <strong>Visar:</strong> almejar = VTI (<em>visar ao cargo</em>); dar visto/mirar = VTD.<br>• <strong>Preferir:</strong> prefere-se X <strong>a</strong> Y (nunca 'do que' nem 'mais').<br>• <strong>Implicar (acarretar):</strong> VTD — sem 'em' (<em>implica custos</em>).<br>• <strong>Crase proibida:</strong> antes de masculino, verbo, pronome pessoal/indefinido, palavras repetidas e 'a' singular + plural (<em>a pessoas</em>)."
+    }
+  ],
+  "gap_groups": {
+    "aditiva": [
+      "e",
+      "nem",
+      "bem como"
+    ],
+    "adversativa": [
+      "mas",
+      "porém",
+      "todavia",
+      "contudo",
+      "entretanto",
+      "no entanto",
+      "não obstante"
+    ],
+    "alternativa": [
+      "ou"
+    ],
+    "conclusiva": [
+      "logo",
+      "portanto",
+      "destarte",
+      "por conseguinte"
+    ],
+    "explicativa": [
+      "pois",
+      "porque",
+      "porquanto"
+    ],
+    "concessiva": [
+      "embora",
+      "conquanto",
+      "posto que",
+      "malgrado",
+      "se bem que",
+      "ainda que"
+    ],
+    "causal": [
+      "visto que",
+      "já que",
+      "uma vez que",
+      "na medida em que",
+      "porquanto"
+    ],
+    "condicional": [
+      "caso",
+      "contanto que",
+      "salvo se",
+      "a menos que",
+      "desde que"
+    ],
+    "conformativa": [
+      "consoante",
+      "segundo",
+      "conforme"
+    ],
+    "final": [
+      "a fim de que",
+      "para que"
+    ],
+    "proporcional": [
+      "à medida que",
+      "à proporção que"
+    ],
+    "temporal": [
+      "mal",
+      "assim que",
+      "logo que",
+      "enquanto"
+    ],
+    "consecutiva": [
+      "de modo que",
+      "de sorte que"
+    ]
+  },
+  "gap_conflicts": {
+    "aditiva": [
+      "aditiva"
+    ],
+    "adversativa": [
+      "adversativa",
+      "concessiva"
+    ],
+    "alternativa": [
+      "alternativa"
+    ],
+    "conclusiva": [
+      "conclusiva",
+      "consecutiva"
+    ],
+    "explicativa": [
+      "explicativa",
+      "causal"
+    ],
+    "concessiva": [
+      "concessiva",
+      "adversativa"
+    ],
+    "causal": [
+      "causal",
+      "explicativa"
+    ],
+    "condicional": [
+      "condicional"
+    ],
+    "conformativa": [
+      "conformativa"
+    ],
+    "final": [
+      "final"
+    ],
+    "proporcional": [
+      "proporcional"
+    ],
+    "temporal": [
+      "temporal"
+    ],
+    "consecutiva": [
+      "consecutiva",
+      "conclusiva"
+    ]
+  },
+  "levels": [
+    {
+      "num": 1,
+      "name": "Radar de Termos",
+      "badge": "Nível 1 • Fundamentos",
+      "mechanic": "radar",
+      "mechanicLabel": "🎯 Toque direto no termo",
+      "color": "emerald",
+      "desc": "Identifique termos sintáticos separadamente: leia a missão e clique direto no trecho certo da frase."
+    },
+    {
+      "num": 2,
+      "name": "Raio-X da Frase Inteira",
+      "badge": "Nível 2 • Ordem Direta",
+      "mechanic": "xray",
+      "mechanicLabel": "🔬 Dissecação completa",
+      "color": "sky",
+      "desc": "Analise todas as peças de frases na ordem direta — sujeito, predicação verbal, objetos, CN, predicativo e voz passiva."
+    },
+    {
+      "num": 3,
+      "name": "Mestre da Inversão",
+      "badge": "Nível 3 • Ordem Invertida",
+      "mechanic": "xray",
+      "mechanicLabel": "🔄 Raio-X + Ordem Direta",
+      "color": "amber",
+      "desc": "Sujeito posposto, adjuntos deslocados e objetos antecipados — com desdobramento visual para a ordem direta."
+    },
+    {
+      "num": 4,
+      "name": "Período Composto",
+      "badge": "Nível 4 • 2+ Orações",
+      "mechanic": "xray",
+      "mechanicLabel": "🧩 Orações & Conectivos",
+      "color": "violet",
+      "desc": "Domine orações coordenadas, subordinadas adverbiais, substantivas, adjetivas e conjunções camaleoas."
+    },
+    {
+      "num": 5,
+      "name": "Auditoria de Banca",
+      "badge": "Nível 5 • Pegadinhas Misturadas",
+      "mechanic": "mixed",
+      "mechanicLabel": "🕵️ Caça ao Erro + Raio-X Hardcore",
+      "color": "rose",
+      "desc": "Sintaxe, morfologia (SE/QUE), regência, crase e pontuação misturadas — ache o único erro ou valide a frase!"
+    }
+  ]
+}

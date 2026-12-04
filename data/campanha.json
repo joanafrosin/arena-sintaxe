@@ -1,0 +1,3922 @@
+[
+  {
+    "id": "c1_01",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Sujeito Simples",
+    "mission": "Sujeito simples",
+    "tokens": [
+      {
+        "text": "Os novos analistas",
+        "ok": true
+      },
+      {
+        "text": "revisaram"
+      },
+      {
+        "text": "o relatório anual"
+      },
+      {
+        "text": "rapidamente."
+      }
+    ],
+    "hint": "Pergunte 'Quem?' antes do verbo.",
+    "exp": "Pergunte ao verbo: 'Quem revisou?' → 'Os novos analistas' (um núcleo: analistas)."
+  },
+  {
+    "id": "c1_02",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Núcleo do Sujeito",
+    "mission": "Núcleo do sujeito",
+    "tokens": [
+      {
+        "text": "As"
+      },
+      {
+        "text": "primeiras"
+      },
+      {
+        "text": "pesquisas",
+        "ok": true
+      },
+      {
+        "text": "ambientais"
+      },
+      {
+        "text": "comprovaram"
+      },
+      {
+        "text": "a hipótese."
+      }
+    ],
+    "hint": "Qual é o substantivo principal que manda no verbo?",
+    "exp": "O núcleo é o substantivo principal dentro do sujeito ('pesquisas'); 'as', 'primeiras' e 'ambientais' são adjuntos adnominais."
+  },
+  {
+    "id": "c1_03",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Objeto Direto",
+    "mission": "Objeto direto",
+    "tokens": [
+      {
+        "text": "A comissão"
+      },
+      {
+        "text": "publicou"
+      },
+      {
+        "text": "o gabarito preliminar",
+        "ok": true
+      },
+      {
+        "text": "no portal"
+      },
+      {
+        "text": "ontem."
+      }
+    ],
+    "hint": "Responda: publicou O QUÊ?",
+    "exp": "Quem publica, publica ALGO (sem preposição obrigatória) → 'o gabarito preliminar'."
+  },
+  {
+    "id": "c1_04",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Objeto Indireto",
+    "mission": "Objeto indireto",
+    "tokens": [
+      {
+        "text": "O diretor"
+      },
+      {
+        "text": "entregou"
+      },
+      {
+        "text": "as medalhas"
+      },
+      {
+        "text": "aos vencedores",
+        "ok": true
+      },
+      {
+        "text": "no auditório."
+      }
+    ],
+    "hint": "Quem entrega, entrega algo A QUEM?",
+    "exp": "Teste do ISSO: 'entregou ISSO aos vencedores' faz sentido → liga-se ao verbo com preposição 'a'."
+  },
+  {
+    "id": "c1_05",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Complemento Nominal (Substantivo)",
+    "mission": "Complemento nominal",
+    "tokens": [
+      {
+        "text": "Os técnicos"
+      },
+      {
+        "text": "têm"
+      },
+      {
+        "text": "certeza"
+      },
+      {
+        "text": "da falha no sistema",
+        "ok": true
+      },
+      {
+        "text": "desde ontem."
+      }
+    ],
+    "hint": "Qual trecho completa um NOME, e não o verbo?",
+    "exp": "Teste do ISSO: 'têm ISSO da falha' quebra! Completa o substantivo abstrato 'certeza'."
+  },
+  {
+    "id": "c1_06",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Complemento Nominal (Adjetivo)",
+    "mission": "Complemento nominal",
+    "tokens": [
+      {
+        "text": "O novo horário"
+      },
+      {
+        "text": "é"
+      },
+      {
+        "text": "favorável"
+      },
+      {
+        "text": "aos estudantes",
+        "ok": true
+      },
+      {
+        "text": "do turno noturno."
+      }
+    ],
+    "hint": "Qual termo completa o sentido de 'favorável'?",
+    "exp": "Verbo de ligação ('é') nunca pede objeto indireto! 'Aos estudantes' completa o adjetivo 'favorável'."
+  },
+  {
+    "id": "c1_07",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Verbo de Ligação",
+    "mission": "Verbo de ligação",
+    "tokens": [
+      {
+        "text": "Os candidatos"
+      },
+      {
+        "text": "permaneceram",
+        "ok": true
+      },
+      {
+        "text": "tranquilos"
+      },
+      {
+        "text": "durante a leitura"
+      },
+      {
+        "text": "da redação."
+      }
+    ],
+    "hint": "Procure o verbo que apenas conecta o sujeito a um estado.",
+    "exp": "'Permaneceram' não indica ação; liga o sujeito 'Os candidatos' ao estado 'tranquilos'."
+  },
+  {
+    "id": "c1_08",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Predicativo do Sujeito",
+    "mission": "Predicativo do sujeito",
+    "tokens": [
+      {
+        "text": "O parecer técnico"
+      },
+      {
+        "text": "parecia"
+      },
+      {
+        "text": "muito consistente",
+        "ok": true
+      },
+      {
+        "text": "para a diretoria."
+      }
+    ],
+    "hint": "Qual característica é atribuída ao sujeito?",
+    "exp": "'Muito consistente' atribui qualidade ao sujeito 'O parecer técnico' via verbo de ligação."
+  },
+  {
+    "id": "c1_09",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Adjunto Adverbial de Tempo",
+    "mission": "Adjunto adverbial de tempo",
+    "tokens": [
+      {
+        "text": "A banca"
+      },
+      {
+        "text": "divulgou"
+      },
+      {
+        "text": "a lista final"
+      },
+      {
+        "text": "na madrugada de sexta.",
+        "ok": true
+      }
+    ],
+    "hint": "Pergunte 'Quando?' ao verbo.",
+    "exp": "Indica a circunstância temporal ('quando?') ligada ao verbo 'divulgou'."
+  },
+  {
+    "id": "c1_10",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Adjunto Adverbial de Lugar",
+    "mission": "Adjunto adverbial de lugar",
+    "tokens": [
+      {
+        "text": "Os fiscais"
+      },
+      {
+        "text": "conferiram"
+      },
+      {
+        "text": "os lacres"
+      },
+      {
+        "text": "na sala de coordenação.",
+        "ok": true
+      }
+    ],
+    "hint": "Pergunte 'Onde?' ao verbo.",
+    "exp": "Indica a circunstância espacial ('onde?') em que a ação ocorreu."
+  },
+  {
+    "id": "c1_11",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Adjunto Adverbial de Modo",
+    "mission": "Adjunto adverbial de modo",
+    "tokens": [
+      {
+        "text": "A pesquisadora"
+      },
+      {
+        "text": "apresentou"
+      },
+      {
+        "text": "os resultados"
+      },
+      {
+        "text": "com muita clareza.",
+        "ok": true
+      }
+    ],
+    "hint": "Pergunte 'Como?' ao verbo.",
+    "exp": "Locução adverbial que indica o modo ('como?') como os resultados foram apresentados."
+  },
+  {
+    "id": "c1_12",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Adjunto Adverbial de Instrumento",
+    "mission": "Adjunto adverbial de instrumento",
+    "tokens": [
+      {
+        "text": "O perito"
+      },
+      {
+        "text": "examinou"
+      },
+      {
+        "text": "as amostras minerais"
+      },
+      {
+        "text": "com o microscópio.",
+        "ok": true
+      }
+    ],
+    "hint": "Com que ferramenta a ação foi feita?",
+    "exp": "Indica o instrumento/meio físico utilizado para realizar a ação."
+  },
+  {
+    "id": "c1_13",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Adjunto Adverbial de Finalidade",
+    "mission": "Adjunto adverbial de finalidade",
+    "tokens": [
+      {
+        "text": "O setor"
+      },
+      {
+        "text": "contratou"
+      },
+      {
+        "text": "dois tradutores"
+      },
+      {
+        "text": "para o congresso internacional.",
+        "ok": true
+      }
+    ],
+    "hint": "Com qual objetivo eles foram contratados?",
+    "exp": "Indica o objetivo/finalidade da contratação."
+  },
+  {
+    "id": "c1_14",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Aposto Explicativo",
+    "mission": "Aposto explicativo",
+    "tokens": [
+      {
+        "text": "Beatriz,"
+      },
+      {
+        "text": "a nova supervisora do setor,",
+        "ok": true
+      },
+      {
+        "text": "conferiu"
+      },
+      {
+        "text": "todo o cronograma."
+      }
+    ],
+    "hint": "Qual trecho explica quem é o sujeito?",
+    "exp": "Esclarece quem é Beatriz (aceita o teste 'que é a nova supervisora do setor') e vem entre vírgulas."
+  },
+  {
+    "id": "c1_15",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Vocativo",
+    "mission": "Vocativo",
+    "tokens": [
+      {
+        "text": "Candidatos,",
+        "ok": true
+      },
+      {
+        "text": "revisem"
+      },
+      {
+        "text": "o cartão de respostas"
+      },
+      {
+        "text": "com calma."
+      }
+    ],
+    "hint": "Qual termo chama/interpela com quem se fala?",
+    "exp": "Chamamento direto ao interlocutor ('Ó candidatos!'), sempre isolado por vírgula."
+  },
+  {
+    "id": "c1_16",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Agente da Passiva",
+    "mission": "Agente da passiva",
+    "tokens": [
+      {
+        "text": "O contrato"
+      },
+      {
+        "text": "foi assinado"
+      },
+      {
+        "text": "pela diretora financeira",
+        "ok": true
+      },
+      {
+        "text": "na sede."
+      }
+    ],
+    "hint": "Quem efetivamente praticou a ação de assinar?",
+    "exp": "Na voz passiva, indica quem praticou a ação ('A diretora financeira assinou o contrato')."
+  },
+  {
+    "id": "c1_17",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Sujeito Paciente",
+    "mission": "Sujeito paciente",
+    "tokens": [
+      {
+        "text": "Os novos editais",
+        "ok": true
+      },
+      {
+        "text": "foram publicados"
+      },
+      {
+        "text": "pelo ministério"
+      },
+      {
+        "text": "nesta manhã."
+      }
+    ],
+    "hint": "Qual termo SOFRE a ação do verbo?",
+    "exp": "Na voz passiva, 'Os novos editais' sofre a ação de ser publicado."
+  },
+  {
+    "id": "c1_18",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Predicativo do Objeto",
+    "mission": "Predicativo do objeto",
+    "tokens": [
+      {
+        "text": "A banca"
+      },
+      {
+        "text": "considerou"
+      },
+      {
+        "text": "a questão"
+      },
+      {
+        "text": "ambígua.",
+        "ok": true
+      }
+    ],
+    "hint": "Qual qualidade foi atribuída ao objeto 'a questão'?",
+    "exp": "'Ambígua' atribui uma característica ao objeto direto 'a questão' (predicado verbo-nominal)."
+  },
+  {
+    "id": "c1_19",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Adjunto Adnominal (Agente)",
+    "mission": "Adjunto adnominal",
+    "tokens": [
+      {
+        "text": "A crítica"
+      },
+      {
+        "text": "dos jornalistas",
+        "ok": true
+      },
+      {
+        "text": "ao orçamento"
+      },
+      {
+        "text": "repercutiu"
+      },
+      {
+        "text": "na imprensa."
+      }
+    ],
+    "hint": "Quem PRATICOU a crítica?",
+    "exp": "Os jornalistas PRATICARAM a crítica (valor agente = Adjunto Adnominal; 'ao orçamento' é o alvo = CN)."
+  },
+  {
+    "id": "c1_20",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Sujeito Composto",
+    "mission": "Sujeito composto",
+    "tokens": [
+      {
+        "text": "O caderno e a caneta",
+        "ok": true
+      },
+      {
+        "text": "sumiram"
+      },
+      {
+        "text": "da gaveta"
+      },
+      {
+        "text": "ontem."
+      }
+    ],
+    "hint": "Qual bloco tem dois núcleos praticando a ação?",
+    "exp": "Dois núcleos ('caderno' e 'caneta') ligados ao verbo 'sumiram'."
+  },
+  {
+    "id": "c1_21",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Verbo Impessoal (Sem Sujeito)",
+    "mission": "Verbo impessoal (oração sem sujeito)",
+    "tokens": [
+      {
+        "text": "Ainda"
+      },
+      {
+        "text": "há",
+        "ok": true
+      },
+      {
+        "text": "muitas vagas"
+      },
+      {
+        "text": "no programa de bolsas."
+      }
+    ],
+    "hint": "Qual verbo torna a oração sem sujeito?",
+    "exp": "'Haver' no sentido de 'existir' é impessoal (oração sem sujeito, sempre no singular)."
+  },
+  {
+    "id": "c1_22",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Objeto Direto com HAVER",
+    "mission": "Objeto direto",
+    "tokens": [
+      {
+        "text": "Houve"
+      },
+      {
+        "text": "protestos pacíficos",
+        "ok": true
+      },
+      {
+        "text": "na praça central"
+      },
+      {
+        "text": "ontem à tarde."
+      }
+    ],
+    "hint": "Com 'haver' (= existir), o que vem depois completa o verbo sem ser sujeito.",
+    "exp": "Pegadinha clássica: com 'haver' = existir, 'protestos pacíficos' NÃO é sujeito — é Objeto Direto!"
+  },
+  {
+    "id": "c1_23",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Aposto Especificativo",
+    "mission": "Aposto especificativo",
+    "tokens": [
+      {
+        "text": "O rio"
+      },
+      {
+        "text": "Amazonas",
+        "ok": true
+      },
+      {
+        "text": "atravessa"
+      },
+      {
+        "text": "grande parte do Norte."
+      }
+    ],
+    "hint": "Qual nome próprio especifica o substantivo 'rio'?",
+    "exp": "Individualiza o substantivo comum 'rio' sem usar vírgula."
+  },
+  {
+    "id": "c1_24",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Aposto Resumitivo",
+    "mission": "Aposto resumitivo",
+    "tokens": [
+      {
+        "text": "Canetas, cadernos, apostilas,"
+      },
+      {
+        "text": "tudo",
+        "ok": true
+      },
+      {
+        "text": "ficou"
+      },
+      {
+        "text": "sobre a escrivaninha."
+      }
+    ],
+    "hint": "Qual palavra resume toda a lista anterior?",
+    "exp": "O pronome indefinido 'tudo' resume a enumeração anterior."
+  },
+  {
+    "id": "c1_25",
+    "level": 1,
+    "mechanic": "radar",
+    "title": "Objeto Indireto com VTI",
+    "mission": "Objeto indireto",
+    "tokens": [
+      {
+        "text": "O laboratório"
+      },
+      {
+        "text": "necessita"
+      },
+      {
+        "text": "de novos reagentes",
+        "ok": true
+      },
+      {
+        "text": "para a pesquisa."
+      }
+    ],
+    "hint": "Qual termo completa o verbo com preposição obrigatória?",
+    "exp": "Quem necessita, necessita DE algo → 'de novos reagentes' completa o VTI 'necessita'."
+  },
+  {
+    "id": "c2_01",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Ordem Direta Padrão (VTD + Advérbio)",
+    "tokens": [
+      {
+        "text": "Os novos analistas",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Quem revisou o relatório? 'Os novos analistas'."
+      },
+      {
+        "text": "revisaram",
+        "cat": "verbo",
+        "ans": "Verbo transitivo direto (VTD)",
+        "tag": "VTD",
+        "exp": "Quem revisa, revisa algo sem preposição obrigatória."
+      },
+      {
+        "text": "o relatório anual",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Completa o VTD 'revisaram' sem preposição."
+      },
+      {
+        "text": "rapidamente.",
+        "cat": "classe_geral",
+        "ans": "Advérbio de modo",
+        "tag": "Adv. Modo",
+        "exp": "Modifica o verbo indicando o modo."
+      }
+    ]
+  },
+  {
+    "id": "c2_02",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Teste do ISSO: CN de Substantivo Abstrato",
+    "tokens": [
+      {
+        "text": "Os técnicos",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Quem tem certeza? 'Os técnicos'."
+      },
+      "têm",
+      {
+        "text": "certeza",
+        "cat": "classe_geral",
+        "ans": "Substantivo abstrato",
+        "tag": "Subst. Abstrato",
+        "exp": "Substantivo abstrato que rege complemento com 'de'."
+      },
+      {
+        "text": "da falha no sistema",
+        "cat": "termo",
+        "ans": "Complemento nominal",
+        "tag": "CN",
+        "exp": "Teste do ISSO: 'têm ISSO da falha' quebra! Completa o nome 'certeza'."
+      },
+      {
+        "text": "desde ontem.",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de tempo",
+        "tag": "Adj. Adv. Tempo",
+        "exp": "Circunstância temporal."
+      }
+    ]
+  },
+  {
+    "id": "c2_03",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Verbo Bitransitivo (Garfo: OD + OI)",
+    "tokens": [
+      {
+        "text": "O diretor",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito simples."
+      },
+      {
+        "text": "entregou",
+        "cat": "verbo",
+        "ans": "Verbo transitivo direto e indireto (VTDI)",
+        "tag": "VTDI",
+        "exp": "Quem entrega, entrega ALGO (OD) A ALGUÉM (OI)."
+      },
+      {
+        "text": "a medalha",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Responde a 'entregou o quê?' sem preposição."
+      },
+      {
+        "text": "aos vencedores.",
+        "cat": "termo",
+        "ans": "Objeto indireto",
+        "tag": "OI",
+        "exp": "Teste do ISSO: 'entregou ISSO aos vencedores' funciona → OI."
+      }
+    ]
+  },
+  {
+    "id": "c2_04",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Aposto Explicativo entre Vírgulas",
+    "tokens": [
+      {
+        "text": "Beatriz",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Quem conferiu o horário? 'Beatriz'."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola aposto explicativo",
+        "tag": "Vírgula ✅ Aposto",
+        "exp": "O aposto explicativo intercalado exige vírgulas.",
+        "comma": true
+      },
+      {
+        "text": "a nova supervisora do setor",
+        "cat": "termo",
+        "ans": "Aposto explicativo",
+        "tag": "Aposto",
+        "exp": "Esclarece quem é Beatriz."
+      },
+      ", conferiu",
+      {
+        "text": "o horário.",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Completa o VTD 'conferiu'."
+      }
+    ]
+  },
+  {
+    "id": "c2_05",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Verbo de Ligação + CN de Adjetivo",
+    "tokens": [
+      {
+        "text": "O novo horário",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito simples."
+      },
+      {
+        "text": "é",
+        "cat": "verbo",
+        "ans": "Verbo de ligação (VL)",
+        "tag": "VL",
+        "exp": "Conecta o sujeito ao predicativo 'favorável'."
+      },
+      {
+        "text": "favorável",
+        "cat": "termo",
+        "ans": "Predicativo do sujeito",
+        "tag": "Pred. Suj.",
+        "exp": "Atribui qualidade ao sujeito."
+      },
+      {
+        "text": "aos estudantes.",
+        "cat": "termo",
+        "ans": "Complemento nominal",
+        "tag": "CN",
+        "exp": "Completa o adjetivo 'favorável' (VL nunca pede OI!)."
+      }
+    ]
+  },
+  {
+    "id": "c2_06",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Voz Passiva Analítica & Agente da Passiva",
+    "tokens": [
+      {
+        "text": "O contrato",
+        "cat": "sujeito",
+        "ans": "Sujeito paciente",
+        "tag": "Suj. Paciente",
+        "exp": "Sofre a ação de ser assinado."
+      },
+      {
+        "text": "foi assinado",
+        "cat": "verbo",
+        "ans": "Locução verbal (voz passiva)",
+        "tag": "Loc. Verbal",
+        "exp": "Auxiliar 'ser' + particípio ('assinado')."
+      },
+      {
+        "text": "pela diretora financeira",
+        "cat": "termo",
+        "ans": "Agente da passiva",
+        "tag": "Ag. Passiva",
+        "exp": "Praticou a ação na voz passiva."
+      },
+      {
+        "text": "na sede.",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de lugar",
+        "tag": "Adj. Adv. Lugar",
+        "exp": "Circunstância de lugar."
+      }
+    ]
+  },
+  {
+    "id": "c2_07",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Sujeito Composto & Núcleos",
+    "tokens": [
+      {
+        "text": "O",
+        "cat": "termo",
+        "ans": "Adjunto adnominal",
+        "tag": "Adj. Adnom.",
+        "exp": "Artigo definido que determina o núcleo 'caderno'."
+      },
+      {
+        "text": "caderno",
+        "cat": "sujeito",
+        "ans": "Núcleo do sujeito",
+        "tag": "Núcleo 1",
+        "exp": "Primeiro núcleo do sujeito composto."
+      },
+      "azul e a",
+      {
+        "text": "caneta",
+        "cat": "sujeito",
+        "ans": "Núcleo do sujeito",
+        "tag": "Núcleo 2",
+        "exp": "Segundo núcleo do sujeito composto."
+      },
+      "preta sumiram",
+      {
+        "text": "da gaveta.",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de lugar",
+        "tag": "Adj. Adv. Lugar",
+        "exp": "Indica lugar com verbo intransitivo."
+      }
+    ]
+  },
+  {
+    "id": "c2_08",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "CN vs. Adjunto Adnominal (Alvo vs. Agente)",
+    "tokens": [
+      "A crítica",
+      {
+        "text": "dos jornalistas",
+        "cat": "termo",
+        "ans": "Adjunto adnominal",
+        "tag": "Adj. Adnom.",
+        "exp": "Valor agente: os jornalistas praticaram a crítica."
+      },
+      {
+        "text": "ao projeto",
+        "cat": "termo",
+        "ans": "Complemento nominal",
+        "tag": "CN",
+        "exp": "Valor paciente/alvo: o projeto sofreu a crítica."
+      },
+      {
+        "text": "repercutiu",
+        "cat": "verbo",
+        "ans": "Verbo intransitivo (VI)",
+        "tag": "VI",
+        "exp": "Tem sentido completo no contexto."
+      },
+      {
+        "text": "na imprensa.",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de lugar",
+        "tag": "Adj. Adv. Lugar",
+        "exp": "Circunstância de lugar."
+      }
+    ]
+  },
+  {
+    "id": "c2_09",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Predicativo do Objeto (Verbo-Nominal)",
+    "tokens": [
+      {
+        "text": "A banca",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito da oração."
+      },
+      {
+        "text": "considerou",
+        "cat": "verbo",
+        "ans": "Verbo transitivo direto (VTD)",
+        "tag": "VTD",
+        "exp": "Verbo transobjetivo."
+      },
+      {
+        "text": "a questão",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Completa o VTD 'considerou'."
+      },
+      {
+        "text": "ambígua.",
+        "cat": "termo",
+        "ans": "Predicativo do objeto",
+        "tag": "Pred. Objeto",
+        "exp": "Qualidade atribuída ao objeto direto 'a questão'."
+      }
+    ]
+  },
+  {
+    "id": "c2_10",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Predicado Nominal Completo",
+    "tokens": [
+      {
+        "text": "O parecer jurídico",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito simples."
+      },
+      {
+        "text": "permaneceu coerente.",
+        "cat": "termo",
+        "ans": "Predicado nominal",
+        "tag": "Pred. Nominal",
+        "exp": "Verbo de ligação ('permaneceu') + predicativo do sujeito ('coerente')."
+      }
+    ]
+  },
+  {
+    "id": "c2_11",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Predicado Verbo-Nominal (Ação + Estado)",
+    "tokens": [
+      {
+        "text": "Os fiscais",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito simples."
+      },
+      {
+        "text": "chegaram exaustos.",
+        "cat": "termo",
+        "ans": "Predicado verbo-nominal",
+        "tag": "Pred. Verbo-Nom.",
+        "exp": "Dois núcleos: ação ('chegaram') + estado ('exaustos')."
+      }
+    ]
+  },
+  {
+    "id": "c2_12",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Verbo Intransitivo com Adjunto de Lugar",
+    "tokens": [
+      {
+        "text": "Os turistas",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito simples."
+      },
+      {
+        "text": "chegaram",
+        "cat": "verbo",
+        "ans": "Verbo intransitivo (VI)",
+        "tag": "VI",
+        "exp": "'Chegar a' é VI; o destino é adjunto adverbial de lugar, não OI!"
+      },
+      {
+        "text": "ao aeroporto",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de lugar",
+        "tag": "Adj. Adv. Lugar",
+        "exp": "Destino ligado a verbo intransitivo."
+      },
+      {
+        "text": "antes do amanhecer.",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de tempo",
+        "tag": "Adj. Adv. Tempo",
+        "exp": "Circunstância temporal."
+      }
+    ]
+  },
+  {
+    "id": "c2_13",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "CN de Substantivo Abstrato (Respeito)",
+    "tokens": [
+      "O respeito",
+      {
+        "text": "às leis ambientais",
+        "cat": "termo",
+        "ans": "Complemento nominal",
+        "tag": "CN",
+        "exp": "As leis sofrem o respeito (valor paciente do substantivo abstrato)."
+      },
+      {
+        "text": "garante",
+        "cat": "verbo",
+        "ans": "Verbo transitivo direto (VTD)",
+        "tag": "VTD",
+        "exp": "Quem garante, garante ALGO."
+      },
+      {
+        "text": "a sustentabilidade.",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Completa o VTD 'garante'."
+      }
+    ]
+  },
+  {
+    "id": "c2_14",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "CN vs. Adjunto Adnominal (Construção)",
+    "tokens": [
+      "A construção",
+      {
+        "text": "da ponte",
+        "cat": "termo",
+        "ans": "Complemento nominal",
+        "tag": "CN",
+        "exp": "A ponte sofre a construção (alvo/paciente → CN)."
+      },
+      {
+        "text": "pela prefeitura",
+        "cat": "termo",
+        "ans": "Adjunto adnominal",
+        "tag": "Adj. Adnom.",
+        "exp": "Indica o agente da construção."
+      },
+      "custou milhões."
+    ]
+  },
+  {
+    "id": "c2_15",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "CN de Adjetivo (Consciente)",
+    "tokens": [
+      {
+        "text": "O candidato",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito simples."
+      },
+      {
+        "text": "estava",
+        "cat": "verbo",
+        "ans": "Verbo de ligação (VL)",
+        "tag": "VL",
+        "exp": "Indica estado transitório."
+      },
+      {
+        "text": "consciente",
+        "cat": "termo",
+        "ans": "Predicativo do sujeito",
+        "tag": "Pred. Suj.",
+        "exp": "Característica do sujeito."
+      },
+      {
+        "text": "das novas regras.",
+        "cat": "termo",
+        "ans": "Complemento nominal",
+        "tag": "CN",
+        "exp": "Completa o adjetivo 'consciente'."
+      }
+    ]
+  },
+  {
+    "id": "c2_16",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Objeto Direto Preposicionado",
+    "tokens": [
+      {
+        "text": "O enfermeiro",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito simples."
+      },
+      {
+        "text": "amava",
+        "cat": "verbo",
+        "ans": "Verbo transitivo direto (VTD)",
+        "tag": "VTD",
+        "exp": "'Amar' não exige preposição; a preposição aqui é estilística."
+      },
+      {
+        "text": "a todos os pacientes.",
+        "cat": "termo",
+        "ans": "Objeto direto preposicionado",
+        "tag": "OD Prep.",
+        "exp": "Objeto de VTD antecedido por preposição enfática."
+      }
+    ]
+  },
+  {
+    "id": "c2_17",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Aposto Especificativo (Sem Vírgula)",
+    "tokens": [
+      "O rio",
+      {
+        "text": "Amazonas",
+        "cat": "termo",
+        "ans": "Aposto especificativo",
+        "tag": "Aposto Espec.",
+        "exp": "Individualiza 'rio' sem vírgula."
+      },
+      {
+        "text": "atravessa",
+        "cat": "verbo",
+        "ans": "Verbo transitivo direto (VTD)",
+        "tag": "VTD",
+        "exp": "Quem atravessa, atravessa ALGO."
+      },
+      {
+        "text": "grande parte do Norte.",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Completa o VTD 'atravessa'."
+      }
+    ]
+  },
+  {
+    "id": "c2_18",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Aposto Enumerativo após Dois-Pontos",
+    "tokens": [
+      {
+        "text": "A candidata",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito simples."
+      },
+      "trouxe três itens:",
+      {
+        "text": "caneta, lápis e borracha.",
+        "cat": "termo",
+        "ans": "Aposto enumerativo",
+        "tag": "Aposto Enum.",
+        "exp": "Enumera e especifica 'três itens'."
+      }
+    ]
+  },
+  {
+    "id": "c2_19",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Agente da Passiva com Preposição DE",
+    "tokens": [
+      {
+        "text": "A praça",
+        "cat": "sujeito",
+        "ans": "Sujeito paciente",
+        "tag": "Suj. Paciente",
+        "exp": "Sofre a ação de ficar cercada."
+      },
+      "estava cercada",
+      {
+        "text": "de manifestantes",
+        "cat": "termo",
+        "ans": "Agente da passiva",
+        "tag": "Ag. Passiva",
+        "exp": "Agente da passiva introduzido por 'de' ('Manifestantes cercavam a praça')."
+      },
+      {
+        "text": "desde cedo.",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de tempo",
+        "tag": "Adj. Adv. Tempo",
+        "exp": "Circunstância temporal."
+      }
+    ]
+  },
+  {
+    "id": "c2_20",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Sujeito Oculto na 1ª Pessoa do Plural",
+    "tokens": [
+      {
+        "text": "Revisamos",
+        "cat": "verbo",
+        "ans": "Verbo com sujeito oculto (elíptico)",
+        "tag": "Suj. Oculto (Nós)",
+        "exp": "A desinência '-mos' identifica o sujeito elíptico 'Nós'."
+      },
+      {
+        "text": "os pontos críticos",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Completa o VTD 'revisamos'."
+      },
+      {
+        "text": "com atenção redobrada.",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de modo",
+        "tag": "Adj. Adv. Modo",
+        "exp": "Indica o modo da revisão."
+      }
+    ]
+  },
+  {
+    "id": "c2_21",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Sujeito Indeterminado (3ª Pessoa do Plural)",
+    "tokens": [
+      {
+        "text": "Picharam",
+        "cat": "verbo",
+        "ans": "Verbo com sujeito indeterminado",
+        "tag": "Suj. Indeterm.",
+        "exp": "3ª pessoa do plural sem sujeito expresso nem recuperável no contexto."
+      },
+      {
+        "text": "o muro da escola",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Completa o VTD 'picharam'."
+      },
+      {
+        "text": "na madrugada.",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de tempo",
+        "tag": "Adj. Adv. Tempo",
+        "exp": "Momento da ação."
+      }
+    ]
+  },
+  {
+    "id": "c2_22",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Oração Sem Sujeito: Fenômeno da Natureza",
+    "tokens": [
+      {
+        "text": "Choveu",
+        "cat": "verbo",
+        "ans": "Verbo impessoal (oração sem sujeito)",
+        "tag": "Oração s/ Suj.",
+        "exp": "Fenômeno natural no sentido literal → sem sujeito."
+      },
+      {
+        "text": "fortemente",
+        "cat": "classe_geral",
+        "ans": "Advérbio de modo",
+        "tag": "Adv. Modo",
+        "exp": "Modifica o verbo 'choveu'."
+      },
+      {
+        "text": "no litoral capixaba.",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de lugar",
+        "tag": "Adj. Adv. Lugar",
+        "exp": "Local da chuva."
+      }
+    ]
+  },
+  {
+    "id": "c2_23",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Pronome LHE como Objeto Indireto",
+    "tokens": [
+      {
+        "text": "O orientador",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito simples."
+      },
+      "devolveu-",
+      {
+        "text": "lhe",
+        "cat": "termo",
+        "ans": "Objeto indireto",
+        "tag": "OI (Lhe)",
+        "exp": "'Lhe' equivale a 'a ele / a ela'."
+      },
+      {
+        "text": "o artigo corrigido.",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Devolveu O QUÊ? 'o artigo corrigido'."
+      }
+    ]
+  },
+  {
+    "id": "c2_24",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Aposto Resumitivo & Enumeração",
+    "tokens": [
+      "Canetas",
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: separa termos de enumeração",
+        "tag": "Vírgula ✅ Enumer.",
+        "exp": "Separa itens de mesma função sintática.",
+        "comma": true
+      },
+      "cadernos, réguas,",
+      {
+        "text": "tudo",
+        "cat": "termo",
+        "ans": "Aposto resumitivo",
+        "tag": "Aposto Resum.",
+        "exp": "Pronome indefinido que sintetiza a lista anterior."
+      },
+      "ficou sobre a mesa."
+    ]
+  },
+  {
+    "id": "c2_25",
+    "level": 2,
+    "mechanic": "xray",
+    "title": "Vocativo no Fim da Frase",
+    "tokens": [
+      {
+        "text": "Revise",
+        "cat": "verbo",
+        "ans": "Verbo transitivo direto (VTD)",
+        "tag": "VTD",
+        "exp": "Quem revisa, revisa ALGO."
+      },
+      {
+        "text": "cada alternativa",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Completa o VTD 'Revise'."
+      },
+      {
+        "text": "com calma",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de modo",
+        "tag": "Adj. Adv. Modo",
+        "exp": "Modo da revisão."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola vocativo",
+        "tag": "Vírgula ✅ Vocativo",
+        "exp": "Vocativo final exige vírgula antes.",
+        "comma": true
+      },
+      {
+        "text": "meu amigo.",
+        "cat": "termo",
+        "ans": "Vocativo",
+        "tag": "Vocativo",
+        "exp": "Chamamento direto ao ouvinte."
+      }
+    ]
+  },
+  {
+    "id": "c3_01",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Sujeito Posposto ao Verbo Intransitivo",
+    "tokens": [
+      {
+        "text": "Surgiram durante o debate",
+        "cat": "termo",
+        "ans": "Predicado completo",
+        "tag": "Predicado",
+        "exp": "Retirando o sujeito posposto, tudo o que sobra é predicado."
+      },
+      {
+        "text": "várias",
+        "cat": "termo",
+        "ans": "Adjunto adnominal",
+        "tag": "Adj. Adnom.",
+        "exp": "Determina o núcleo 'dúvidas'."
+      },
+      {
+        "text": "dúvidas",
+        "cat": "sujeito",
+        "ans": "Núcleo do sujeito",
+        "tag": "Núcleo Suj.",
+        "exp": "Substantivo principal do sujeito posposto."
+      },
+      {
+        "text": "relevantes.",
+        "cat": "classe_geral",
+        "ans": "Adjetivo",
+        "tag": "Adjetivo",
+        "exp": "Caracteriza 'dúvidas'."
+      }
+    ],
+    "directOrder": "Várias dúvidas relevantes surgiram durante o debate."
+  },
+  {
+    "id": "c3_02",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Adjunto Deslocado + Oração Sem Sujeito",
+    "tokens": [
+      {
+        "text": "Na semana passada",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de tempo",
+        "tag": "Adj. Adv. Tempo",
+        "exp": "Locução adverbial deslocada para o início."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola adjunto adverbial deslocado",
+        "tag": "Vírgula ✅ Adj. Adv.",
+        "exp": "Adjunto longo deslocado no início pede vírgula.",
+        "comma": true
+      },
+      {
+        "text": "houve",
+        "cat": "verbo",
+        "ans": "Verbo impessoal (oração sem sujeito)",
+        "tag": "Oração s/ Suj.",
+        "exp": "'Haver' = existir → sem sujeito, sempre no singular."
+      },
+      {
+        "text": "protestos pacíficos",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Com 'haver' impessoal, o termo seguinte é OD!"
+      },
+      "na praça."
+    ],
+    "directOrder": "Houve protestos pacíficos na praça na semana passada."
+  },
+  {
+    "id": "c3_03",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "CN de Advérbio Antecipado",
+    "tokens": [
+      {
+        "text": "Favoravelmente",
+        "cat": "classe_geral",
+        "ans": "Advérbio de modo",
+        "tag": "Advérbio",
+        "exp": "Advérbio derivado de adjetivo que rege CN."
+      },
+      {
+        "text": "à mudança",
+        "cat": "termo",
+        "ans": "Complemento nominal",
+        "tag": "CN (Advérbio)",
+        "exp": "Completa o advérbio 'favoravelmente'."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola adjunto adverbial deslocado",
+        "tag": "Vírgula ✅ Adj. Adv.",
+        "exp": "Isola o bloco adverbial antecipado.",
+        "comma": true
+      },
+      {
+        "text": "a maioria",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito simples."
+      },
+      "votou pelo novo horário."
+    ],
+    "directOrder": "A maioria votou favoravelmente à mudança pelo novo horário."
+  },
+  {
+    "id": "c3_04",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Adjunto de Causa Deslocado",
+    "tokens": [
+      {
+        "text": "Por causa da neblina",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de causa",
+        "tag": "Adj. Adv. Causa",
+        "exp": "Indica o motivo sem verbo (adjunto adverbial, não oração)."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola adjunto adverbial deslocado",
+        "tag": "Vírgula ✅ Adj. Adv.",
+        "exp": "Adjunto antecipado pede vírgula.",
+        "comma": true
+      },
+      {
+        "text": "o voo",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito da oração."
+      },
+      "atrasou duas horas."
+    ],
+    "directOrder": "O voo atrasou duas horas por causa da neblina."
+  },
+  {
+    "id": "c3_05",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Adjunto de Concessão Deslocado",
+    "tokens": [
+      {
+        "text": "Apesar das críticas iniciais",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de concessão",
+        "tag": "Adj. Adv. Concess.",
+        "exp": "Ideia concessiva sem verbo (locução prepositiva + nome)."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola adjunto adverbial deslocado",
+        "tag": "Vírgula ✅ Adj. Adv.",
+        "exp": "Adjunto deslocado no início exige vírgula.",
+        "comma": true
+      },
+      {
+        "text": "o plano",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito simples."
+      },
+      "prosseguiu normalmente."
+    ],
+    "directOrder": "O plano prosseguiu normalmente apesar das críticas iniciais."
+  },
+  {
+    "id": "c3_06",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Adjunto Adverbial Intercalado (Sujeito / Verbo)",
+    "tokens": [
+      {
+        "text": "O ministério",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito simples."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola adjunto adverbial deslocado",
+        "tag": "Vírgula ✅ Intercal.",
+        "exp": "Intercalação entre sujeito e verbo exige DUAS vírgulas!",
+        "comma": true
+      },
+      {
+        "text": "na manhã de ontem",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de tempo",
+        "tag": "Adj. Adv. Tempo",
+        "exp": "Termo adverbial intercalado no meio da oração."
+      },
+      ", publicou",
+      {
+        "text": "a portaria.",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Completa o VTD 'publicou'."
+      }
+    ],
+    "directOrder": "O ministério publicou a portaria na manhã de ontem."
+  },
+  {
+    "id": "c3_07",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Sujeito Posposto com Verbo Existir",
+    "tokens": [
+      {
+        "text": "Existem",
+        "cat": "verbo",
+        "ans": "Verbo intransitivo (VI)",
+        "tag": "VI",
+        "exp": "'Existir' é pessoal e concorda com seu sujeito posposto!"
+      },
+      {
+        "text": "neste edital",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de lugar",
+        "tag": "Adj. Adv. Lugar",
+        "exp": "Indica onde existem os critérios."
+      },
+      {
+        "text": "critérios rigorosos de avaliação.",
+        "cat": "sujeito",
+        "ans": "Sujeito posposto",
+        "tag": "Suj. Posposto",
+        "exp": "Não é OD! 'Critérios rigorosos de avaliação' é o sujeito de 'Existem'."
+      }
+    ],
+    "directOrder": "Critérios rigorosos de avaliação existem neste edital."
+  },
+  {
+    "id": "c3_08",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Sujeito Posposto com Verbo Faltar",
+    "tokens": [
+      {
+        "text": "Faltam",
+        "cat": "verbo",
+        "ans": "Verbo intransitivo (VI)",
+        "tag": "VI",
+        "exp": "Concorda no plural com o sujeito posposto."
+      },
+      {
+        "text": "apenas duas semanas",
+        "cat": "sujeito",
+        "ans": "Sujeito posposto",
+        "tag": "Suj. Posposto",
+        "exp": "Quem falta? 'apenas duas semanas' (sujeito posposto)."
+      },
+      {
+        "text": "para a prova objetiva.",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de finalidade",
+        "tag": "Adj. Adv. Final.",
+        "exp": "Indica o marco/finalidade."
+      }
+    ],
+    "directOrder": "Apenas duas semanas faltam para a prova objetiva."
+  },
+  {
+    "id": "c3_09",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Predicativo do Sujeito Anteposto",
+    "tokens": [
+      {
+        "text": "Cansados da longa viagem",
+        "cat": "termo",
+        "ans": "Predicativo do sujeito",
+        "tag": "Pred. Suj.",
+        "exp": "Estado atribuído ao sujeito, deslocado para o início da frase."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola adjunto adverbial deslocado",
+        "tag": "Vírgula ✅ Anteposto",
+        "exp": "Predicativo deslocado no início do período é isolado por vírgula.",
+        "comma": true
+      },
+      {
+        "text": "os pesquisadores",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito da oração."
+      },
+      "retornaram ao hotel."
+    ],
+    "directOrder": "Os pesquisadores retornaram cansados da longa viagem ao hotel."
+  },
+  {
+    "id": "c3_10",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Objeto Direto Pleonástico (Antecipado)",
+    "tokens": [
+      {
+        "text": "Os exercícios mais difíceis",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD Antecipado",
+        "exp": "Objeto direto deslocado para o início com ênfase."
+      },
+      ", a estudante",
+      {
+        "text": "os",
+        "cat": "termo",
+        "ans": "Objeto direto pleonástico",
+        "tag": "OD Pleonást.",
+        "exp": "Pronome oblíquo repetindo/retomando o objeto direto antecipado."
+      },
+      "refez",
+      {
+        "text": "no domingo.",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de tempo",
+        "tag": "Adj. Adv. Tempo",
+        "exp": "Quando refez os exercícios."
+      }
+    ],
+    "directOrder": "A estudante refez os exercícios mais difíceis no domingo."
+  },
+  {
+    "id": "c3_11",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Adjunto de Lugar + Sujeito Composto Posposto",
+    "tokens": [
+      {
+        "text": "Na gaveta do laboratório",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de lugar",
+        "tag": "Adj. Adv. Lugar",
+        "exp": "Locução de lugar deslocada."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola adjunto adverbial deslocado",
+        "tag": "Vírgula ✅ Adj. Adv.",
+        "exp": "Isola o adjunto longo antecipado.",
+        "comma": true
+      },
+      "ficaram",
+      {
+        "text": "as lâminas e o relatório.",
+        "cat": "sujeito",
+        "ans": "Sujeito composto",
+        "tag": "Suj. Composto",
+        "exp": "Dois núcleos ('lâminas' e 'relatório') pospostos ao verbo."
+      }
+    ],
+    "directOrder": "As lâminas e o relatório ficaram na gaveta do laboratório."
+  },
+  {
+    "id": "c3_12",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Passiva Sintética com Sujeito Posposto",
+    "tokens": [
+      {
+        "text": "Em poucos dias",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de tempo",
+        "tag": "Adj. Adv. Tempo",
+        "exp": "Adjunto temporal deslocado."
+      },
+      ",",
+      "aprovaram-",
+      {
+        "text": "se",
+        "cat": "funcao_se",
+        "ans": "Pronome apassivador (PA)",
+        "tag": "PA",
+        "exp": "VTD + 'se' = voz passiva sintética."
+      },
+      {
+        "text": "todas as emendas.",
+        "cat": "sujeito",
+        "ans": "Sujeito paciente",
+        "tag": "Suj. Paciente",
+        "exp": "Sujeito paciente posposto no plural ('Todas as emendas foram aprovadas')."
+      }
+    ],
+    "directOrder": "Todas as emendas foram aprovadas em poucos dias."
+  },
+  {
+    "id": "c3_13",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Sujeito Posposto com Verbo Bastar",
+    "tokens": [
+      {
+        "text": "Bastarão",
+        "cat": "verbo",
+        "ans": "Verbo intransitivo (VI)",
+        "tag": "VI",
+        "exp": "Concorda no plural com o sujeito posposto."
+      },
+      {
+        "text": "três horas de revisão",
+        "cat": "sujeito",
+        "ans": "Sujeito posposto",
+        "tag": "Suj. Posposto",
+        "exp": "O que bastará? 'três horas de revisão' (sujeito posposto)."
+      },
+      {
+        "text": "para fechar o edital.",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de finalidade",
+        "tag": "Adj. Adv. Final.",
+        "exp": "Objetivo das horas de revisão."
+      }
+    ],
+    "directOrder": "Três horas de revisão bastarão para fechar o edital."
+  },
+  {
+    "id": "c3_14",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Objeto Indireto Antecipado (Ordem Inversa)",
+    "tokens": [
+      {
+        "text": "Aos candidatos aprovados",
+        "cat": "termo",
+        "ans": "Objeto indireto",
+        "tag": "OI Antecipado",
+        "exp": "A banca enviará o comunicado A QUEM? 'Aos candidatos aprovados'."
+      },
+      "enviará",
+      {
+        "text": "a banca",
+        "cat": "sujeito",
+        "ans": "Sujeito posposto",
+        "tag": "Suj. Posposto",
+        "exp": "Quem enviará? 'a banca' (posposto ao verbo!)."
+      },
+      {
+        "text": "o comunicado oficial.",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Enviará O QUÊ? 'o comunicado oficial'."
+      }
+    ],
+    "directOrder": "A banca enviará o comunicado oficial aos candidatos aprovados."
+  },
+  {
+    "id": "c3_15",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Sujeito Posposto com Verbo Acontecer",
+    "tokens": [
+      {
+        "text": "No próximo mês",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de tempo",
+        "tag": "Adj. Adv. Tempo",
+        "exp": "Adjunto temporal no início."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola adjunto adverbial deslocado",
+        "tag": "Vírgula ✅ Adj. Adv.",
+        "exp": "Adjunto temporal deslocado.",
+        "comma": true
+      },
+      {
+        "text": "acontecerão",
+        "cat": "verbo",
+        "ans": "Verbo intransitivo (VI)",
+        "tag": "VI",
+        "exp": "Concorda no plural com o sujeito posposto."
+      },
+      {
+        "text": "as provas práticas.",
+        "cat": "sujeito",
+        "ans": "Sujeito posposto",
+        "tag": "Suj. Posposto",
+        "exp": "O que acontecerá? 'as provas práticas'."
+      }
+    ],
+    "directOrder": "As provas práticas acontecerão no próximo mês."
+  },
+  {
+    "id": "c3_16",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Adjunto de Finalidade Antecipado + Oculto",
+    "tokens": [
+      {
+        "text": "Para evitar novos atrasos",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de finalidade",
+        "tag": "Adj. Adv. Final.",
+        "exp": "Indica finalidade no início do período."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola adjunto adverbial deslocado",
+        "tag": "Vírgula ✅ Finalid.",
+        "exp": "Oração/bloco de finalidade antecipado exige vírgula.",
+        "comma": true
+      },
+      {
+        "text": "antecipamos",
+        "cat": "verbo",
+        "ans": "Verbo com sujeito oculto (elíptico)",
+        "tag": "Suj. Oculto (Nós)",
+        "exp": "Desinência '-mos' = sujeito oculto 'Nós'."
+      },
+      {
+        "text": "a entrega do laudo.",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Completa o VTD 'antecipamos'."
+      }
+    ],
+    "directOrder": "Nós antecipamos a entrega do laudo para evitar novos atrasos."
+  },
+  {
+    "id": "c3_17",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Voz Passiva Invertida (Agente + Sujeito)",
+    "tokens": [
+      {
+        "text": "Pelo comitê técnico",
+        "cat": "termo",
+        "ans": "Agente da passiva",
+        "tag": "Ag. Passiva",
+        "exp": "Agente da passiva deslocado para o início da frase."
+      },
+      ", foi aprovado",
+      {
+        "text": "o novo protocolo",
+        "cat": "sujeito",
+        "ans": "Sujeito paciente",
+        "tag": "Suj. Paciente",
+        "exp": "Sujeito paciente posposto à locução verbal."
+      },
+      {
+        "text": "ontem.",
+        "cat": "classe_geral",
+        "ans": "Advérbio de tempo",
+        "tag": "Adv. Tempo",
+        "exp": "Advérbio temporal."
+      }
+    ],
+    "directOrder": "O novo protocolo foi aprovado pelo comitê técnico ontem."
+  },
+  {
+    "id": "c3_18",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Sujeito Posposto com Verbo Restar",
+    "tokens": [
+      {
+        "text": "Restam",
+        "cat": "verbo",
+        "ans": "Verbo intransitivo (VI)",
+        "tag": "VI",
+        "exp": "Concorda com o sujeito posposto plural."
+      },
+      {
+        "text": "poucos minutos",
+        "cat": "sujeito",
+        "ans": "Sujeito posposto",
+        "tag": "Suj. Posposto",
+        "exp": "O que resta? 'poucos minutos'."
+      },
+      {
+        "text": "no cronômetro.",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de lugar",
+        "tag": "Adj. Adv. Lugar",
+        "exp": "Circunstância de lugar."
+      }
+    ],
+    "directOrder": "Poucos minutos restam no cronômetro."
+  },
+  {
+    "id": "c3_19",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Predicado Nominal Invertido",
+    "tokens": [
+      {
+        "text": "Inaceitável",
+        "cat": "termo",
+        "ans": "Predicativo do sujeito",
+        "tag": "Pred. Suj.",
+        "exp": "Predicativo anteposto para dar ênfase."
+      },
+      {
+        "text": "era",
+        "cat": "verbo",
+        "ans": "Verbo de ligação (VL)",
+        "tag": "VL",
+        "exp": "Liga o sujeito posposto ao predicativo."
+      },
+      {
+        "text": "a demora na resposta.",
+        "cat": "sujeito",
+        "ans": "Sujeito posposto",
+        "tag": "Suj. Posposto",
+        "exp": "O que era inaceitável? 'a demora na resposta'."
+      }
+    ],
+    "directOrder": "A demora na resposta era inaceitável."
+  },
+  {
+    "id": "c3_20",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Adjunto de Instrumento Antecipado",
+    "tokens": [
+      {
+        "text": "Com um simples script em Python",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de instrumento",
+        "tag": "Adj. Adv. Instr.",
+        "exp": "Indica o meio/instrumento usado, deslocado para o início."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola adjunto adverbial deslocado",
+        "tag": "Vírgula ✅ Adj. Adv.",
+        "exp": "Adjunto longo antecipado exige vírgula.",
+        "comma": true
+      },
+      {
+        "text": "a pesquisadora",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito da oração."
+      },
+      "organizou",
+      {
+        "text": "mil amostras.",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Completa o VTD 'organizou'."
+      }
+    ],
+    "directOrder": "A pesquisadora organizou mil amostras com um simples script em Python."
+  },
+  {
+    "id": "c3_21",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Sujeito Posposto com Verbo Ocorrer",
+    "tokens": [
+      {
+        "text": "Durante a auditoria",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de tempo",
+        "tag": "Adj. Adv. Tempo",
+        "exp": "Circunstância temporal deslocada."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola adjunto adverbial deslocado",
+        "tag": "Vírgula ✅ Adj. Adv.",
+        "exp": "Isola o adjunto antecipado.",
+        "comma": true
+      },
+      {
+        "text": "ocorreram",
+        "cat": "verbo",
+        "ans": "Verbo intransitivo (VI)",
+        "tag": "VI",
+        "exp": "Concorda com o sujeito posposto plural."
+      },
+      {
+        "text": "falhas graves de registro.",
+        "cat": "sujeito",
+        "ans": "Sujeito posposto",
+        "tag": "Suj. Posposto",
+        "exp": "O que ocorreu? 'falhas graves de registro'."
+      }
+    ],
+    "directOrder": "Falhas graves de registro ocorreram durante a auditoria."
+  },
+  {
+    "id": "c3_22",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Adjunto Intercalado entre Verbo e Objeto",
+    "tokens": [
+      "O tribunal analisou",
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola adjunto adverbial deslocado",
+        "tag": "Vírgula ✅ Intercal.",
+        "exp": "Adjunto intercalado entre verbo e objeto precisa de DUAS vírgulas!",
+        "comma": true
+      },
+      {
+        "text": "em sessão extraordinária",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de lugar",
+        "tag": "Adj. Adv. Lugar",
+        "exp": "Termo adverbial intercalado (entre duas vírgulas é permitido!)."
+      },
+      ",",
+      {
+        "text": "o recurso da defesa.",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Completa o VTD 'analisou'."
+      }
+    ],
+    "directOrder": "O tribunal analisou o recurso da defesa em sessão extraordinária."
+  },
+  {
+    "id": "c3_23",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Sujeito Posposto com Verbo Caber",
+    "tokens": [
+      {
+        "text": "Cabe",
+        "cat": "verbo",
+        "ans": "Verbo transitivo indireto (VTI)",
+        "tag": "VTI",
+        "exp": "Algo cabe A ALGUÉM."
+      },
+      {
+        "text": "ao candidato",
+        "cat": "termo",
+        "ans": "Objeto indireto",
+        "tag": "OI",
+        "exp": "Cabe A QUEM? 'ao candidato'."
+      },
+      {
+        "text": "a conferência dos dados.",
+        "cat": "sujeito",
+        "ans": "Sujeito posposto",
+        "tag": "Suj. Posposto",
+        "exp": "O que cabe ao candidato? 'a conferência dos dados' (sujeito!)."
+      }
+    ],
+    "directOrder": "A conferência dos dados cabe ao candidato."
+  },
+  {
+    "id": "c3_24",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Sujeito Posposto com Verbo Custar (= ser difícil)",
+    "tokens": [
+      {
+        "text": "Custou",
+        "cat": "verbo",
+        "ans": "Verbo transitivo indireto (VTI)",
+        "tag": "VTI",
+        "exp": "No sentido de 'ser difícil', fica na 3ª p. singular com sujeito oracional."
+      },
+      {
+        "text": "à equipe",
+        "cat": "termo",
+        "ans": "Objeto indireto",
+        "tag": "OI",
+        "exp": "Custou A QUEM? 'à equipe'."
+      },
+      {
+        "text": "aceitar a mudança.",
+        "cat": "sujeito",
+        "ans": "Sujeito oracional",
+        "tag": "Suj. Oracional",
+        "exp": "O que custou à equipe? 'aceitar a mudança' ('ISSO custou à equipe')."
+      }
+    ],
+    "directOrder": "Aceitar a mudança custou à equipe."
+  },
+  {
+    "id": "c3_25",
+    "level": 3,
+    "mechanic": "xray",
+    "title": "Zeugma + Ordem Invertida",
+    "tokens": [
+      {
+        "text": "Pela manhã",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de tempo",
+        "tag": "Adj. Adv. Tempo",
+        "exp": "Adjunto temporal deslocado."
+      },
+      ", João estuda sintaxe; à tarde",
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: marca elipse do verbo (zeugma)",
+        "tag": "Vírgula ✅ Zeugma",
+        "exp": "Marca a omissão do verbo 'estuda' na segunda oração.",
+        "comma": true
+      },
+      {
+        "text": "redação oficial.",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Completa o verbo subentendido 'estuda'."
+      }
+    ],
+    "directOrder": "João estuda sintaxe pela manhã; João estuda redação oficial à tarde."
+  },
+  {
+    "id": "c4_01",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Coordenada Adversativa (Todavia)",
+    "tokens": [
+      {
+        "text": "O relatório ficou pronto cedo",
+        "cat": "oracao_coord",
+        "ans": "Oração coordenada assindética",
+        "tag": "Coord. Assind.",
+        "exp": "Oração independente sem conectivo."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: antecede conjunção adversativa",
+        "tag": "Vírgula ✅ Advers.",
+        "exp": "Antes de conjunção adversativa, a vírgula é obrigatória.",
+        "comma": true
+      },
+      {
+        "text": "todavia",
+        "cat": "classe_conj",
+        "ans": "Conjunção coordenativa adversativa",
+        "tag": "Conj. Advers.",
+        "exp": "Equivale a 'mas / porém'."
+      },
+      {
+        "text": "precisou de uma revisão final.",
+        "cat": "oracao_coord",
+        "ans": "Oração coordenada sindética adversativa",
+        "tag": "Coord. Advers.",
+        "exp": "Iniciada por conjunção adversativa."
+      }
+    ]
+  },
+  {
+    "id": "c4_02",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Adverbial Concessiva Antecipada (Conquanto)",
+    "tokens": [
+      {
+        "text": "Conquanto",
+        "cat": "classe_conj",
+        "ans": "Conjunção subordinativa concessiva",
+        "tag": "Conj. Concess.",
+        "exp": "Macete: CONquanto = CONcessiva (= embora)."
+      },
+      {
+        "text": "a prova estivesse difícil",
+        "cat": "oracao_sub_adv",
+        "ans": "Oração subordinada adverbial concessiva",
+        "tag": "Sub. Concessiva",
+        "exp": "Obstáculo que não impediu a ação principal."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola oração adverbial antecipada",
+        "tag": "Vírgula ✅ Adv. Antec.",
+        "exp": "Adverbial antecipada exige vírgula.",
+        "comma": true
+      },
+      {
+        "text": "os candidatos passaram.",
+        "cat": "oracao_sub_adv",
+        "ans": "Oração principal",
+        "tag": "Oração Principal",
+        "exp": "Núcleo do período."
+      }
+    ]
+  },
+  {
+    "id": "c4_03",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Adjetiva Explicativa vs. Restritiva",
+    "tokens": [
+      "Os médicos",
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola oração adjetiva explicativa",
+        "tag": "Vírgula ✅ Adj. Explic.",
+        "exp": "Isola a adjetiva explicativa (refere-se a todos os médicos).",
+        "comma": true
+      },
+      {
+        "text": "que",
+        "cat": "funcao_que",
+        "ans": "Pronome relativo",
+        "tag": "Pron. Relativo",
+        "exp": "Retoma 'Os médicos' (= os quais)."
+      },
+      {
+        "text": "fazem juramento ético",
+        "cat": "oracao_sub_adj",
+        "ans": "Oração subordinada adjetiva explicativa",
+        "tag": "Sub. Adj. Explic.",
+        "exp": "Com vírgulas + pronome relativo = Adjetiva Explicativa."
+      },
+      ", merecem respeito."
+    ]
+  },
+  {
+    "id": "c4_04",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Substantiva Subjetiva (Teste do ISSO)",
+    "tokens": [
+      {
+        "text": "É fundamental",
+        "cat": "oracao_sub_subst",
+        "ans": "Oração principal",
+        "tag": "Oração Principal",
+        "exp": "Estrutura 'É + adjetivo': o sujeito é a oração seguinte."
+      },
+      {
+        "text": "que",
+        "cat": "funcao_que",
+        "ans": "Conjunção integrante",
+        "tag": "Conj. Integrante",
+        "exp": "Introduz oração trocável por ISSO ('É fundamental ISSO')."
+      },
+      {
+        "text": "o grupo revise os dados.",
+        "cat": "oracao_sub_subst",
+        "ans": "Oração subordinada substantiva subjetiva",
+        "tag": "Subst. Subjetiva",
+        "exp": "'ISSO é fundamental' → sujeito da principal."
+      }
+    ]
+  },
+  {
+    "id": "c4_05",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "O Camaleão POIS (Conclusivo)",
+    "tokens": [
+      {
+        "text": "Todos estudaram com método;",
+        "cat": "oracao_coord",
+        "ans": "Oração coordenada assindética",
+        "tag": "Coord. Assind.",
+        "exp": "Primeira oração independente."
+      },
+      "merecem",
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola conjunção conclusiva deslocada",
+        "tag": "Vírgula ✅ Conj. Desl.",
+        "exp": "Conjunção conclusiva posposta ao verbo fica entre vírgulas.",
+        "comma": true
+      },
+      {
+        "text": "pois",
+        "cat": "classe_conj",
+        "ans": "Conjunção coordenativa conclusiva",
+        "tag": "Conj. Concl.",
+        "exp": "Depois do verbo e entre vírgulas, equivale a 'portanto'."
+      },
+      ", a aprovação."
+    ]
+  },
+  {
+    "id": "c4_06",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Vocativo + Coordenada Explicativa",
+    "tokens": [
+      {
+        "text": "Candidatos",
+        "cat": "termo",
+        "ans": "Vocativo",
+        "tag": "Vocativo",
+        "exp": "Chamamento direto."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola vocativo",
+        "tag": "Vírgula ✅ Vocativo",
+        "exp": "Vocativo exige vírgula.",
+        "comma": true
+      },
+      "revisem o cartão,",
+      {
+        "text": "pois",
+        "cat": "classe_conj",
+        "ans": "Conjunção coordenativa explicativa",
+        "tag": "Conj. Explic.",
+        "exp": "Antes do verbo após imperativo = 'porque'."
+      },
+      {
+        "text": "o tempo está acabando.",
+        "cat": "oracao_coord",
+        "ans": "Oração coordenada sindética explicativa",
+        "tag": "Coord. Explicativa",
+        "exp": "Justifica a ordem anterior."
+      }
+    ]
+  },
+  {
+    "id": "c4_07",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Adjetiva Restritiva com CUJO",
+    "tokens": [
+      {
+        "text": "Conheci",
+        "cat": "verbo",
+        "ans": "Verbo com sujeito oculto (elíptico)",
+        "tag": "Suj. Oculto (Eu)",
+        "exp": "Sujeito desinencial 'Eu'."
+      },
+      "a escritora",
+      {
+        "text": "cujo",
+        "cat": "classe_geral",
+        "ans": "Pronome relativo (indica posse)",
+        "tag": "Pron. Rel. Posse",
+        "exp": "Indica posse ('livro da escritora'), sem artigo depois."
+      },
+      {
+        "text": "livro venceu o prêmio.",
+        "cat": "oracao_sub_adj",
+        "ans": "Oração subordinada adjetiva restritiva",
+        "tag": "Sub. Adj. Restrit.",
+        "exp": "Introduzida por relativo e SEM vírgula."
+      }
+    ]
+  },
+  {
+    "id": "c4_08",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Adverbial Proporcional (À medida que)",
+    "tokens": [
+      {
+        "text": "À medida que",
+        "cat": "classe_conj",
+        "ans": "Conjunção subordinativa proporcional",
+        "tag": "Conj. Proporc.",
+        "exp": "'À medida que' (com crase) = à proporção que."
+      },
+      {
+        "text": "treinava questões",
+        "cat": "oracao_sub_adv",
+        "ans": "Oração subordinada adverbial proporcional",
+        "tag": "Sub. Proporcional",
+        "exp": "Cresce proporcionalmente à principal."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola oração adverbial antecipada",
+        "tag": "Vírgula ✅ Adv. Antec.",
+        "exp": "Adverbial antecipada exige vírgula.",
+        "comma": true
+      },
+      {
+        "text": "errava menos.",
+        "cat": "oracao_sub_adv",
+        "ans": "Oração principal",
+        "tag": "Oração Principal",
+        "exp": "Núcleo do período."
+      }
+    ]
+  },
+  {
+    "id": "c4_09",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Adverbial Consecutiva (Tão... que)",
+    "tokens": [
+      "O temporal foi",
+      {
+        "text": "tão",
+        "cat": "classe_geral",
+        "ans": "Advérbio de intensidade",
+        "tag": "Adv. Intensid.",
+        "exp": "Intensifica o adjetivo 'intenso'."
+      },
+      "intenso",
+      {
+        "text": "que",
+        "cat": "funcao_que",
+        "ans": "Conjunção subordinativa consecutiva",
+        "tag": "Conj. Consec.",
+        "exp": "No par 'tão... que', introduz consequência."
+      },
+      {
+        "text": "interrompeu a energia.",
+        "cat": "oracao_sub_adv",
+        "ans": "Oração subordinada adverbial consecutiva",
+        "tag": "Sub. Consecutiva",
+        "exp": "Consequência da intensidade do temporal."
+      }
+    ]
+  },
+  {
+    "id": "c4_10",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Substantiva Completiva Nominal",
+    "tokens": [
+      "Temos",
+      {
+        "text": "esperança",
+        "cat": "classe_geral",
+        "ans": "Substantivo abstrato",
+        "tag": "Subst. Abstrato",
+        "exp": "Substantivo que rege preposição 'de'."
+      },
+      {
+        "text": "de que",
+        "cat": "classe_conj",
+        "ans": "Conjunção integrante",
+        "tag": "Conj. Integrante",
+        "exp": "Preposição 'de' + integrante 'que' ('Temos esperança DISSO')."
+      },
+      {
+        "text": "o edital saia em maio.",
+        "cat": "oracao_sub_subst",
+        "ans": "Oração subordinada substantiva completiva nominal",
+        "tag": "Subst. Compl. Nom.",
+        "exp": "Completa o substantivo 'esperança'."
+      }
+    ]
+  },
+  {
+    "id": "c4_11",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Substantiva Objetiva Indireta",
+    "tokens": [
+      {
+        "text": "O setor",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito da principal."
+      },
+      {
+        "text": "precisa",
+        "cat": "verbo",
+        "ans": "Verbo transitivo indireto (VTI)",
+        "tag": "VTI",
+        "exp": "Quem precisa, precisa DE algo."
+      },
+      {
+        "text": "de que todos colaborem.",
+        "cat": "oracao_sub_subst",
+        "ans": "Oração subordinada substantiva objetiva indireta",
+        "tag": "Subst. Obj. Indir.",
+        "exp": "Completa o VTI 'precisa' ('O setor precisa DISSO')."
+      }
+    ]
+  },
+  {
+    "id": "c4_12",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Substantiva Predicativa",
+    "tokens": [
+      {
+        "text": "O problema",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito da principal."
+      },
+      {
+        "text": "é",
+        "cat": "verbo",
+        "ans": "Verbo de ligação (VL)",
+        "tag": "VL",
+        "exp": "Liga o sujeito à oração predicativa."
+      },
+      {
+        "text": "que falta orçamento.",
+        "cat": "oracao_sub_subst",
+        "ans": "Oração subordinada substantiva predicativa",
+        "tag": "Subst. Predicativa",
+        "exp": "Após verbo de ligação ('O problema é ISSO')."
+      }
+    ]
+  },
+  {
+    "id": "c4_13",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Substantiva Apositiva",
+    "tokens": [
+      "Só havia um desejo:",
+      {
+        "text": "que",
+        "cat": "funcao_que",
+        "ans": "Conjunção integrante",
+        "tag": "Conj. Integrante",
+        "exp": "Introduz o aposto oracional."
+      },
+      {
+        "text": "a obra terminasse no prazo.",
+        "cat": "oracao_sub_subst",
+        "ans": "Oração subordinada substantiva apositiva",
+        "tag": "Subst. Apositiva",
+        "exp": "Esclarece o substantivo 'desejo' após dois-pontos."
+      }
+    ]
+  },
+  {
+    "id": "c4_14",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Substantiva Objetiva Direta",
+    "tokens": [
+      {
+        "text": "A diretoria confirmou",
+        "cat": "oracao_sub_subst",
+        "ans": "Oração principal",
+        "tag": "Oração Principal",
+        "exp": "Sujeito + VTD 'confirmou'."
+      },
+      {
+        "text": "que",
+        "cat": "funcao_que",
+        "ans": "Conjunção integrante",
+        "tag": "Conj. Integrante",
+        "exp": "'A diretoria confirmou ISSO'."
+      },
+      {
+        "text": "haverá novo certame.",
+        "cat": "oracao_sub_subst",
+        "ans": "Oração subordinada substantiva objetiva direta",
+        "tag": "Subst. Obj. Direta",
+        "exp": "Completa o VTD 'confirmou'."
+      }
+    ]
+  },
+  {
+    "id": "c4_15",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Adverbial Condicional Antecipada (Caso)",
+    "tokens": [
+      {
+        "text": "Caso",
+        "cat": "classe_conj",
+        "ans": "Conjunção subordinativa condicional",
+        "tag": "Conj. Condic.",
+        "exp": "Introduz condição com subjuntivo."
+      },
+      {
+        "text": "falte quórum na sessão",
+        "cat": "oracao_sub_adv",
+        "ans": "Oração subordinada adverbial condicional",
+        "tag": "Sub. Condicional",
+        "exp": "Condição para o adiamento."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola oração adverbial antecipada",
+        "tag": "Vírgula ✅ Adv. Antec.",
+        "exp": "Condicional anteposta pede vírgula.",
+        "comma": true
+      },
+      {
+        "text": "a votação será adiada.",
+        "cat": "oracao_sub_adv",
+        "ans": "Oração principal",
+        "tag": "Oração Principal",
+        "exp": "Núcleo do período."
+      }
+    ]
+  },
+  {
+    "id": "c4_16",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Adverbial Temporal Antecipada (Mal = assim que)",
+    "tokens": [
+      {
+        "text": "Mal",
+        "cat": "classe_conj",
+        "ans": "Conjunção subordinativa temporal",
+        "tag": "Conj. Temporal",
+        "exp": "'Mal' = assim que (temporal)."
+      },
+      {
+        "text": "abriu o portal de inscrições",
+        "cat": "oracao_sub_adv",
+        "ans": "Oração subordinada adverbial temporal",
+        "tag": "Sub. Temporal",
+        "exp": "Momento exato da queda do sistema."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola oração adverbial antecipada",
+        "tag": "Vírgula ✅ Adv. Antec.",
+        "exp": "Temporal anteposta exige vírgula.",
+        "comma": true
+      },
+      {
+        "text": "o sistema caiu.",
+        "cat": "oracao_sub_adv",
+        "ans": "Oração principal",
+        "tag": "Oração Principal",
+        "exp": "Oração principal."
+      }
+    ]
+  },
+  {
+    "id": "c4_17",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Adverbial Causal com COMO no Início",
+    "tokens": [
+      {
+        "text": "Como",
+        "cat": "classe_conj",
+        "ans": "Conjunção subordinativa causal",
+        "tag": "Conj. Causal",
+        "exp": "'Como' no início = já que (causal)."
+      },
+      {
+        "text": "houve greve no transporte",
+        "cat": "oracao_sub_adv",
+        "ans": "Oração subordinada adverbial causal",
+        "tag": "Sub. Causal",
+        "exp": "Causa do cancelamento."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola oração adverbial antecipada",
+        "tag": "Vírgula ✅ Adv. Antec.",
+        "exp": "Causal anteposta exige vírgula.",
+        "comma": true
+      },
+      {
+        "text": "cancelaram a aula.",
+        "cat": "oracao_sub_adv",
+        "ans": "Oração principal",
+        "tag": "Oração Principal",
+        "exp": "Oração principal."
+      }
+    ]
+  },
+  {
+    "id": "c4_18",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Adverbial Final (A fim de que)",
+    "tokens": [
+      "A escola mudou a grade",
+      {
+        "text": "a fim de que",
+        "cat": "classe_conj",
+        "ans": "Conjunção subordinativa final",
+        "tag": "Conj. Final",
+        "exp": "Equivale a 'para que'."
+      },
+      {
+        "text": "os alunos produzam mais.",
+        "cat": "oracao_sub_adv",
+        "ans": "Oração subordinada adverbial final",
+        "tag": "Sub. Final",
+        "exp": "Indica o objetivo da mudança."
+      }
+    ]
+  },
+  {
+    "id": "c4_19",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Adverbial Conformativa (Consoante)",
+    "tokens": [
+      "O laudo foi emitido",
+      {
+        "text": "consoante",
+        "cat": "classe_conj",
+        "ans": "Conjunção subordinativa conformativa",
+        "tag": "Conj. Conform.",
+        "exp": "Sinônimo formal de 'conforme'."
+      },
+      {
+        "text": "determina a portaria.",
+        "cat": "oracao_sub_adv",
+        "ans": "Oração subordinada adverbial conformativa",
+        "tag": "Sub. Conformativa",
+        "exp": "Conformidade com a norma."
+      }
+    ]
+  },
+  {
+    "id": "c4_20",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Adverbial Comparativa com Verbo Elíptico",
+    "tokens": [
+      "Esta prova exigiu mais prática",
+      {
+        "text": "do que",
+        "cat": "classe_conj",
+        "ans": "Conjunção subordinativa comparativa",
+        "tag": "Conj. Comparat.",
+        "exp": "Estabelece comparação."
+      },
+      {
+        "text": "a edição anterior.",
+        "cat": "oracao_sub_adv",
+        "ans": "Oração subordinada adverbial comparativa",
+        "tag": "Sub. Comparativa",
+        "exp": "Verbo 'exigiu' subentendido."
+      }
+    ]
+  },
+  {
+    "id": "c4_21",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Vírgula antes de E (Sujeitos Diferentes)",
+    "tokens": [
+      {
+        "text": "O governo anunciou cortes",
+        "cat": "oracao_coord",
+        "ans": "Oração coordenada assindética",
+        "tag": "Coord. Assind.",
+        "exp": "Sujeito: 'O governo'."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: separa oração com sujeitos diferentes antes de 'e'",
+        "tag": "Vírgula ✅ Suj. Dif.",
+        "exp": "Sujeitos diferentes antes de 'e' autorizam/recomendam vírgula.",
+        "comma": true
+      },
+      {
+        "text": "e",
+        "cat": "classe_conj",
+        "ans": "Conjunção coordenativa aditiva",
+        "tag": "Conj. Aditiva",
+        "exp": "Conecta fatos de sujeitos distintos."
+      },
+      {
+        "text": "o mercado reagiu bem.",
+        "cat": "oracao_coord",
+        "ans": "Oração coordenada sindética aditiva",
+        "tag": "Coord. Aditiva",
+        "exp": "Sujeito: 'o mercado'."
+      }
+    ]
+  },
+  {
+    "id": "c4_22",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Coordenada Adversativa com E (= Mas)",
+    "tokens": [
+      {
+        "text": "Prometeu ajudar no projeto",
+        "cat": "oracao_coord",
+        "ans": "Oração coordenada assindética",
+        "tag": "Coord. Assind.",
+        "exp": "Primeira ação."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: antecede conjunção adversativa",
+        "tag": "Vírgula ✅ E=Mas",
+        "exp": "Antes de 'e' adversativo (= mas), usa-se vírgula.",
+        "comma": true
+      },
+      {
+        "text": "e",
+        "cat": "classe_conj",
+        "ans": "Conjunção coordenativa adversativa",
+        "tag": "Conj. Advers. (E)",
+        "exp": "Liga ideias opostas (= mas)."
+      },
+      {
+        "text": "não apareceu na reunião.",
+        "cat": "oracao_coord",
+        "ans": "Oração coordenada sindética adversativa",
+        "tag": "Coord. Advers.",
+        "exp": "Quebra de expectativa."
+      }
+    ]
+  },
+  {
+    "id": "c4_23",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Coordenada Conclusiva (Destarte)",
+    "tokens": [
+      {
+        "text": "O laudo comprovou a falha;",
+        "cat": "oracao_coord",
+        "ans": "Oração coordenada assindética",
+        "tag": "Coord. Assind.",
+        "exp": "Premissa independente."
+      },
+      {
+        "text": "destarte",
+        "cat": "classe_conj",
+        "ans": "Conjunção coordenativa conclusiva",
+        "tag": "Conj. Concl.",
+        "exp": "'Destarte' = portanto."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola conjunção conclusiva deslocada",
+        "tag": "Vírgula ✅ Concl.",
+        "exp": "Isola a conjunção conclusiva formal.",
+        "comma": true
+      },
+      {
+        "text": "a empresa indenizou o cliente.",
+        "cat": "oracao_coord",
+        "ans": "Oração coordenada sindética conclusiva",
+        "tag": "Coord. Conclusiva",
+        "exp": "Conclusão lógica."
+      }
+    ]
+  },
+  {
+    "id": "c4_24",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Adverbial Concessiva (Posto que)",
+    "tokens": [
+      {
+        "text": "Posto que",
+        "cat": "classe_conj",
+        "ans": "Conjunção subordinativa concessiva",
+        "tag": "Conj. Concess.",
+        "exp": "Na norma culta de concurso, 'posto que' = embora."
+      },
+      {
+        "text": "tivesse poucos recursos",
+        "cat": "oracao_sub_adv",
+        "ans": "Oração subordinada adverbial concessiva",
+        "tag": "Sub. Concessiva",
+        "exp": "Obstáculo superado."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola oração adverbial antecipada",
+        "tag": "Vírgula ✅ Adv. Antec.",
+        "exp": "Adverbial anteposta pede vírgula.",
+        "comma": true
+      },
+      {
+        "text": "o projeto venceu o edital.",
+        "cat": "oracao_sub_adv",
+        "ans": "Oração principal",
+        "tag": "Oração Principal",
+        "exp": "Núcleo do período."
+      }
+    ]
+  },
+  {
+    "id": "c4_25",
+    "level": 4,
+    "mechanic": "xray",
+    "title": "Adverbial Causal (Na medida em que)",
+    "tokens": [
+      "O contrato foi rescindido,",
+      {
+        "text": "na medida em que",
+        "cat": "classe_conj",
+        "ans": "Conjunção subordinativa causal",
+        "tag": "Conj. Causal",
+        "exp": "'Na medida em que' = visto que (causal, nunca proporcional!)."
+      },
+      {
+        "text": "houve descumprimento das cláusulas.",
+        "cat": "oracao_sub_adv",
+        "ans": "Oração subordinada adverbial causal",
+        "tag": "Sub. Causal",
+        "exp": "Explica a causa da rescisão."
+      }
+    ]
+  },
+  {
+    "id": "c5_01",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Vírgula entre Sujeito Longo e Verbo",
+    "tag": "Pontuação",
+    "isCorrectSentence": false,
+    "tokens": [
+      {
+        "text": "Todos os servidores aprovados no último concurso estadual"
+      },
+      {
+        "text": ",",
+        "comma": true,
+        "error": true
+      },
+      {
+        "text": "tomaram posse"
+      },
+      {
+        "text": "na manhã de ontem."
+      }
+    ],
+    "exp": "Regra de ouro: mesmo quando o sujeito é extenso, uma única vírgula NÃO pode separá-lo do verbo.",
+    "corrected": "Todos os servidores aprovados no último concurso estadual tomaram posse na manhã de ontem."
+  },
+  {
+    "id": "c5_02",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Concordância com HAVER Impessoal",
+    "tag": "Concordância",
+    "isCorrectSentence": false,
+    "tokens": [
+      {
+        "text": "Segundo o relatório,"
+      },
+      {
+        "text": "haviam",
+        "error": true
+      },
+      {
+        "text": "muitas pendências"
+      },
+      {
+        "text": "no setor financeiro."
+      }
+    ],
+    "exp": "'Haver' no sentido de 'existir' é impessoal e fica sempre no singular ('havia')!",
+    "corrected": "Segundo o relatório, havia muitas pendências no setor financeiro."
+  },
+  {
+    "id": "c5_03",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Crase no Singular + Plural",
+    "tag": "Crase",
+    "isCorrectSentence": false,
+    "tokens": [
+      {
+        "text": "O edital aplica-se"
+      },
+      {
+        "text": "à",
+        "error": true
+      },
+      {
+        "text": "candidatas inscritas"
+      },
+      {
+        "text": "até sexta-feira."
+      }
+    ],
+    "exp": "'A' no singular antes de palavra no plural ('candidatas') NUNCA leva crase! Use 'a candidatas' ou 'às candidatas'.",
+    "corrected": "O edital aplica-se a candidatas inscritas até sexta-feira."
+  },
+  {
+    "id": "c5_04",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Regência de IMPLICAR (= acarretar)",
+    "tag": "Regência",
+    "isCorrectSentence": false,
+    "tokens": [
+      {
+        "text": "O atraso na entrega"
+      },
+      {
+        "text": "implicará"
+      },
+      {
+        "text": "em",
+        "error": true
+      },
+      {
+        "text": "custos adicionais ao projeto."
+      }
+    ],
+    "exp": "No sentido de 'acarretar', 'implicar' é VTD e rejeita a preposição 'em' ('implicará custos').",
+    "corrected": "O atraso na entrega implicará custos adicionais ao projeto."
+  },
+  {
+    "id": "c5_05",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Pronome Relativo CUJO + Artigo",
+    "tag": "Pronomes",
+    "isCorrectSentence": false,
+    "tokens": [
+      {
+        "text": "Conheci a geóloga"
+      },
+      {
+        "text": "cuja a",
+        "error": true
+      },
+      {
+        "text": "pesquisa foi premiada"
+      },
+      {
+        "text": "na Europa."
+      }
+    ],
+    "exp": "Erro clássico! 'Cujo/cuja' NUNCA aceita artigo depois ('cuja pesquisa').",
+    "corrected": "Conheci a geóloga cuja pesquisa foi premiada na Europa."
+  },
+  {
+    "id": "c5_06",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Verbo Auxiliar com HAVER Impessoal",
+    "tag": "Concordância",
+    "isCorrectSentence": false,
+    "tokens": [
+      {
+        "text": "Com a mudança de regras,"
+      },
+      {
+        "text": "devem haver",
+        "error": true
+      },
+      {
+        "text": "novas retificações"
+      },
+      {
+        "text": "nesta semana."
+      }
+    ],
+    "exp": "A impessoalidade de 'haver' (= existir) contamina o auxiliar: o correto é 'deve haver' (singular).",
+    "corrected": "Com a mudança de regras, deve haver novas retificações nesta semana."
+  },
+  {
+    "id": "c5_07",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Frase 100% Correta! (Intercalação + VTI + Crase)",
+    "tag": "Auditoria Completa",
+    "isCorrectSentence": true,
+    "tokens": [
+      {
+        "text": "A comissão"
+      },
+      {
+        "text": ",",
+        "comma": true
+      },
+      {
+        "text": "em sessão extraordinária"
+      },
+      {
+        "text": ",",
+        "comma": true
+      },
+      {
+        "text": "obedeceu"
+      },
+      {
+        "text": "às normas do edital."
+      }
+    ],
+    "exp": "Perfeita! Adjunto intercalado corretamente entre DUAS vírgulas + 'obedecer' (VTI) regendo 'às normas' com crase obrigatória."
+  },
+  {
+    "id": "c5_08",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Uso Indevido de ONDE para Tempo",
+    "tag": "Pronomes",
+    "isCorrectSentence": false,
+    "tokens": [
+      {
+        "text": "Vivemos uma época"
+      },
+      {
+        "text": "onde",
+        "error": true
+      },
+      {
+        "text": "as informações circulam"
+      },
+      {
+        "text": "em segundos."
+      }
+    ],
+    "exp": "'Onde' só retoma lugar físico fixo! Para 'época' (tempo), a norma culta exige 'em que / na qual'.",
+    "corrected": "Vivemos uma época em que as informações circulam em segundos."
+  },
+  {
+    "id": "c5_09",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Vírgula entre Verbo e Objeto Direto",
+    "tag": "Pontuação",
+    "isCorrectSentence": false,
+    "tokens": [
+      {
+        "text": "O diretor entregou"
+      },
+      {
+        "text": ",",
+        "comma": true,
+        "error": true
+      },
+      {
+        "text": "os certificados digitais"
+      },
+      {
+        "text": "aos participantes."
+      }
+    ],
+    "exp": "É proibido separar o verbo de seu objeto direto na ordem direta com vírgula.",
+    "corrected": "O diretor entregou os certificados digitais aos participantes."
+  },
+  {
+    "id": "c5_10",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Sujeito Indeterminado (VTI + SE) no Plural",
+    "tag": "Concordância",
+    "isCorrectSentence": false,
+    "tokens": [
+      {
+        "text": "Neste laboratório,"
+      },
+      {
+        "text": "precisam-se",
+        "error": true
+      },
+      {
+        "text": "de analistas experientes"
+      },
+      {
+        "text": "em mineralogia."
+      }
+    ],
+    "exp": "Com VTI ('precisar de') + 'se' (IIS), o verbo é invariável na 3ª pessoa do singular: 'precisa-se'!",
+    "corrected": "Neste laboratório, precisa-se de analistas experientes em mineralogia."
+  },
+  {
+    "id": "c5_11",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Passiva Sintética (VTD + SE) no Singular",
+    "tag": "Concordância",
+    "isCorrectSentence": false,
+    "tokens": [
+      {
+        "text": "Na avenida principal,"
+      },
+      {
+        "text": "aluga-se",
+        "error": true
+      },
+      {
+        "text": "salas comerciais"
+      },
+      {
+        "text": "para consultórios."
+      }
+    ],
+    "exp": "'Alugar' é VTD + 'se' (pronome apassivador): 'salas comerciais' é sujeito paciente plural → 'alugam-se'!",
+    "corrected": "Na avenida principal, alugam-se salas comerciais para consultórios."
+  },
+  {
+    "id": "c5_12",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Frase 100% Correta! (CN + Crase + Pois Conclusivo)",
+    "tag": "Auditoria Completa",
+    "isCorrectSentence": true,
+    "tokens": [
+      {
+        "text": "Todos obedeceram"
+      },
+      {
+        "text": "à portaria;"
+      },
+      {
+        "text": "merecem"
+      },
+      {
+        "text": ",",
+        "comma": true
+      },
+      {
+        "text": "pois"
+      },
+      {
+        "text": ",",
+        "comma": true
+      },
+      {
+        "text": "o reconhecimento."
+      }
+    ],
+    "exp": "100% correta! 'Obedecer a' com crase + 'pois' conclusivo (= portanto) posposto ao verbo e corretamente isolado entre vírgulas."
+  },
+  {
+    "id": "c5_13",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Regência de PREFERIR (Mais... do que)",
+    "tag": "Regência",
+    "isCorrectSentence": false,
+    "tokens": [
+      {
+        "text": "A equipe prefere"
+      },
+      {
+        "text": "resolver simulados"
+      },
+      {
+        "text": "do que",
+        "error": true
+      },
+      {
+        "text": "assistir aulas longas."
+      }
+    ],
+    "exp": "'Preferir' é VTDI: prefere-se X A Y (jamais 'do que' nem 'mais').",
+    "corrected": "A equipe prefere resolver simulados a assistir a aulas longas."
+  },
+  {
+    "id": "c5_14",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Vírgula entre Oração Principal e Substantiva",
+    "tag": "Pontuação",
+    "isCorrectSentence": false,
+    "tokens": [
+      {
+        "text": "O tribunal decidiu"
+      },
+      {
+        "text": ",",
+        "comma": true,
+        "error": true
+      },
+      {
+        "text": "que"
+      },
+      {
+        "text": "o certame seria mantido."
+      }
+    ],
+    "exp": "Não se separa a oração principal da subordinada substantiva objetiva direta com vírgula.",
+    "corrected": "O tribunal decidiu que o certame seria mantido."
+  },
+  {
+    "id": "c5_15",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Assistir (= ver) com Pronome LHE",
+    "tag": "Regência & Pronomes",
+    "isCorrectSentence": false,
+    "tokens": [
+      {
+        "text": "O documentário estreou ontem,"
+      },
+      {
+        "text": "mas ainda não"
+      },
+      {
+        "text": "lhe assisti",
+        "error": true
+      },
+      {
+        "text": "no cinema."
+      }
+    ],
+    "exp": "'Assistir' no sentido de ver é VTI que rejeita 'lhe' — exige 'a ele' ('não assisti a ele').",
+    "corrected": "O documentário estreou ontem, mas ainda não assisti a ele no cinema."
+  },
+  {
+    "id": "c5_16",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Crase antes de Verbo",
+    "tag": "Crase",
+    "isCorrectSentence": false,
+    "tokens": [
+      {
+        "text": "Os aprovados começaram"
+      },
+      {
+        "text": "à",
+        "error": true
+      },
+      {
+        "text": "estudar legislação"
+      },
+      {
+        "text": "logo após o edital."
+      }
+    ],
+    "exp": "Crase antes de verbo no infinitivo é sempre proibida! O correto é 'a estudar'.",
+    "corrected": "Os aprovados começaram a estudar legislação logo após o edital."
+  },
+  {
+    "id": "c5_17",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Frase 100% Correta! (Para mim + Infinitivo Sujeito)",
+    "tag": "Auditoria Completa",
+    "isCorrectSentence": true,
+    "tokens": [
+      {
+        "text": "Não é difícil"
+      },
+      {
+        "text": "para mim"
+      },
+      {
+        "text": "analisar"
+      },
+      {
+        "text": "esse tipo de período composto."
+      }
+    ],
+    "exp": "Pegadinha reversa! Na ordem direta: 'Analisar esse tipo de período composto não é difícil para mim'. 'Para mim' está 100% correto!"
+  },
+  {
+    "id": "c5_18",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Pleonasmo Sintático: Embora + Mas",
+    "tag": "Conjunções",
+    "isCorrectSentence": false,
+    "tokens": [
+      {
+        "text": "Embora"
+      },
+      {
+        "text": "o orçamento estivesse reduzido,"
+      },
+      {
+        "text": "mas",
+        "error": true
+      },
+      {
+        "text": "a pesquisa avançou."
+      }
+    ],
+    "exp": "Nunca misture concessiva ('Embora') com adversativa ('mas') ligando as mesmas duas orações!",
+    "corrected": "Embora o orçamento estivesse reduzido, a pesquisa avançou."
+  },
+  {
+    "id": "c5_19",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Colocação Pronominal: Advérbio sem Vírgula",
+    "tag": "Colocação Pronominal",
+    "isCorrectSentence": false,
+    "tokens": [
+      {
+        "text": "Sempre"
+      },
+      {
+        "text": "dedicou-se",
+        "error": true
+      },
+      {
+        "text": "às provas de português"
+      },
+      {
+        "text": "com método."
+      }
+    ],
+    "exp": "Advérbio ('Sempre') sem vírgula atrai próclise obrigatória: 'Sempre se dedicou'.",
+    "corrected": "Sempre se dedicou às provas de português com método."
+  },
+  {
+    "id": "c5_20",
+    "level": 5,
+    "mechanic": "audit",
+    "title": "Frase 100% Correta! (Conquanto + Subjuntivo + Vírgula)",
+    "tag": "Auditoria Completa",
+    "isCorrectSentence": true,
+    "tokens": [
+      {
+        "text": "Conquanto"
+      },
+      {
+        "text": "a banca tenha cobrado"
+      },
+      {
+        "text": "detalhes raros"
+      },
+      {
+        "text": ",",
+        "comma": true
+      },
+      {
+        "text": "ela gabaritou sintaxe."
+      }
+    ],
+    "exp": "100% correta! 'Conquanto' (= embora) + subjuntivo + vírgula obrigatória isolando oração concessiva antecipada."
+  },
+  {
+    "id": "c5_21",
+    "level": 5,
+    "mechanic": "xray",
+    "title": "Hardcore: Vírgula Proibida + VTD + Advérbio",
+    "tokens": [
+      {
+        "text": "Os novos analistas",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito simples da oração."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula ERRADA: separa sujeito do verbo",
+        "tag": "Vírgula ❌ Suj/V",
+        "exp": "Nunca se separa sujeito do verbo com vírgula única.",
+        "comma": true
+      },
+      {
+        "text": "revisaram",
+        "cat": "verbo",
+        "ans": "Verbo transitivo direto (VTD)",
+        "tag": "VTD",
+        "exp": "VTD sem preposição."
+      },
+      {
+        "text": "o relatório anual.",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Completa o VTD."
+      }
+    ]
+  },
+  {
+    "id": "c5_22",
+    "level": 5,
+    "mechanic": "xray",
+    "title": "Hardcore: Sujeito Oracional + Vírgula Proibida",
+    "tokens": [
+      {
+        "text": "Ler bons livros diariamente",
+        "cat": "sujeito",
+        "ans": "Sujeito oracional",
+        "tag": "Suj. Oracional",
+        "exp": "Oração inteira como sujeito ('ISSO amplia o vocabulário')."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula ERRADA: separa sujeito do verbo",
+        "tag": "Vírgula ❌ Suj/V",
+        "exp": "Mesmo sendo oracional, o sujeito não se separa do verbo por vírgula!",
+        "comma": true
+      },
+      "amplia",
+      {
+        "text": "o vocabulário.",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Completa o VTD 'amplia'."
+      }
+    ]
+  },
+  {
+    "id": "c5_23",
+    "level": 5,
+    "mechanic": "xray",
+    "title": "Hardcore: VTI + SE (IIS) + OI",
+    "tokens": [
+      {
+        "text": "Necessita-se",
+        "cat": "verbo",
+        "ans": "Verbo com sujeito indeterminado",
+        "tag": "Suj. Indeterm.",
+        "exp": "VTI + 'se' = sujeito indeterminado, sempre no singular."
+      },
+      {
+        "text": "se",
+        "cat": "funcao_se",
+        "ans": "Índice de indeterminação do sujeito (IIS)",
+        "tag": "IIS",
+        "exp": "Com VTI ('necessitar de'), 'se' é IIS."
+      },
+      {
+        "text": "de tradutores fluentes",
+        "cat": "termo",
+        "ans": "Objeto indireto",
+        "tag": "OI",
+        "exp": "Completa 'necessitar de'."
+      },
+      {
+        "text": "para o congresso.",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de finalidade",
+        "tag": "Adj. Adv. Final.",
+        "exp": "Finalidade."
+      }
+    ]
+  },
+  {
+    "id": "c5_24",
+    "level": 5,
+    "mechanic": "xray",
+    "title": "Hardcore: Passiva Sintética (VTD + SE)",
+    "tokens": [
+      {
+        "text": "Alugam-se",
+        "cat": "verbo",
+        "ans": "Verbo transitivo direto (VTD)",
+        "tag": "VTD + PA",
+        "exp": "VTD + 'se' forma voz passiva sintética."
+      },
+      {
+        "text": "se",
+        "cat": "funcao_se",
+        "ans": "Pronome apassivador (PA)",
+        "tag": "PA",
+        "exp": "Com VTD e sujeito paciente, o 'se' é PA."
+      },
+      {
+        "text": "salas comerciais",
+        "cat": "sujeito",
+        "ans": "Sujeito paciente",
+        "tag": "Suj. Paciente",
+        "exp": "Concorda com o verbo no plural ('Salas comerciais são alugadas')."
+      },
+      {
+        "text": "no centro.",
+        "cat": "termo",
+        "ans": "Adjunto adverbial de lugar",
+        "tag": "Adj. Adv. Lugar",
+        "exp": "Circunstância de lugar."
+      }
+    ]
+  },
+  {
+    "id": "c5_25",
+    "level": 5,
+    "mechanic": "xray",
+    "title": "Hardcore: SE Conjunção Integrante vs. Condicional",
+    "tokens": [
+      {
+        "text": "Ninguém",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Pronome indefinido como sujeito."
+      },
+      {
+        "text": "sabia",
+        "cat": "verbo",
+        "ans": "Verbo transitivo direto (VTD)",
+        "tag": "VTD",
+        "exp": "Quem sabe, sabe ALGO."
+      },
+      {
+        "text": "se",
+        "cat": "funcao_se",
+        "ans": "Conjunção integrante",
+        "tag": "Conj. Integrante",
+        "exp": "'Ninguém sabia ISSO' → integrante (não condicional!)."
+      },
+      {
+        "text": "a lista sairia hoje.",
+        "cat": "oracao_sub_subst",
+        "ans": "Oração subordinada substantiva objetiva direta",
+        "tag": "Subst. Obj. Direta",
+        "exp": "Objeto direto oracional de 'sabia'."
+      }
+    ]
+  },
+  {
+    "id": "c5_26",
+    "level": 5,
+    "mechanic": "xray",
+    "title": "Hardcore: SE Parte Integrante do Verbo (PIV)",
+    "tokens": [
+      {
+        "text": "Os moradores",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito simples."
+      },
+      "queixaram-",
+      {
+        "text": "se",
+        "cat": "funcao_se",
+        "ans": "Parte integrante do verbo (PIV)",
+        "tag": "PIV",
+        "exp": "Verbo essencialmente pronominal ('queixar-se')."
+      },
+      {
+        "text": "do barulho noturno.",
+        "cat": "termo",
+        "ans": "Objeto indireto",
+        "tag": "OI",
+        "exp": "Quem se queixa, queixa-se DE algo."
+      }
+    ]
+  },
+  {
+    "id": "c5_27",
+    "level": 5,
+    "mechanic": "xray",
+    "title": "Hardcore: QUE Partícula de Realce (É... que)",
+    "tokens": [
+      "Nós é",
+      {
+        "text": "que",
+        "cat": "funcao_que",
+        "ans": "Partícula expletiva (de realce)",
+        "tag": "Part. Realce",
+        "exp": "Retirável sem prejuízo ('Nós decidimos o roteiro')."
+      },
+      {
+        "text": "decidimos",
+        "cat": "verbo",
+        "ans": "Verbo transitivo direto (VTD)",
+        "tag": "VTD",
+        "exp": "Quem decide, decide ALGO."
+      },
+      {
+        "text": "o roteiro da viagem.",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Completa o VTD."
+      }
+    ]
+  },
+  {
+    "id": "c5_28",
+    "level": 5,
+    "mechanic": "xray",
+    "title": "Hardcore: Vírgula Proibida Nome + CN",
+    "tokens": [
+      "O acesso",
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula ERRADA: separa nome do complemento nominal",
+        "tag": "Vírgula ❌ Nome/CN",
+        "exp": "Proibido separar o substantivo ('acesso') de seu complemento nominal.",
+        "comma": true
+      },
+      {
+        "text": "aos dados sigilosos",
+        "cat": "termo",
+        "ans": "Complemento nominal",
+        "tag": "CN",
+        "exp": "Completa o substantivo abstrato 'acesso'."
+      },
+      "exige",
+      {
+        "text": "autorização prévia.",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Completa o VTD 'exige'."
+      }
+    ]
+  },
+  {
+    "id": "c5_29",
+    "level": 5,
+    "mechanic": "xray",
+    "title": "Hardcore: Subjetiva Passiva (Sabe-se que)",
+    "tokens": [
+      {
+        "text": "Sabe-se",
+        "cat": "oracao_sub_subst",
+        "ans": "Oração principal",
+        "tag": "Oração Principal",
+        "exp": "VTD + PA ('se') + sujeito oracional ('ISSO é sabido')."
+      },
+      {
+        "text": "que",
+        "cat": "funcao_que",
+        "ans": "Conjunção integrante",
+        "tag": "Conj. Integrante",
+        "exp": "Introduz oração trocável por ISSO."
+      },
+      {
+        "text": "o edital trará novidades.",
+        "cat": "oracao_sub_subst",
+        "ans": "Oração subordinada substantiva subjetiva",
+        "tag": "Subst. Subjetiva",
+        "exp": "Sujeito paciente oracional de 'Sabe-se'."
+      }
+    ]
+  },
+  {
+    "id": "c5_30",
+    "level": 5,
+    "mechanic": "xray",
+    "title": "Boss Final: Aposto + VTDI + OD + CN + OI",
+    "tokens": [
+      {
+        "text": "Dr. Carlos",
+        "cat": "sujeito",
+        "ans": "Sujeito simples",
+        "tag": "Sujeito",
+        "exp": "Sujeito simples."
+      },
+      {
+        "text": ",",
+        "cat": "virgula",
+        "ans": "Vírgula CORRETA: isola aposto explicativo",
+        "tag": "Vírgula ✅ Aposto",
+        "exp": "Isola o aposto explicativo intercalado.",
+        "comma": true
+      },
+      {
+        "text": "relator do processo",
+        "cat": "termo",
+        "ans": "Aposto explicativo",
+        "tag": "Aposto",
+        "exp": "Esclarece quem é Dr. Carlos."
+      },
+      ", concedeu",
+      {
+        "text": "acesso",
+        "cat": "termo",
+        "ans": "Objeto direto",
+        "tag": "OD",
+        "exp": "Concedeu O QUÊ? 'acesso'."
+      },
+      {
+        "text": "aos autos",
+        "cat": "termo",
+        "ans": "Complemento nominal",
+        "tag": "CN",
+        "exp": "Completa o nome 'acesso' (acesso A algo)."
+      },
+      {
+        "text": "à defesa.",
+        "cat": "termo",
+        "ans": "Objeto indireto",
+        "tag": "OI",
+        "exp": "Concedeu ISSO A QUEM? 'à defesa' (liga-se ao verbo)."
+      }
+    ]
+  }
+]
